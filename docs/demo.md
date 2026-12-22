@@ -8,7 +8,7 @@ The small interactive example in [index.html](index.html) uses the first row of 
 | Source SHA-256 | `11f14ec504df5ec3620187e66c8899acc9d05419cf189bf2275ccd2ab204a485` |
 | Search domain | Full 640 × 480 native frame. Replace NaN components with zero. Validity is positive Z. |
 | Window | Zero-based columns 198–238 and rows 167–185, both inclusive |
-| Profile | Row 176. The depth strip at the top of the README comes from the same row. |
+| Profile | Row 176 in the interactive replay and Figure 3(c). |
 | Implementation | Labelled 5 × 5 L2 distance transform. The replay uses OpenCV 4.12.0 and CPU inference uses 4.11.0. Distances are approximate. |
 | Predictor | Frozen UCN, seed 20260917, original validity filter at 0.8. [Gallery driver](../experiments/upstream/make_qualitative.py) |
 
@@ -35,6 +35,10 @@ np.testing.assert_array_equal(y[:, 176, 218], x[:, 176, 218])
 ```
 
 The HTML stores derived assignments, approximate distances, rounded donor values and one depth profile. Its slider updates which original donors pass the gate. It never reruns the segmentation model or predicts scores at new radii. The [results viewer](results.html) uses the recorded runs described in the [evidence guide](evidence.md).
+
+## README artwork
+
+The cover uses a larger crop of the same depth frame, columns 150–469 and rows 112–400. For the illustration, we interpolated empty samples, estimated the table depth from both margins and smoothed the resulting relief. The dots and lines trace that surface. The interactive measurements above use the original full-frame search.
 
 ## Matched CPU runs for Figure 3 and Appendix D
 

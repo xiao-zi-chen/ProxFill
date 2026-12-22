@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="ProxFill，ICLR 2027">
+<picture>
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 680px)" srcset="assets/banner-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner.svg" width="100%" alt="ProxFill · Invalid Depth Is Not Missing Depth · ICLR 2027">
+</picture>
 
 <strong><a href="https://openreview.net/profile?id=~Yucheng_Xiao2">Yucheng Xiao</a><sup>1,3</sup> · <a href="https://openreview.net/profile?id=~Tinghe_Zhang3">Tinghe Zhang</a><sup>1,2</sup> · <a href="https://openreview.net/profile?id=~Haojia_Xiang2">Haojia Xiang</a><sup>3</sup> · <a href="https://openreview.net/profile?id=~Shilei_Chen1">Shilei Chen</a><sup>3</sup> · <a href="https://openreview.net/profile?id=~Jiaxing_Li9">Jiaxing Li</a><sup>1,3</sup> · <a href="https://openreview.net/profile?id=~Jiaheng_Chen2">Jiaheng Chen</a><sup>1,3*</sup></strong>
 
