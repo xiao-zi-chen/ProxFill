@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProxFill · Paired frame scores</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:#f6f8fb;color:#172a43;margin:0}
+main{max-width:1120px;margin:auto;padding:42px 24px}header{border-top:4px solid #124f58;padding-top:20px}
+h1{font:600 clamp(25px,4.4vw,40px)/1.15 Georgia,serif;letter-spacing:-.8px;margin:9px 0}
+h2{font-size:18px;margin:25px 0 5px}p{max-width:900px;color:#455c72;margin:10px 0}a{color:#125f70}
+.tag{letter-spacing:2px;color:#196660;font-size:12px;font-weight:700}
+fieldset{display:flex;gap:15px;flex-wrap:wrap;border:0;padding:0;margin:25px 0 16px}
+label{font-size:13px;font-weight:650;flex:1;min-width:145px}label:first-child{flex:2;min-width:min(290px,100%)}
+input,select{background:white;color:#1d3343;font:inherit;font-size:14px;font-weight:400;display:block;border-radius:6px;border:1px solid #aab8c6;padding:9px 10px;width:100%;margin-top:6px}
+#summary{display:grid;gap:1px;background:#cbd6df;grid-template-columns:repeat(4,1fr);border:1px solid #cbd6df;border-radius:8px;overflow:hidden}
+#summary div{padding:14px 16px;background:white;color:#516577;font-size:13px}strong{display:block;font:650 24px/1.5 system-ui;color:#152f45;font-variant-numeric:tabular-nums}
+.pos,.pos strong{color:#07665d}.neg,.neg strong{color:#9b3d1d}
+section{border-radius:8px;border:1px solid #d1dae1;max-height:520px;overflow:auto;margin:16px 0;background:white}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:10px;border-bottom:1px solid #e1e6eb;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}td:first-child{font:13px ui-monospace,monospace;white-space:normal;overflow-wrap:anywhere;min-width:150px}
+th{position:sticky;top:0;background:#e8edf2;font-size:13px}tr:hover td{background:#f0f5f9}
+td:last-child{min-width:112px}.bar{display:flex;position:relative;background:linear-gradient(90deg,transparent 49.6%,#aebdc8 49.6%,#aebdc8 50.4%,transparent 50.4%);height:12px}
+.bar span{position:absolute;top:2px;height:8px;border-radius:1px}footer{color:#465e72;font-size:13px}
+@media(max-width:680px){main{padding:20px 12px}#summary{grid-template-columns:repeat(2,1fr)}input,select{font-size:16px}}
+</style>
+<main>
+<header><div class="tag">PROXFILL &nbsp; / &nbsp; PAIRED SCORES</div>
+<h1>Invalid Depth Is Not Missing Depth</h1>
+<p>Inspect the same frames with the original XYZ input and with ProxFill. Select a comparison, search for a frame or sort by the largest losses. All scores come from the archived experiments.</p></header>
+<fieldset>
+<label>Comparison<select id="group"></select></label>
+<label>Metric<select id="metric"><option>Object-F</option><option>Boundary-F</option></select></label>
+<label>Sort by<select id="order"><option>Frame order</option><option>Largest gains</option><option>Largest losses</option></select></label>
+<label>Find frame<input type="search" id="query" placeholder="Name or path"></label>
+</fieldset>
+<div id="summary" aria-live="polite"></div>
+<p id="scope"></p>
+<h2>Frame-level differences</h2>
+<p id="count"></p>
+<section><table><thead><tr><th>Frame</th><th>Original</th><th>ProxFill</th><th>Δ (pp)</th><th>−100 &nbsp; 0 &nbsp; +100</th></tr></thead><tbody id="rows"></tbody></table></section>
+<footer>Each frame has equal weight. Changes are percentage points (pp). Empty scenes retain the original evaluator convention. Comparisons use separate runs. <a id="download" download="paired.csv">Download all pairs</a></footer>
+</main>
+<script>
+const data=__DATA__;
+const get=id=>document.getElementById(id);
+// The viewer also works when downloaded as a single HTML file.
+const csvCell=x=>'"'+String(x).replaceAll('"','""')+'"';
+const lines=['comparison,frame,original_object_f,proxfill_object_f,original_boundary_f,proxfill_boundary_f'];
+for(const [comparison,rs] of Object.entries(data)){
+  for(const row of rs)lines.push([comparison,...row].map(csvCell).join(','));
+}
+get('download').href=URL.createObjectURL(new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));
+
+const groups=Object.keys(data);
+for(const label of groups)get('group').add(new Option(label,label));
+const fmt=x=>Number.isFinite(x)?x.toFixed(2):'—';
+const signed=x=>x>0?'+'+fmt(x):fmt(x);
+function update(){
+ const key=get('group').value, ix=1+get('metric').selectedIndex*2, q=get('query').value.toLowerCase();
+ const sample=data[key].filter(r=>r[0].toLowerCase().includes(q)).map(r=>[r[0],r[ix],r[ix+1],r[ix+1]-r[ix]]);
+ const mode=get('order').selectedIndex;
+ if(mode)sample.sort((a,b)=>(mode===1?-1:1)*(a[3]-b[3]));
+ const avg=i=>sample.reduce((s,r)=>s+r[i],0)/sample.length;
+ const gain=avg(3), box=get('summary');box.replaceChildren();
+ for(const [k,v] of [['Frames',sample.length],['Original (%)',fmt(avg(1))],['ProxFill (%)',fmt(avg(2))],['Change (pp)',signed(gain)]]){
+  const d=document.createElement('div');d.textContent=k;const b=document.createElement('strong');b.textContent=v;d.append(b);
+  if(k==='Change (pp)')d.className=gain<0?'neg':'pos';box.append(d);
+ }
+ get('scope').textContent=key.startsWith('Table 5')?'Table 5 uses a shape bank and placement prior from the evaluated collection. The filter stays on. Native input is the 0% condition.':'Table 39 uses 120 separate ARID10 frames for both the shape bank and placement prior. Mean achieved removal was 20.02% of originally valid pixels on each full target sample.';
+ get('count').textContent=sample.filter(r=>r[3]>0).length+' improved · '+sample.filter(r=>r[3]<0).length+' declined · '+sample.filter(r=>r[3]===0).length+' unchanged';
+ const host=get('rows'), frag=document.createDocumentFragment();
+ for(const [name,a,b,d] of sample){
+  const tr=document.createElement('tr');
+  for(const v of [name,fmt(a),fmt(b),signed(d)]){const td=document.createElement('td');td.textContent=v;tr.append(td)}
+  tr.lastChild.className=d<0?'neg':'pos';const td=document.createElement('td'), track=document.createElement('div'), bar=document.createElement('span');
+  track.className='bar';bar.style.width=Math.abs(d)/2+'%';bar.style.left=(50+Math.min(0,d)/2)+'%';bar.style.background=d<0?'#b55531':'#11887b';
+  track.append(bar);td.append(track);tr.append(td);frag.append(tr);
+ }
+ host.replaceChildren(frag);host.closest('section').scrollTop=0;
+}
+for(const id of ['group','metric','query','order'])get(id).addEventListener('input',update);
+update();
+</script>
+</html>

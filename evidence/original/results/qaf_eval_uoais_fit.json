@@ -1,0 +1,893 @@
+{
+  "gate": "<workspace>/.tmp_server_src/qaf_gate_uoais.json",
+  "threshold": 0.05,
+  "held_out_conditions": [
+    "hole_center",
+    "shift_2",
+    "shift_4"
+  ],
+  "datasets": {
+    "osd": {
+      "source": "<workspace>/.tmp_server_src/instances_osd111.json",
+      "source_sha256": "ba754bf13df25f04bf7a592e3fa4a8c522e4644efac8c31f3b7baa23fa47f3c7",
+      "images_per_condition": 111,
+      "per_condition": {
+        "keep_all": {
+          "clean": {
+            "Objects Precision": 0.6773184836022531,
+            "Objects Recall": 0.8831921025146329,
+            "Objects F-measure": 0.7571976509017866,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6764252461462278,
+            "Objects Recall": 0.8836176467206867,
+            "Objects F-measure": 0.7566988309266536,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6755756704543597,
+            "Objects Recall": 0.8802034138208034,
+            "Objects F-measure": 0.7549069272312383,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6798402970405115,
+            "Objects Recall": 0.8847157898069226,
+            "Objects F-measure": 0.7592501069903175,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.6757312302976739,
+            "Objects Recall": 0.8836459669668768,
+            "Objects F-measure": 0.7565121493759672,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.6767494974618693,
+            "Objects Recall": 0.8841661548129961,
+            "Objects F-measure": 0.7571532272135996,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.6730165313267743,
+            "Objects Recall": 0.8790917431010254,
+            "Objects F-measure": 0.752666341792159,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.6618746926808518,
+            "Objects Recall": 0.8761763601471587,
+            "Objects F-measure": 0.7445051987296487,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "fixed_depth_filter": {
+          "clean": {
+            "Objects Precision": 0.8980847933936237,
+            "Objects Recall": 0.8797403015756724,
+            "Objects F-measure": 0.8882540856441272,
+            "obj_detected_075_percentage": 0.8301533676533677
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.9036914729083314,
+            "Objects Recall": 0.8676636764848487,
+            "Objects F-measure": 0.8834574596910995,
+            "obj_detected_075_percentage": 0.8161143286143286
+          },
+          "missing_0.25": {
+            "Objects Precision": 1.0,
+            "Objects Recall": 0.0,
+            "Objects F-measure": 0.0,
+            "obj_detected_075_percentage": 0.0
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8989039646026625,
+            "Objects Recall": 0.8808055139426194,
+            "Objects F-measure": 0.8892162884339689,
+            "obj_detected_075_percentage": 0.8333386958386958
+          },
+          "shift_2": {
+            "Objects Precision": 0.8984617474821932,
+            "Objects Recall": 0.8786136685905829,
+            "Objects F-measure": 0.8876147483849202,
+            "obj_detected_075_percentage": 0.8365454740454741
+          },
+          "shift_4": {
+            "Objects Precision": 0.9003305213776628,
+            "Objects Recall": 0.8790236707294428,
+            "Objects F-measure": 0.8887099300730381,
+            "obj_detected_075_percentage": 0.832046332046332
+          },
+          "hole_center": {
+            "Objects Precision": 0.8982511597464343,
+            "Objects Recall": 0.5421783711738233,
+            "Objects F-measure": 0.6197864479286069,
+            "obj_detected_075_percentage": 0.48499570999571
+          },
+          "dropout": {
+            "Objects Precision": 1.0,
+            "Objects Recall": 0.0,
+            "Objects F-measure": 0.0,
+            "obj_detected_075_percentage": 0.0
+          }
+        },
+        "rule:valid_ratio>=0": {
+          "clean": {
+            "Objects Precision": 0.6773184836022531,
+            "Objects Recall": 0.8831921025146329,
+            "Objects F-measure": 0.7571976509017866,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6764252461462278,
+            "Objects Recall": 0.8836176467206867,
+            "Objects F-measure": 0.7566988309266536,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6755756704543597,
+            "Objects Recall": 0.8802034138208034,
+            "Objects F-measure": 0.7549069272312383,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6798402970405115,
+            "Objects Recall": 0.8847157898069226,
+            "Objects F-measure": 0.7592501069903175,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.6757312302976739,
+            "Objects Recall": 0.8836459669668768,
+            "Objects F-measure": 0.7565121493759672,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.6767494974618693,
+            "Objects Recall": 0.8841661548129961,
+            "Objects F-measure": 0.7571532272135996,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.6730165313267743,
+            "Objects Recall": 0.8790917431010254,
+            "Objects F-measure": 0.752666341792159,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.6618746926808518,
+            "Objects Recall": 0.8761763601471587,
+            "Objects F-measure": 0.7445051987296487,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "rule:score>=0.501": {
+          "clean": {
+            "Objects Precision": 0.6773184836022531,
+            "Objects Recall": 0.8831921025146329,
+            "Objects F-measure": 0.7571976509017866,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6764252461462278,
+            "Objects Recall": 0.8836176467206867,
+            "Objects F-measure": 0.7566988309266536,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6755756704543597,
+            "Objects Recall": 0.8802034138208034,
+            "Objects F-measure": 0.7549069272312383,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6798402970405115,
+            "Objects Recall": 0.8847157898069226,
+            "Objects F-measure": 0.7592501069903175,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.6757312302976739,
+            "Objects Recall": 0.8836459669668768,
+            "Objects F-measure": 0.7565121493759672,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.6767494974618693,
+            "Objects Recall": 0.8841661548129961,
+            "Objects F-measure": 0.7571532272135996,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.6730165313267743,
+            "Objects Recall": 0.8790917431010254,
+            "Objects F-measure": 0.752666341792159,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.6618746926808518,
+            "Objects Recall": 0.8761763601471587,
+            "Objects F-measure": 0.7445051987296487,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "rule:area_frac>=0.00175": {
+          "clean": {
+            "Objects Precision": 0.6773184836022531,
+            "Objects Recall": 0.8831921025146329,
+            "Objects F-measure": 0.7571976509017866,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6764252461462278,
+            "Objects Recall": 0.8836176467206867,
+            "Objects F-measure": 0.7566988309266536,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6755756704543597,
+            "Objects Recall": 0.8802034138208034,
+            "Objects F-measure": 0.7549069272312383,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6798402970405115,
+            "Objects Recall": 0.8847157898069226,
+            "Objects F-measure": 0.7592501069903175,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.6757312302976739,
+            "Objects Recall": 0.8836459669668768,
+            "Objects F-measure": 0.7565121493759672,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.6767494974618693,
+            "Objects Recall": 0.8841661548129961,
+            "Objects F-measure": 0.7571532272135996,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.6730165313267743,
+            "Objects Recall": 0.8790917431010254,
+            "Objects F-measure": 0.752666341792159,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.6618746926808518,
+            "Objects Recall": 0.8761763601471587,
+            "Objects F-measure": 0.7445051987296487,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "rule:border_frac>=0": {
+          "clean": {
+            "Objects Precision": 0.6773184836022531,
+            "Objects Recall": 0.8831921025146329,
+            "Objects F-measure": 0.7571976509017866,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6764252461462278,
+            "Objects Recall": 0.8836176467206867,
+            "Objects F-measure": 0.7566988309266536,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6755756704543597,
+            "Objects Recall": 0.8802034138208034,
+            "Objects F-measure": 0.7549069272312383,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6798402970405115,
+            "Objects Recall": 0.8847157898069226,
+            "Objects F-measure": 0.7592501069903175,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.6757312302976739,
+            "Objects Recall": 0.8836459669668768,
+            "Objects F-measure": 0.7565121493759672,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.6767494974618693,
+            "Objects Recall": 0.8841661548129961,
+            "Objects F-measure": 0.7571532272135996,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.6730165313267743,
+            "Objects Recall": 0.8790917431010254,
+            "Objects F-measure": 0.752666341792159,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.6618746926808518,
+            "Objects Recall": 0.8761763601471587,
+            "Objects F-measure": 0.7445051987296487,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "per_instance_oracle": {
+          "clean": {
+            "Objects Precision": 0.9373609869255122,
+            "Objects Recall": 0.8825017071461358,
+            "Objects F-measure": 0.9068526271131665,
+            "obj_detected_075_percentage": 0.833086658086658
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.9371806486585956,
+            "Objects Recall": 0.8829200081376272,
+            "Objects F-measure": 0.9070116574432112,
+            "obj_detected_075_percentage": 0.8300836550836551
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.9342653658234789,
+            "Objects Recall": 0.8795118577192339,
+            "Objects F-measure": 0.9037610431218199,
+            "obj_detected_075_percentage": 0.8237237237237237
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.9366099793026105,
+            "Objects Recall": 0.883885990015764,
+            "Objects F-measure": 0.9072011753643784,
+            "obj_detected_075_percentage": 0.8368725868725869
+          },
+          "shift_2": {
+            "Objects Precision": 0.9368800904651727,
+            "Objects Recall": 0.8826029523568518,
+            "Objects F-measure": 0.9067236313065608,
+            "obj_detected_075_percentage": 0.8400793650793651
+          },
+          "shift_4": {
+            "Objects Precision": 0.9361821791684911,
+            "Objects Recall": 0.8836770288035657,
+            "Objects F-measure": 0.9069800696368361,
+            "obj_detected_075_percentage": 0.83501716001716
+          },
+          "hole_center": {
+            "Objects Precision": 0.9361251244988245,
+            "Objects Recall": 0.8784081953939427,
+            "Objects F-measure": 0.9039835087996373,
+            "obj_detected_075_percentage": 0.829509867009867
+          },
+          "dropout": {
+            "Objects Precision": 0.9315274244557898,
+            "Objects Recall": 0.8753906581863992,
+            "Objects F-measure": 0.9000432249063725,
+            "obj_detected_075_percentage": 0.8185113685113685
+          }
+        },
+        "qaf_gate": {
+          "clean": {
+            "Objects Precision": 0.6779373362151635,
+            "Objects Recall": 0.8643704520494547,
+            "Objects F-measure": 0.7495976483709956,
+            "obj_detected_075_percentage": 0.8190100815100815
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.6704181214077729,
+            "Objects Recall": 0.8566118521650867,
+            "Objects F-measure": 0.741968966145837,
+            "obj_detected_075_percentage": 0.8064350064350064
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.6785098157011412,
+            "Objects Recall": 0.8677010192614039,
+            "Objects F-measure": 0.7511979999097091,
+            "obj_detected_075_percentage": 0.8141141141141142
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.6780439142602749,
+            "Objects Recall": 0.863736044966303,
+            "Objects F-measure": 0.7497799758987922,
+            "obj_detected_075_percentage": 0.8170903045903046
+          },
+          "shift_2": {
+            "Objects Precision": 0.6718470759863836,
+            "Objects Recall": 0.8588146025117148,
+            "Objects F-measure": 0.7441328591448336,
+            "obj_detected_075_percentage": 0.821498283998284
+          },
+          "shift_4": {
+            "Objects Precision": 0.6815423975414387,
+            "Objects Recall": 0.8669295357019319,
+            "Objects F-measure": 0.7531805767135885,
+            "obj_detected_075_percentage": 0.8235199485199485
+          },
+          "hole_center": {
+            "Objects Precision": 0.6685930349288267,
+            "Objects Recall": 0.8545837913660229,
+            "Objects F-measure": 0.7395967910155985,
+            "obj_detected_075_percentage": 0.8097275847275848
+          },
+          "dropout": {
+            "Objects Precision": 0.6535621251634612,
+            "Objects Recall": 0.8581427257106543,
+            "Objects F-measure": 0.7315430162212286,
+            "obj_detected_075_percentage": 0.8038341913341913
+          }
+        }
+      },
+      "summary": {
+        "keep_all": {
+          "clean": 75.71976509017865,
+          "macro_non_clean": 75.45275403227977
+        },
+        "fixed_depth_filter": {
+          "clean": 88.82540856441273,
+          "macro_non_clean": 59.55406963588048
+        },
+        "rule:valid_ratio>=0": {
+          "clean": 75.71976509017865,
+          "macro_non_clean": 75.45275403227977
+        },
+        "rule:score>=0.501": {
+          "clean": 75.71976509017865,
+          "macro_non_clean": 75.45275403227977
+        },
+        "rule:area_frac>=0.00175": {
+          "clean": 75.71976509017865,
+          "macro_non_clean": 75.45275403227977
+        },
+        "rule:border_frac>=0": {
+          "clean": 75.71976509017865,
+          "macro_non_clean": 75.45275403227977
+        },
+        "per_instance_oracle": {
+          "clean": 90.68526271131665,
+          "macro_non_clean": 90.51006157969738
+        },
+        "qaf_gate": {
+          "clean": 74.95976483709956,
+          "macro_non_clean": 74.44857407213696
+        }
+      }
+    },
+    "ocid": {
+      "source": "<workspace>/.tmp_server_src/instances_ocid200.json",
+      "source_sha256": "0b5bfab630d758bf2184aaf81532512c453112932d358705a07ca1fe316dfe21",
+      "images_per_condition": 200,
+      "per_condition": {
+        "keep_all": {
+          "clean": {
+            "Objects Precision": 0.8644935832137317,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8464509984039791,
+            "obj_detected_075_percentage": 0.836473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8668042599052753,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.846203444112487,
+            "obj_detected_075_percentage": 0.8372581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8673252992971423,
+            "Objects Recall": 0.8729157697453284,
+            "Objects F-measure": 0.8509802739105343,
+            "obj_detected_075_percentage": 0.8383771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8681130742345264,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8476671125868316,
+            "obj_detected_075_percentage": 0.8316487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8644889770858605,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.8468223945076324,
+            "obj_detected_075_percentage": 0.835335674945969
+          },
+          "shift_4": {
+            "Objects Precision": 0.8637326120727451,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8461872182614129,
+            "obj_detected_075_percentage": 0.8330254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8613319520269664,
+            "Objects Recall": 0.860800817766173,
+            "Objects F-measure": 0.8402584970479876,
+            "obj_detected_075_percentage": 0.8274240375637435
+          },
+          "dropout": {
+            "Objects Precision": 0.8522607207447936,
+            "Objects Recall": 0.8421357633224638,
+            "Objects F-measure": 0.821131544190892,
+            "obj_detected_075_percentage": 0.8017018577827402
+          }
+        },
+        "fixed_depth_filter": {
+          "clean": {
+            "Objects Precision": 0.8714609304643893,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8524979445323235,
+            "obj_detected_075_percentage": 0.841473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8737303510362153,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.852240282611501,
+            "obj_detected_075_percentage": 0.8422581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8744617889385387,
+            "Objects Recall": 0.8725728024540195,
+            "Objects F-measure": 0.8569327086168509,
+            "obj_detected_075_percentage": 0.8433771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8749763069173953,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8536580742085822,
+            "obj_detected_075_percentage": 0.8366487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8702754931831095,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.852205621872363,
+            "obj_detected_075_percentage": 0.8403356749459691
+          },
+          "shift_4": {
+            "Objects Precision": 0.868757193982795,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8512015071766744,
+            "obj_detected_075_percentage": 0.8380254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8739593993832822,
+            "Objects Recall": 0.7480602652519273,
+            "Objects F-measure": 0.7793388675418429,
+            "obj_detected_075_percentage": 0.7187814260902496
+          },
+          "dropout": {
+            "Objects Precision": 1.0,
+            "Objects Recall": 0.025,
+            "Objects F-measure": 0.025,
+            "obj_detected_075_percentage": 0.025
+          }
+        },
+        "rule:valid_ratio>=0": {
+          "clean": {
+            "Objects Precision": 0.8644935832137317,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8464509984039791,
+            "obj_detected_075_percentage": 0.836473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8668042599052753,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.846203444112487,
+            "obj_detected_075_percentage": 0.8372581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8673252992971423,
+            "Objects Recall": 0.8729157697453284,
+            "Objects F-measure": 0.8509802739105343,
+            "obj_detected_075_percentage": 0.8383771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8681130742345264,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8476671125868316,
+            "obj_detected_075_percentage": 0.8316487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8644889770858605,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.8468223945076324,
+            "obj_detected_075_percentage": 0.835335674945969
+          },
+          "shift_4": {
+            "Objects Precision": 0.8637326120727451,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8461872182614129,
+            "obj_detected_075_percentage": 0.8330254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8613319520269664,
+            "Objects Recall": 0.860800817766173,
+            "Objects F-measure": 0.8402584970479876,
+            "obj_detected_075_percentage": 0.8274240375637435
+          },
+          "dropout": {
+            "Objects Precision": 0.8522607207447936,
+            "Objects Recall": 0.8421357633224638,
+            "Objects F-measure": 0.821131544190892,
+            "obj_detected_075_percentage": 0.8017018577827402
+          }
+        },
+        "rule:score>=0.501": {
+          "clean": {
+            "Objects Precision": 0.8644935832137317,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8464509984039791,
+            "obj_detected_075_percentage": 0.836473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8668042599052753,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.846203444112487,
+            "obj_detected_075_percentage": 0.8372581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8673252992971423,
+            "Objects Recall": 0.8729157697453284,
+            "Objects F-measure": 0.8509802739105343,
+            "obj_detected_075_percentage": 0.8383771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8681130742345264,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8476671125868316,
+            "obj_detected_075_percentage": 0.8316487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8644889770858605,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.8468223945076324,
+            "obj_detected_075_percentage": 0.835335674945969
+          },
+          "shift_4": {
+            "Objects Precision": 0.8637326120727451,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8461872182614129,
+            "obj_detected_075_percentage": 0.8330254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8613319520269664,
+            "Objects Recall": 0.860800817766173,
+            "Objects F-measure": 0.8402584970479876,
+            "obj_detected_075_percentage": 0.8274240375637435
+          },
+          "dropout": {
+            "Objects Precision": 0.8522607207447936,
+            "Objects Recall": 0.8421357633224638,
+            "Objects F-measure": 0.821131544190892,
+            "obj_detected_075_percentage": 0.8017018577827402
+          }
+        },
+        "rule:area_frac>=0.00175": {
+          "clean": {
+            "Objects Precision": 0.8644935832137317,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8464509984039791,
+            "obj_detected_075_percentage": 0.836473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8668042599052753,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.846203444112487,
+            "obj_detected_075_percentage": 0.8372581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8673252992971423,
+            "Objects Recall": 0.8729157697453284,
+            "Objects F-measure": 0.8509802739105343,
+            "obj_detected_075_percentage": 0.8383771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8681130742345264,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8476671125868316,
+            "obj_detected_075_percentage": 0.8316487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8644889770858605,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.8468223945076324,
+            "obj_detected_075_percentage": 0.835335674945969
+          },
+          "shift_4": {
+            "Objects Precision": 0.8637326120727451,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8461872182614129,
+            "obj_detected_075_percentage": 0.8330254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8613319520269664,
+            "Objects Recall": 0.860800817766173,
+            "Objects F-measure": 0.8402584970479876,
+            "obj_detected_075_percentage": 0.8274240375637435
+          },
+          "dropout": {
+            "Objects Precision": 0.8522607207447936,
+            "Objects Recall": 0.8421357633224638,
+            "Objects F-measure": 0.821131544190892,
+            "obj_detected_075_percentage": 0.8017018577827402
+          }
+        },
+        "rule:border_frac>=0": {
+          "clean": {
+            "Objects Precision": 0.8644935832137317,
+            "Objects Recall": 0.8684144142790643,
+            "Objects F-measure": 0.8464509984039791,
+            "obj_detected_075_percentage": 0.836473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8668042599052753,
+            "Objects Recall": 0.8697924729533519,
+            "Objects F-measure": 0.846203444112487,
+            "obj_detected_075_percentage": 0.8372581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.8673252992971423,
+            "Objects Recall": 0.8729157697453284,
+            "Objects F-measure": 0.8509802739105343,
+            "obj_detected_075_percentage": 0.8383771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.8681130742345264,
+            "Objects Recall": 0.8678212260751057,
+            "Objects F-measure": 0.8476671125868316,
+            "obj_detected_075_percentage": 0.8316487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.8644889770858605,
+            "Objects Recall": 0.8687844215165188,
+            "Objects F-measure": 0.8468223945076324,
+            "obj_detected_075_percentage": 0.835335674945969
+          },
+          "shift_4": {
+            "Objects Precision": 0.8637326120727451,
+            "Objects Recall": 0.8688888066167779,
+            "Objects F-measure": 0.8461872182614129,
+            "obj_detected_075_percentage": 0.8330254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.8613319520269664,
+            "Objects Recall": 0.860800817766173,
+            "Objects F-measure": 0.8402584970479876,
+            "obj_detected_075_percentage": 0.8274240375637435
+          },
+          "dropout": {
+            "Objects Precision": 0.8522607207447936,
+            "Objects Recall": 0.8421357633224638,
+            "Objects F-measure": 0.821131544190892,
+            "obj_detected_075_percentage": 0.8017018577827402
+          }
+        },
+        "per_instance_oracle": {
+          "clean": {
+            "Objects Precision": 0.9222449502111058,
+            "Objects Recall": 0.865909518930291,
+            "Objects F-measure": 0.8804652988583213,
+            "obj_detected_075_percentage": 0.841473388539565
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.923911166786742,
+            "Objects Recall": 0.867542708155562,
+            "Objects F-measure": 0.8802389460189829,
+            "obj_detected_075_percentage": 0.8422581691184632
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.9229379376359803,
+            "Objects Recall": 0.8700480993809832,
+            "Objects F-measure": 0.8832861023100924,
+            "obj_detected_075_percentage": 0.8433771530756825
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.9219085510044125,
+            "Objects Recall": 0.8651602463230647,
+            "Objects F-measure": 0.8791589637572147,
+            "obj_detected_075_percentage": 0.8366487801414272
+          },
+          "shift_2": {
+            "Objects Precision": 0.9220047764898759,
+            "Objects Recall": 0.8664522934771206,
+            "Objects F-measure": 0.8804697240639231,
+            "obj_detected_075_percentage": 0.8403356749459691
+          },
+          "shift_4": {
+            "Objects Precision": 0.9210646190611348,
+            "Objects Recall": 0.86677486496874,
+            "Objects F-measure": 0.8805385962318995,
+            "obj_detected_075_percentage": 0.8380254059665825
+          },
+          "hole_center": {
+            "Objects Precision": 0.9224008964737633,
+            "Objects Recall": 0.8580684806929604,
+            "Objects F-measure": 0.8755542841073857,
+            "obj_detected_075_percentage": 0.8324240375637434
+          },
+          "dropout": {
+            "Objects Precision": 0.9196917276374713,
+            "Objects Recall": 0.8398305749952389,
+            "Objects F-measure": 0.860082705244355,
+            "obj_detected_075_percentage": 0.8067018577827402
+          }
+        },
+        "qaf_gate": {
+          "clean": {
+            "Objects Precision": 0.8650926894783775,
+            "Objects Recall": 0.8588419544839839,
+            "Objects F-measure": 0.8401842855492411,
+            "obj_detected_075_percentage": 0.8314414809047161
+          },
+          "missing_0.10": {
+            "Objects Precision": 0.8676235059442804,
+            "Objects Recall": 0.8633761219635196,
+            "Objects F-measure": 0.8425744295736137,
+            "obj_detected_075_percentage": 0.8325750009794127
+          },
+          "missing_0.25": {
+            "Objects Precision": 0.868255759160236,
+            "Objects Recall": 0.8688676210215619,
+            "Objects F-measure": 0.8488815678393957,
+            "obj_detected_075_percentage": 0.8352299857005739
+          },
+          "noise_0.02": {
+            "Objects Precision": 0.868054886462696,
+            "Objects Recall": 0.8578328715459252,
+            "Objects F-measure": 0.8409981584532684,
+            "obj_detected_075_percentage": 0.8264396298146298
+          },
+          "shift_2": {
+            "Objects Precision": 0.8645541612606108,
+            "Objects Recall": 0.857944174672583,
+            "Objects F-measure": 0.8395417423697116,
+            "obj_detected_075_percentage": 0.8300096496640614
+          },
+          "shift_4": {
+            "Objects Precision": 0.8642231404309605,
+            "Objects Recall": 0.8563675459167541,
+            "Objects F-measure": 0.8381746035179781,
+            "obj_detected_075_percentage": 0.8261944787238905
+          },
+          "hole_center": {
+            "Objects Precision": 0.8615845081310779,
+            "Objects Recall": 0.8507380294598126,
+            "Objects F-measure": 0.8337521338224588,
+            "obj_detected_075_percentage": 0.8197330390198038
+          },
+          "dropout": {
+            "Objects Precision": 0.853089288824867,
+            "Objects Recall": 0.835110581177341,
+            "Objects F-measure": 0.8171891822735224,
+            "obj_detected_075_percentage": 0.7986451881451881
+          }
+        }
+      },
+      "summary": {
+        "keep_all": {
+          "clean": 84.6450998403979,
+          "macro_non_clean": 84.2750069231111
+        },
+        "fixed_depth_filter": {
+          "clean": 85.24979445323235,
+          "macro_non_clean": 72.43681517182591
+        },
+        "rule:valid_ratio>=0": {
+          "clean": 84.6450998403979,
+          "macro_non_clean": 84.2750069231111
+        },
+        "rule:score>=0.501": {
+          "clean": 84.6450998403979,
+          "macro_non_clean": 84.2750069231111
+        },
+        "rule:area_frac>=0.00175": {
+          "clean": 84.6450998403979,
+          "macro_non_clean": 84.2750069231111
+        },
+        "rule:border_frac>=0": {
+          "clean": 84.6450998403979,
+          "macro_non_clean": 84.2750069231111
+        },
+        "per_instance_oracle": {
+          "clean": 88.04652988583213,
+          "macro_non_clean": 87.7047045961979
+        },
+        "qaf_gate": {
+          "clean": 84.01842855492411,
+          "macro_non_clean": 83.73016882642784
+        }
+      }
+    }
+  }
+}

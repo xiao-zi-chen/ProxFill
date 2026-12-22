@@ -1,0 +1,31 @@
+name: Reproduction question
+description: Report a score, mask, input or environment difference
+title: "[Reproduction] "
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Which step differs?
+      options:
+        - Installation or CLI
+        - XYZ filling
+        - Corruption mask or severity
+        - Frozen model inference
+        - Archived numerical audit or viewer
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed values
+      description: Include table, model, dataset, frame ID, requested and achieved removal, seed and filter setting when available.
+    validations:
+      required: true
+  - type: textarea
+    id: run
+    attributes:
+      label: Minimal command and environment
+      description: Include the Git commit, Python, NumPy, OpenCV and hardware. Omit usernames, absolute paths, private logs and dataset contents.
+      render: text
+    validations:
+      required: true

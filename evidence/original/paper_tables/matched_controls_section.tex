@@ -1,0 +1,34 @@
+\clearpage
+\section{Locality with an identical fill mask}
+\label{app:matched-controls}
+
+The preceding shuffled-depth experiment moves the zeros that remain after filling.
+To isolate spatial assignment, we now freeze ProxFill's filled-pixel set
+$T=\{p:z_p\le0,\ d(p)\le8\}$ before constructing any control. Every filled
+variant changes exactly $T$: valid measurements and the unfilled hole interiors
+remain bitwise unchanged. The input RGB, checkpoint and corruption are shared.
+
+\paragraph{Two matched contrasts.} Shuffling the copied XYZ triplets only within
+$T$ preserves the full multiset of three-dimensional points while breaking the
+association between a point and its neighbouring image region. A second pair
+backprojects either the nearest-neighbour depths or a permutation of those same
+positive depths onto the target camera rays. Within this pair, both the fill mask
+and depth multiset are identical, and only the depth-to-ray assignment changes.
+These interventions retain the original zeros outside $T$.
+
+\input{appendix_tables/matched_controls}
+
+\paragraph{What the controls establish.} On OSD, ray-projected nearest depth and
+copied local XYZ give similar accuracy, while both shuffled variants lose ground,
+especially with added missing depth. This supports the importance of local
+image--geometry correspondence; it does not show that copying the source ray is
+necessary. A global permutation is a deliberately strong nonlocal perturbation,
+so this comparison does not establish optimality over other local completion rules.
+
+\paragraph{Calibration and repetition.} The OSD camera-ray fit is checked against
+valid input points on every frame (maximum residual below $0.1$ pixel). The OCID
+organized clouds do not satisfy this pinhole fit to that tolerance, so we report
+only the exact XYZ-copy and triplet-shuffle contrast there. No approximate ray
+control is treated as exact. The three OSD runs keep the corruption, permutation
+and clustering seeds fixed; their standard deviations measure inference variation,
+not uncertainty over possible shuffles or scene sampling. No parameter is retuned.

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxfill"
+version = "1.0.0"
+description = "Training-free local XYZ copying for RGB-D instance segmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "opencv-python-headless>=4.8,<5"]
+
+[project.urls]
+Repository = "https://github.com/xiao-zi-chen/ProxFill"
+Documentation = "https://github.com/xiao-zi-chen/ProxFill/blob/main/docs/inference.md"
+Issues = "https://github.com/xiao-zi-chen/ProxFill/issues"
+
+[project.scripts]
+proxfill = "proxfill.__main__:main"
+
+[project.optional-dependencies]
+metrics = ["scipy>=1.10"]
+test = ["pytest>=7", "scipy>=1.10", "Pillow>=10"]
+inference = ["scipy>=1.10", "easydict==1.13", "transforms3d==0.4.2", "PyYAML>=6", "Pillow>=10", "scikit-image>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

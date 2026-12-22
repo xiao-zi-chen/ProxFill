@@ -1,0 +1,97 @@
+{
+  "tau": 8.0,
+  "resamples": 10000,
+  "seed": 20260916,
+  "datasets": {
+    "ocid/held_out": {
+      "frames": 1570,
+      "source": "..\\qaf_artifacts\\gated_ocid_heldout_full.json",
+      "comparisons": {
+        "sev0|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 0.2960521114086718,
+          "ci_low_pp": 0.07232185039052279,
+          "ci_high_pp": 0.5511097629934827,
+          "p_delta_positive": 0.9957,
+          "significant": true
+        },
+        "sev0|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 0.5960980514792472,
+          "ci_low_pp": 0.37711846448215536,
+          "ci_high_pp": 0.8459075561849544,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 0.7938469759528305,
+          "ci_low_pp": 0.5703473498795611,
+          "ci_high_pp": 1.0356148900382098,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": -0.0944139695445477,
+          "ci_low_pp": -0.31628034528348054,
+          "ci_high_pp": 0.1493266260851353,
+          "p_delta_positive": 0.2093,
+          "significant": false
+        },
+        "sev0|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 0.3407325577540127,
+          "ci_low_pp": -0.038941378213306406,
+          "ci_high_pp": 0.7408748858780038,
+          "p_delta_positive": 0.961,
+          "significant": false
+        },
+        "sev0|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": 0.5395069655289331,
+          "ci_low_pp": 0.22534963870756397,
+          "ci_high_pp": 0.8808612784050189,
+          "p_delta_positive": 0.9995,
+          "significant": true
+        },
+        "sev0.2|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 3.211161090530183,
+          "ci_low_pp": 2.791622433609309,
+          "ci_high_pp": 3.611043166388766,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 4.381592541808495,
+          "ci_low_pp": 3.8464209402297564,
+          "ci_high_pp": 4.941606835404834,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 8.910974274484552,
+          "ci_low_pp": 8.384676917652499,
+          "ci_high_pp": 9.433163928170254,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": 5.265022022410862,
+          "ci_low_pp": 4.6546778891084175,
+          "ci_high_pp": 5.892713706297112,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 4.897831530004529,
+          "ci_low_pp": 4.152193078725661,
+          "ci_high_pp": 5.643539852988308,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": 1.046585729142275,
+          "ci_low_pp": 0.5910710423168272,
+          "ci_high_pp": 1.5262700614311338,
+          "p_delta_positive": 1.0,
+          "significant": true
+        }
+      }
+    }
+  }
+}

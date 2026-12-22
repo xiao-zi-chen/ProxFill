@@ -1,0 +1,235 @@
+{
+  "source_sha256": {
+    "uois_osd111.json": "54d5690f6cab5d8e980ae32f78fc6217f1cd246fbe6baaf7979cc98e61cf502f",
+    "uois_ocid_heldout200.json": "768a8514c1e0aa865fdf6774fd6095bc1d7d27ad6df9488342094d8ce9e17d63"
+  },
+  "audited_summary_means": 168,
+  "numeric_cells": 72,
+  "official_checkpoint_sha256": {
+    "DepthSeedingNetwork_3D_TOD_checkpoint.pth": "254432a01a4677409b3cccde894b83248bb462313785d0246b6117d051cad737",
+    "RRN_OID_checkpoint.pth": "8fcc1162b3634079ca9a9e11a22e997db0f62d6de13dbb39066bdf368fb72088",
+    "RRN_TOD_checkpoint.pth": "5e5b4c60c206d9ba836b642bbdc5d5529d16e7af62a30ed66a8ce375e869e7bb"
+  },
+  "datasets": {
+    "osd": {
+      "sev0|tau0|dsn_imp": {
+        "Objects Precision": 0.860045242646308,
+        "Objects Recall": 0.8231632952223497,
+        "Objects F-measure": 0.8332013728833192,
+        "Boundary Precision": 0.7462992427622572,
+        "Boundary Recall": 0.6834561012599317,
+        "Boundary F-measure": 0.7052753633525132,
+        "obj_detected_075_percentage": 0.7479515229515228
+      },
+      "sev0|tau0|uois3d_oid": {
+        "Objects Precision": 0.8544961232533861,
+        "Objects Recall": 0.8415655512414297,
+        "Objects F-measure": 0.8401416587974411,
+        "Boundary Precision": 0.7939430195690623,
+        "Boundary Recall": 0.7382490824844385,
+        "Boundary F-measure": 0.7564278884442964,
+        "obj_detected_075_percentage": 0.737912912912913
+      },
+      "sev0|tau8|dsn_imp": {
+        "Objects Precision": 0.812577458463415,
+        "Objects Recall": 0.850925804925225,
+        "Objects F-measure": 0.826718226435649,
+        "Boundary Precision": 0.6566829080822935,
+        "Boundary Recall": 0.664793416009853,
+        "Boundary F-measure": 0.6573728885410812,
+        "obj_detected_075_percentage": 0.7602102102102102
+      },
+      "sev0|tau8|uois3d_oid": {
+        "Objects Precision": 0.8120405900740424,
+        "Objects Recall": 0.8609913182597847,
+        "Objects F-measure": 0.8316313684243188,
+        "Boundary Precision": 0.7278781975750817,
+        "Boundary Recall": 0.7638331379243988,
+        "Boundary F-measure": 0.7401616384013876,
+        "obj_detected_075_percentage": 0.7550622050622049
+      },
+      "sev0|tau1e+09|dsn_imp": {
+        "Objects Precision": 0.648407551360814,
+        "Objects Recall": 0.8366773726213717,
+        "Objects F-measure": 0.7123976343287659,
+        "Boundary Precision": 0.5423112395795758,
+        "Boundary Recall": 0.6457099085190897,
+        "Boundary F-measure": 0.5712098847969469,
+        "obj_detected_075_percentage": 0.7463266838266837
+      },
+      "sev0|tau1e+09|uois3d_oid": {
+        "Objects Precision": 0.637630549998288,
+        "Objects Recall": 0.84292235853073,
+        "Objects F-measure": 0.7068366847484916,
+        "Boundary Precision": 0.5705219281046122,
+        "Boundary Recall": 0.7434571307667268,
+        "Boundary F-measure": 0.6232386688476005,
+        "obj_detected_075_percentage": 0.7384009009009008
+      },
+      "sev0.2|tau0|dsn_imp": {
+        "Objects Precision": 0.6997851015265933,
+        "Objects Recall": 0.6178669765146712,
+        "Objects F-measure": 0.6535019739051868,
+        "Boundary Precision": 0.3313861507704177,
+        "Boundary Recall": 0.43338440712198756,
+        "Boundary F-measure": 0.36960664958572564,
+        "obj_detected_075_percentage": 0.4611379236379236
+      },
+      "sev0.2|tau0|uois3d_oid": {
+        "Objects Precision": 0.6992671232030944,
+        "Objects Recall": 0.7057166305927394,
+        "Objects F-measure": 0.7000363782489942,
+        "Boundary Precision": 0.4320195402832196,
+        "Boundary Recall": 0.5754658632967292,
+        "Boundary F-measure": 0.4848365975238681,
+        "obj_detected_075_percentage": 0.560092235092235
+      },
+      "sev0.2|tau8|dsn_imp": {
+        "Objects Precision": 0.7980912826625692,
+        "Objects Recall": 0.8484219928361193,
+        "Objects F-measure": 0.8216029150623345,
+        "Boundary Precision": 0.6048397172932228,
+        "Boundary Recall": 0.6502306611401834,
+        "Boundary F-measure": 0.6222179329103853,
+        "obj_detected_075_percentage": 0.7519787644787643
+      },
+      "sev0.2|tau8|uois3d_oid": {
+        "Objects Precision": 0.8036786540401392,
+        "Objects Recall": 0.8600929374704049,
+        "Objects F-measure": 0.829680305255304,
+        "Boundary Precision": 0.687410220767369,
+        "Boundary Recall": 0.7541104096886391,
+        "Boundary F-measure": 0.7124300752277024,
+        "obj_detected_075_percentage": 0.7513352638352637
+      },
+      "sev0.2|tau1e+09|dsn_imp": {
+        "Objects Precision": 0.6100350546582114,
+        "Objects Recall": 0.8407582962754551,
+        "Objects F-measure": 0.6886173771867086,
+        "Boundary Precision": 0.4873710147411307,
+        "Boundary Recall": 0.6443646736153101,
+        "Boundary F-measure": 0.5361730013056315,
+        "obj_detected_075_percentage": 0.7518232518232518
+      },
+      "sev0.2|tau1e+09|uois3d_oid": {
+        "Objects Precision": 0.5996796553247735,
+        "Objects Recall": 0.8491386095663169,
+        "Objects F-measure": 0.6831069418248726,
+        "Boundary Precision": 0.5168489233690776,
+        "Boundary Recall": 0.7489874159055296,
+        "Boundary F-measure": 0.5883997088182217,
+        "obj_detected_075_percentage": 0.7469540969540968
+      }
+    },
+    "ocid": {
+      "sev0|tau0|dsn_imp": {
+        "Objects Precision": 0.9158935358278653,
+        "Objects Recall": 0.9122095390529542,
+        "Objects F-measure": 0.9134926015822606,
+        "Boundary Precision": 0.8943298832323808,
+        "Boundary Recall": 0.8247528991759977,
+        "Boundary F-measure": 0.8553285268151586,
+        "obj_detected_075_percentage": 0.8116925760428083
+      },
+      "sev0|tau0|uois3d_oid": {
+        "Objects Precision": 0.8873091032209013,
+        "Objects Recall": 0.9060528601534369,
+        "Objects F-measure": 0.8962395068273789,
+        "Boundary Precision": 0.8673418504355698,
+        "Boundary Recall": 0.7986233342595981,
+        "Boundary F-measure": 0.8288644041625344,
+        "obj_detected_075_percentage": 0.8052663523482022
+      },
+      "sev0|tau8|dsn_imp": {
+        "Objects Precision": 0.9017670873796948,
+        "Objects Recall": 0.900540676351255,
+        "Objects F-measure": 0.8978629141170689,
+        "Boundary Precision": 0.8655814739939208,
+        "Boundary Recall": 0.7929440332608538,
+        "Boundary F-measure": 0.8243223046583816,
+        "obj_detected_075_percentage": 0.7879315251097371
+      },
+      "sev0|tau8|uois3d_oid": {
+        "Objects Precision": 0.8826021645144099,
+        "Objects Recall": 0.8957759648177478,
+        "Objects F-measure": 0.886885313011924,
+        "Boundary Precision": 0.8543536682085553,
+        "Boundary Recall": 0.7820605268356925,
+        "Boundary F-measure": 0.8132328740475913,
+        "obj_detected_075_percentage": 0.7827103974886482
+      },
+      "sev0|tau1e+09|dsn_imp": {
+        "Objects Precision": 0.8972031718278579,
+        "Objects Recall": 0.8790728216081066,
+        "Objects F-measure": 0.8788153347697906,
+        "Boundary Precision": 0.8518046366944735,
+        "Boundary Recall": 0.7732837946704865,
+        "Boundary F-measure": 0.804640216501982,
+        "obj_detected_075_percentage": 0.7615533800135194
+      },
+      "sev0|tau1e+09|uois3d_oid": {
+        "Objects Precision": 0.877959852315892,
+        "Objects Recall": 0.8782691243636228,
+        "Objects F-measure": 0.8704598201774462,
+        "Boundary Precision": 0.8427639097577795,
+        "Boundary Recall": 0.7683819235425426,
+        "Boundary F-measure": 0.7977278622035371,
+        "obj_detected_075_percentage": 0.7633210380950319
+      },
+      "sev0.2|tau0|dsn_imp": {
+        "Objects Precision": 0.7954168606245301,
+        "Objects Recall": 0.7163089717248019,
+        "Objects F-measure": 0.7247024963620922,
+        "Boundary Precision": 0.5993562151718289,
+        "Boundary Recall": 0.6139957315776872,
+        "Boundary F-measure": 0.5823457361940646,
+        "obj_detected_075_percentage": 0.5531787286930476
+      },
+      "sev0.2|tau0|uois3d_oid": {
+        "Objects Precision": 0.7989851553873497,
+        "Objects Recall": 0.7485719353886442,
+        "Objects F-measure": 0.7567904613402285,
+        "Boundary Precision": 0.6474227457911974,
+        "Boundary Recall": 0.6549421324106232,
+        "Boundary F-measure": 0.6345499500875152,
+        "obj_detected_075_percentage": 0.6024238367196958
+      },
+      "sev0.2|tau8|dsn_imp": {
+        "Objects Precision": 0.8765078813574126,
+        "Objects Recall": 0.8903226635245326,
+        "Objects F-measure": 0.8763842232476483,
+        "Boundary Precision": 0.8251225518804631,
+        "Boundary Recall": 0.7860788378295718,
+        "Boundary F-measure": 0.7954705523764494,
+        "obj_detected_075_percentage": 0.7800276617302546
+      },
+      "sev0.2|tau8|uois3d_oid": {
+        "Objects Precision": 0.8546616981647149,
+        "Objects Recall": 0.887081166378764,
+        "Objects F-measure": 0.8638908886004079,
+        "Boundary Precision": 0.8066707540170277,
+        "Boundary Recall": 0.7751692117638385,
+        "Boundary F-measure": 0.7795803065789673,
+        "obj_detected_075_percentage": 0.7744002660351345
+      },
+      "sev0.2|tau1e+09|dsn_imp": {
+        "Objects Precision": 0.8799377775859507,
+        "Objects Recall": 0.8616453145641516,
+        "Objects F-measure": 0.8569005947034188,
+        "Boundary Precision": 0.8116611065787228,
+        "Boundary Recall": 0.7524126524200043,
+        "Boundary F-measure": 0.7737721183617924,
+        "obj_detected_075_percentage": 0.7489407223538416
+      },
+      "sev0.2|tau1e+09|uois3d_oid": {
+        "Objects Precision": 0.8607025783005574,
+        "Objects Recall": 0.8623392490344721,
+        "Objects F-measure": 0.8497243392251811,
+        "Boundary Precision": 0.8080817303423165,
+        "Boundary Recall": 0.7518337767667262,
+        "Boundary F-measure": 0.7689163743647434,
+        "obj_detected_075_percentage": 0.7475619666066649
+      }
+    }
+  }
+}

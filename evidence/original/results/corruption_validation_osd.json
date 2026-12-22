@@ -1,0 +1,67 @@
+{
+  "dataset": "osd",
+  "frames": 60,
+  "bank_size": 1419,
+  "severities": {
+    "0.05": {
+      "native": {
+        "missing_fraction": 0.24266802300347223,
+        "components": 48.9,
+        "mean_area": 2016.9063270337272,
+        "border_affinity": 2.820604322067724
+      },
+      "sensor_calibrated": {
+        "missing_fraction": 0.28185980902777774,
+        "components": 75.53333333333333,
+        "mean_area": 1274.8122249700996,
+        "border_affinity": 2.5096357993740246
+      },
+      "iid": {
+        "missing_fraction": 0.28059933810763893,
+        "components": 9267.783333333333,
+        "mean_area": 9.314456003637344,
+        "border_affinity": 2.494548054705454
+      }
+    },
+    "0.1": {
+      "native": {
+        "missing_fraction": 0.24266802300347223,
+        "components": 48.9,
+        "mean_area": 2016.9063270337272,
+        "border_affinity": 2.820604322067724
+      },
+      "sensor_calibrated": {
+        "missing_fraction": 0.31984391276041674,
+        "components": 89.7,
+        "mean_area": 1175.5740356608214,
+        "border_affinity": 2.2811309776611535
+      },
+      "iid": {
+        "missing_fraction": 0.31846402994791667,
+        "components": 14581.65,
+        "mean_area": 6.7180248018013025,
+        "border_affinity": 2.2466700777870794
+      }
+    },
+    "0.2": {
+      "native": {
+        "missing_fraction": 0.24266802300347223,
+        "components": 48.9,
+        "mean_area": 2016.9063270337272,
+        "border_affinity": 2.820604322067724
+      },
+      "sensor_calibrated": {
+        "missing_fraction": 0.39501106770833333,
+        "components": 108.06666666666666,
+        "mean_area": 1172.4286377133337,
+        "border_affinity": 1.9550676461781982
+      },
+      "iid": {
+        "missing_fraction": 0.39418918185763885,
+        "components": 16236.483333333334,
+        "mean_area": 7.468263574638799,
+        "border_affinity": 1.8943730085240311
+      }
+    }
+  }
+}

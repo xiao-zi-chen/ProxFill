@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProxFill | Explore one real RGB-D frame</title>
+<style>
+:root {--ink:#182e39;--sea:#007e70;--dim:#516976;--line:#cfdddc;--pale:#eef5f3;--berry:#84395b;--point:#34475e;--gold:#c65627}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif;background:#f7f9f7}
+main,nav,footer{width:min(1130px,94vw);margin:auto}a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:4px}nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 0;flex-wrap:wrap;border-bottom:1px solid var(--line)}nav strong{font-weight:750;display:flex;letter-spacing:-.4px;gap:10px;font-size:19px;align-items:center}nav span{display:flex;gap:19px;flex-wrap:wrap;align-items:center;font-size:14px;font-weight:600}
+h1{font:600 clamp(32px,4.5vw,54px)/1.05 Georgia,serif;letter-spacing:-1.5px;margin:9px 0 14px}h2{font-size:22px;letter-spacing:-.5px;margin:5px 0}p{color:var(--dim);margin:6px 0 12px}.eyebrow{letter-spacing:1.9px;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--sea)}
+header{margin:32px 0 25px}header p{max-width:790px;font-size:17px}.paper{display:grid;grid-template-columns:1.8fr 1fr;background:white;box-shadow:0 7px 28px #16384007;border:1px solid var(--line);border-radius:17px;overflow:hidden}
+.area,aside{padding:24px;min-width:0}aside{border-left:1px solid var(--line);background:linear-gradient(115deg,#f0f7f5,#fbfcfa)}
+.label,.legend, .flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.flex{justify-content:space-between}
+.mono,output,.nums,b{font-variant-numeric:tabular-nums}.mono{font:14px/1.5 ui-monospace,Consolas,monospace}.small,small{font-size:13px;color:var(--dim)}
+#board{display:block;width:100%;aspect-ratio:41/19;background:white;cursor:crosshair;outline-offset:4px;touch-action:manipulation}
+#board:focus-visible,button:focus-visible{outline:3px solid var(--gold)}.legend{margin:8px 0 13px;gap:7px 17px;color:var(--dim);font-size:13px}.legend span:before{content:'';display:inline-block;height:10px;width:10px;background:var(--c);border-radius:2px;margin-right:6px}
+button{border:1px solid #95b0b1;color:var(--ink);background:white;font:600 13px/1.4 system-ui;cursor:pointer;border-radius:7px;padding:6px 11px}
+button:hover,button[aria-pressed="true"]{background:#194951;color:white;border-color:transparent}button:active{background:#007e70}
+output{font-size:31px;font-weight:700;letter-spacing:-1px;color:var(--sea)}
+input[type=range]{width:100%;accent-color:var(--sea);height:24px;margin:11px 0 4px;cursor:pointer}
+hr{border:none;border-top:1px solid var(--line);margin:19px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0 3px;gap:8px}.stats b{font-size:25px;display:block;line-height:1.08}
+#pick{font-size:14px;font-weight:600}#status{font-size:22px;font-weight:700;margin:7px 0;line-height:1.24}#math{font-size:14px;color:var(--dim)}#xyz{font-size:14px;padding:8px 0;font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+#explain{font-size:14px;margin-bottom:4px}.foot{margin:13px 0 0;font-size:13px;color:var(--dim)}
+.context{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:32px 0;border-bottom:1px solid var(--line)}
+.context p{font-size:15px}.link{font-size:14px;font-weight:650}
+footer{font-size:13px;color:var(--dim);padding:18px 0 35px}code{font-family:ui-monospace,monospace;font-size:.9em}
+@media(max-width:860px){.paper,.context{grid-template-columns:1fr}.area,aside{padding:18px}aside{border-left:0;border-top:1px solid var(--line)}.context{gap:18px}header{margin-top:24px}}
+@media(max-width:490px){nav span{gap:13px;font-size:13px}.area{padding:13px}.legend{gap:6px 12px}h1{font-size:33px}.stats b{font-size:21px}header p{font-size:15px}}
+</style>
+</head>
+<body>
+<nav><strong><svg viewBox="0 0 36 30" width="36" height="30" aria-hidden="true"><path d="M1,5H15V25H1 M35,5H23V25H35" fill="#34475e"/><path d="M11,5H16V25H11 M21,5H26V25H21" fill="#04ae93"/><circle cx="18.5" cy="15" r="2" fill="#84395b"/></svg> ProxFill</strong>
+<span><a href="ProxFill.pdf" data-zh="英文论文">Paper</a><a href="results.html" data-zh="逐帧结果">Frame results</a><a href="https://github.com/xiao-zi-chen/ProxFill">GitHub</a><button type="button" id="lang">中文</button></span></nav>
+<main>
+<header><div class="eyebrow" data-zh="ICLR 2027　/　图 3　/　像素交互实验">ICLR 2027　/　Figure 3　/　Interactive experiment</div>
+<h1 data-zh="缺失的像素从哪里取值？">Where does a missing pixel get its XYZ?</h1>
+<p data-zh="移动半径滑块，观察空洞如何从边缘向内填补。选一个位置，查看最近的实测点。已填的点不能再给其他像素提供坐标。">Move the radius slider to fill the gap from its edges. Select a pixel to see its nearest recorded point. Copied points never become donors.</p></header>
+<section class="paper" aria-label="Interactive experiment">
+<div class="area">
+<div class="flex"><b data-zh="OSD 原生深度">Native OSD depth</b><span class="small mono">learn21 · 41 × 19 px</span></div>
+<div class="legend"><span style="--c:var(--point)" data-zh="实测">Measured</span><span style="--c:var(--sea)" data-zh="已复制">Copied</span><span style="--c:var(--berry)" data-zh="超出门控">Outside gate</span><span style="--c:var(--gold)" data-zh="零值输入">Zero input</span></div>
+<svg role="group" aria-label="41 by 19 pixel window. Click or use arrow keys to select a pixel." id="board" viewBox="0 0 820 380" tabindex="0"></svg>
+<div class="flex foot"><div class="label"><button id="p" data-zh="选择 p">Select p</button><button id="r" data-zh="选择 r">Select r</button></div>
+<span data-zh="点击像素或用方向键选择">Click a cell or use the arrow keys</span></div>
+<div class="stats small"><span><b id="n">302</b><span data-zh="原始缺失">Missing at input</span></span>
+<span><b style="color:var(--sea)" id="filled"></b><span data-zh="已复制">Copied</span></span>
+<span><b style="color:var(--berry)" id="remaining"></b><span data-zh="仍缺失">Still missing</span></span></div>
+</div>
+<aside>
+<div class="flex"><label for="tau"><b data-zh="门控半径">Distance gate</b></label><output id="val" for="tau"></output></div>
+<input aria-label="Radius in pixels" type="range" min="0" max="12" step="1" value="8" id="tau">
+<div class="flex"><button data-radius="0" data-zh="0 · 零值">0 · Zero</button><button data-radius="4">4 px</button><button data-radius="8" data-zh="8 · 论文值">8 · Paper</button><button data-radius="12">12 px</button></div>
+<hr>
+<div aria-live="polite">
+<div class="eyebrow" id="pick"></div>
+<div id="status"></div>
+<div id="math" class="mono"></div>
+<div id="xyz"></div>
+<p id="explain"></p>
+</div>
+<hr>
+<p class="small" data-zh="在原始 640 × 480 图像上计算最近邻。白色圆环标出目标，连线另一端的方框标出供体。界外供体用坐标表示。">The search runs on the original 640 × 480 frame. A white ring marks the target, a square the donor. Off-window donors are listed by coordinate.</p>
+</aside>
+</section>
+<section class="context">
+<div><div class="eyebrow" data-zh="一帧中的几何">One frame</div><h2 data-zh="隔三列，结果就不同">Three columns apart</h2>
+<p data-zh="第 176 行中，像素 p 的供体在左侧五列、下方三行，近似距离为 5.79 像素。像素 r 的距离是 8.59。半径为 8 时，只有 p 可以复制。">On row 176, the donor for p lies five columns left and three rows down. Its approximate distance is 5.79 pixels. The nearest measurement for r is 8.59 pixels away. At radius 8, only p receives a copy.</p>
+<a class="link" href="ProxFill.pdf#page=6" data-zh="查看论文中的图 3 →">Read Figure 3 in the paper →</a></div>
+<div><div class="eyebrow" data-zh="整组实验">Across frames</div><h2 data-zh="复制坐标后，分割是否改善？">Does the segmentation improve?</h2>
+<p data-zh="本页只展示输入几何。它不在浏览器中重新运行分割。用逐帧结果页查看表 5 和表 39 的 7,346 条配对记录，可按指标筛选，查看最大增益与最大损失。">This page replays the input transformation only. The results viewer holds 7,346 paired records behind Tables 5 and 39. Choose a metric and sort by the largest gains or the largest losses.</p>
+<a class="link" href="results.html" data-zh="查看冻结 UCN 的逐帧结果 →">View the frozen UCN results →</a></div>
+</section>
+</main>
+<footer data-zh="图像坐标从零开始，原点 (198, 167)。使用 OpenCV 4.12 的带标签 5 × 5 近似 L2 距离。计算用全精度，坐标只在显示时取整。">Zero-based coordinates. Window origin (198, 167). OpenCV 4.12 labelled 5 × 5 L2 approximation. Whole-frame assignments were checked at every displayed radius. XYZ values below are rounded in metres.</footer>
+<script id="sample" type="application/json">{"source":"learn21","x":198,"y":167,"w":41,"h":19,"rows":[[0,0,0,0,0,0,0,0,0,0,0,[1.0,"208,167"],[1.399994,"209,168"],[2.196899,"209,168"],[3.196899,"209,168"],[4.196899,"209,168"],[5.196899,"209,168"],[6.196899,"209,168"],[7.196899,"209,168"],[8.0,"225,167"],[7.0,"225,167"],[6.0,"225,167"],[5.0,"225,167"],[4.0,"225,167"],[3.0,"225,167"],[2.0,"225,167"],[1.0,"225,167"],0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,168"],[2.0,"209,168"],[3.0,"209,168"],[4.0,"209,168"],[5.0,"209,168"],[6.0,"209,168"],[7.0,"209,168"],[8.0,"209,168"],[7.0,"225,168"],[6.0,"225,168"],[5.0,"225,168"],[4.0,"225,168"],[3.0,"225,168"],[2.0,"225,168"],[1.0,"225,168"],0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,169"],[2.0,"209,169"],[3.0,"209,169"],[4.0,"209,169"],[5.0,"209,169"],[6.0,"209,169"],[7.0,"209,169"],[8.0,"209,169"],[7.196899,"225,168"],[6.196899,"225,168"],[5.196899,"225,168"],[4.196899,"225,168"],[3.196899,"225,168"],[2.196899,"225,168"],[1.399994,"225,168"],[1.0,"225,168"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,170"],[2.0,"209,170"],[3.0,"209,170"],[4.0,"209,170"],[5.0,"209,170"],[6.0,"209,170"],[7.0,"209,170"],[8.0,"209,170"],[7.393799,"225,168"],[6.393799,"225,168"],[5.393799,"225,168"],[4.393799,"225,168"],[3.596893,"225,168"],[2.799988,"225,168"],[2.0,"226,170"],[1.0,"226,170"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,171"],[2.0,"209,171"],[3.0,"209,171"],[4.0,"209,171"],[5.0,"209,171"],[6.0,"209,171"],[7.0,"209,171"],[8.0,"209,171"],[7.590698,"225,168"],[6.590698,"225,168"],[5.793793,"225,168"],[4.996887,"225,168"],[4.0,"226,171"],[3.0,"226,171"],[2.0,"226,171"],[1.0,"226,171"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,172"],[2.0,"209,172"],[3.0,"209,172"],[4.0,"209,172"],[5.0,"209,172"],[6.0,"209,172"],[7.0,"209,172"],[8.0,"209,172"],[7.990692,"225,168"],[7.0,"226,172"],[6.0,"226,172"],[5.0,"226,172"],[4.0,"226,172"],[3.0,"226,172"],[2.0,"226,172"],[1.0,"226,172"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,173"],[2.0,"209,173"],[3.0,"209,173"],[4.0,"209,173"],[5.0,"209,173"],[6.0,"209,173"],[7.0,"209,173"],[8.0,"209,173"],[8.0,"226,173"],[7.0,"226,173"],[6.0,"226,173"],[5.0,"226,173"],[4.0,"226,173"],[3.0,"226,173"],[2.0,"226,173"],[1.0,"226,173"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,174"],[2.0,"209,174"],[3.0,"209,174"],[4.0,"209,174"],[5.0,"209,174"],[6.0,"209,174"],[7.0,"209,174"],[8.0,"209,174"],[8.196899,"226,173"],[7.196899,"226,173"],[6.196899,"226,173"],[5.196899,"226,173"],[4.196899,"226,173"],[3.196899,"226,173"],[2.196899,"226,173"],[1.399994,"226,173"],[1.0,"226,173"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,175"],[2.0,"209,175"],[3.0,"209,175"],[4.0,"209,175"],[5.0,"209,175"],[6.0,"209,175"],[7.0,"209,175"],[7.990692,"210,179"],[8.393799,"226,173"],[7.393799,"226,173"],[6.393799,"226,173"],[5.393799,"226,173"],[4.393799,"226,173"],[3.596893,"226,173"],[2.799988,"226,173"],[2.0,"227,175"],[1.0,"227,175"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,176"],[2.0,"209,176"],[3.0,"209,176"],[4.0,"209,176"],[4.996887,"210,179"],[5.793793,"210,179"],[6.590698,"210,179"],[7.590698,"210,179"],[8.590698,"226,179"],[7.590698,"226,179"],[6.590698,"226,173"],[5.793793,"226,173"],[4.996887,"226,173"],[4.0,"227,176"],[3.0,"227,176"],[2.0,"227,176"],[1.0,"227,176"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,177"],[2.0,"209,177"],[2.799988,"210,179"],[3.596893,"210,179"],[4.393799,"210,179"],[5.393799,"210,179"],[6.393799,"210,179"],[7.393799,"210,179"],[8.393799,"226,179"],[7.393799,"226,179"],[6.393799,"226,179"],[5.393799,"226,179"],[4.393799,"226,179"],[3.596893,"226,179"],[2.799988,"226,179"],[2.0,"227,177"],[1.0,"227,177"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"209,178"],[1.399994,"210,179"],[2.196899,"210,179"],[3.196899,"210,179"],[4.196899,"210,179"],[5.196899,"210,179"],[6.196899,"210,179"],[7.196899,"210,179"],[8.196899,"226,179"],[7.196899,"226,179"],[6.196899,"226,179"],[5.196899,"226,179"],[4.196899,"226,179"],[3.196899,"226,179"],[2.196899,"226,179"],[1.399994,"226,179"],[1.0,"226,179"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"210,179"],[2.0,"210,179"],[3.0,"210,179"],[4.0,"210,179"],[5.0,"210,179"],[6.0,"210,179"],[7.0,"210,179"],[7.990692,"211,183"],[7.0,"226,179"],[6.0,"226,179"],[5.0,"226,179"],[4.0,"226,179"],[3.0,"226,179"],[2.0,"226,179"],[1.0,"226,179"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"210,180"],[2.0,"210,180"],[3.0,"210,180"],[4.0,"210,180"],[4.996887,"211,183"],[5.793793,"211,183"],[6.590698,"211,183"],[7.590698,"211,183"],[7.0,"226,180"],[6.0,"226,180"],[5.0,"226,180"],[4.0,"226,180"],[3.0,"226,180"],[2.0,"226,180"],[1.0,"226,180"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"210,181"],[2.0,"210,181"],[2.799988,"211,183"],[3.596893,"211,183"],[4.393799,"211,183"],[5.393799,"211,183"],[6.393799,"211,183"],[7.193787,"212,185"],[7.0,"226,181"],[6.0,"226,181"],[5.0,"226,181"],[4.0,"226,181"],[3.0,"226,181"],[2.0,"226,181"],[1.0,"226,181"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"210,182"],[1.399994,"211,183"],[2.196899,"211,183"],[3.196899,"211,183"],[4.196899,"211,183"],[4.996887,"212,185"],[5.793793,"212,185"],[6.590698,"212,185"],[7.0,"226,182"],[6.0,"226,182"],[5.0,"226,182"],[4.0,"226,182"],[3.0,"226,182"],[2.0,"226,182"],[1.0,"226,182"],0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"211,183"],[2.0,"211,183"],[2.799988,"212,185"],[3.596893,"212,185"],[4.393799,"212,185"],[5.393799,"212,185"],[6.393799,"212,185"],[7.193787,"213,187"],[6.196899,"226,182"],[5.196899,"226,182"],[4.196899,"226,182"],[3.196899,"226,182"],[2.196899,"226,182"],[1.399994,"226,182"],[1.0,"226,182"],0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"211,184"],[1.399994,"212,185"],[2.196899,"212,185"],[3.196899,"212,185"],[4.196899,"212,185"],[4.996887,"213,187"],[5.793793,"213,187"],[6.590698,"213,187"],[6.393799,"226,182"],[5.393799,"226,182"],[4.393799,"226,182"],[3.596893,"226,182"],[2.799988,"226,182"],[2.196899,"226,182"],[1.399994,"227,183"],[1.0,"227,183"],0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,[1.0,"212,185"],[2.0,"212,185"],[2.799988,"213,187"],[3.596893,"213,187"],[4.393799,"213,187"],[5.393799,"213,187"],[6.393799,"213,187"],[6.590698,"226,182"],[5.793793,"226,182"],[4.996887,"226,182"],[4.199982,"226,182"],[3.596893,"226,182"],[2.799988,"227,183"],[2.0,"228,185"],[1.0,"228,185"],0,0,0,0,0,0,0,0,0,0,0]],"profile":[1.052,1.052,1.048,1.048,1.052,1.048,1.048,1.048,1.048,1.048,1.048,1.048,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.607,0.606,0.606,0.605,0.606,0.606,0.606,0.606,0.606,0.605,0.605,0.605],"donors":{"208,167":[-0.2281,-0.1483,1.074],"209,168":[-0.2254,-0.1459,1.071],"225,167":[-0.1085,-0.0833,0.603],"225,168":[-0.1085,-0.0821,0.603],"209,169":[-0.2248,-0.1434,1.068],"209,170":[-0.2239,-0.1409,1.064],"226,170":[-0.1074,-0.0798,0.603],"209,171":[-0.2239,-0.1388,1.064],"226,171":[-0.1074,-0.0787,0.603],"209,172":[-0.2239,-0.1368,1.064],"226,172":[-0.1074,-0.0775,0.603],"209,173":[-0.2239,-0.1348,1.064],"226,173":[-0.1074,-0.0764,0.603],"209,174":[-0.2214,-0.1312,1.052],"209,175":[-0.2214,-0.1292,1.052],"210,179":[-0.218,-0.1204,1.045],"227,175":[-0.1066,-0.0743,0.605],"209,176":[-0.2206,-0.1268,1.048],"226,179":[-0.1085,-0.0702,0.609],"227,176":[-0.1069,-0.0734,0.607],"209,177":[-0.2206,-0.1248,1.048],"227,177":[-0.1071,-0.0724,0.608],"209,178":[-0.2199,-0.1224,1.045],"211,183":[-0.212,-0.1104,1.026],"210,180":[-0.218,-0.1184,1.045],"226,180":[-0.1088,-0.0692,0.611],"210,181":[-0.2161,-0.1154,1.036],"212,185":[-0.2095,-0.1062,1.023],"226,181":[-0.1088,-0.0681,0.611],"210,182":[-0.2148,-0.1128,1.03],"226,182":[-0.1088,-0.0669,0.611],"213,187":[-0.2069,-0.102,1.02],"211,184":[-0.212,-0.1085,1.026],"227,183":[-0.1077,-0.0658,0.611],"228,185":[-0.1077,-0.0642,0.618]}}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), sample=JSON.parse($('sample').textContent);
+let x=17,y=9,zh=location.hash==='#zh';
+const msg=(en,cn)=>zh?cn:en, names=Array.from(document.querySelectorAll('[data-zh]'));
+for(const n of names) n.dataset.en=n.textContent;
+const all=sample.rows.flat().filter(Boolean);
+const grid=$('board');
+const c={good:'#34475e',copy:'#008375',zero:'#ca5927',left:'#84395b'};
+function translate(){
+ document.documentElement.lang=zh?'zh-CN':'en';
+ names.forEach(n=>n.textContent=msg(n.dataset.en,n.dataset.zh));
+ $('lang').textContent=msg('中文','English');
+ render();
+}
+function render(){
+ const gate=Number($('tau').value), cell=sample.rows[y][x], at=[x+sample.x,y+sample.y];
+ const n=all.filter(v=>v[0]<=gate).length;
+ $('val').textContent=gate+' px'; $('n').textContent=all.length;
+ $('filled').textContent=n; $('remaining').textContent=all.length-n;
+ for(const b of document.querySelectorAll('[data-radius]'))b.setAttribute('aria-pressed',String(Number(b.dataset.radius)===gate));
+ $('p').setAttribute('aria-pressed',String(x===17&&y===9));$('r').setAttribute('aria-pressed',String(x===20&&y===9));
+ $('pick').textContent=msg('Pixel ','像素 ')+'('+at.join(', ')+')';
+ let svg='';
+ sample.rows.forEach((row,j)=>row.forEach((v,i)=>{
+  let fill=!v?c.good:gate===0?c.zero:v[0]<=gate?c.copy:c.left;
+  svg+='<rect x="'+(i*20+0.8)+'" y="'+(j*20+0.8)+'" width="18.4" height="18.4" rx="2" fill="'+fill+'"/>';
+ }));
+ let status,math,xyz='',note,active=c.good;
+ if(cell){
+  const [d,key]=cell,[u,v]=key.split(',').map(Number),inside=d<=gate;
+  active=inside?c.copy:gate===0?c.zero:c.left;
+  status=inside?msg('Copy the full XYZ','复制完整 XYZ'):msg('Keep the input zero','保持零值输入');
+  math='d ≈ '+d.toFixed(2)+(inside?' ≤ ':' > ')+gate+' px';
+  xyz='XYZ = ('+(inside?sample.donors[key].map(t=>t.toFixed(3)).join(', '):'0, 0, 0')+') m';
+  note=msg('Nearest recorded pixel','最近的实测点')+' ('+u+', '+v+'). '+msg(inside?'The same triplet is copied without reprojecting it.':'The donor lies beyond the current gate.',inside?'直接复制三个坐标，不再反投影。':'当前半径无法覆盖这个供体。');
+  const x0=(u-sample.x)*20+10,y0=(v-sample.y)*20+10;
+  svg+='<path d="M'+x0+' '+y0+' L'+(x*20+10)+' '+(y*20+10)+'" stroke="#ffda8b" stroke-width="3" '+(inside?'':'stroke-dasharray="6 4"')+'/><rect x="'+(x0-7)+'" y="'+(y0-7)+'" width="14" height="14" fill="none" stroke="#ffda8b" stroke-width="3"/>';
+ }else{
+  status=msg('Keep the measurement','保留观测值');math='Z > 0';xyz='XYZ out = XYZ in';
+  note=msg('This pixel already has a return. Changing the gate leaves it unchanged.','这个像素有实测值，改变半径不会修改它。');
+ }
+ svg+='<circle cx="'+(x*20+10)+'" cy="'+(y*20+10)+'" r="7.5" fill="none" stroke="white" stroke-width="3.5"/>';
+ grid.innerHTML=svg;$('status').textContent=status;$('status').style.color=active;$('math').textContent=math;$('xyz').textContent=xyz;$('explain').textContent=note;
+}
+function select(a,b){x=Math.max(0,Math.min(40,a));y=Math.max(0,Math.min(18,b));render()}
+grid.addEventListener('click',evt=>{const pt=new DOMPoint(evt.clientX,evt.clientY).matrixTransform(grid.getScreenCTM().inverse());select(Math.floor(pt.x/20),Math.floor(pt.y/20))});
+grid.addEventListener('keydown',evt=>{const k=evt.key;if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(k))return;evt.preventDefault();select(x+(k==='ArrowRight')-(k==='ArrowLeft'),y+(k==='ArrowDown')-(k==='ArrowUp'))});
+$('tau').addEventListener('input',render);$('lang').onclick=()=>{zh=!zh;translate()};
+for(const el of document.querySelectorAll('[data-radius]'))el.onclick=()=>{$('tau').value=el.dataset.radius;render()};
+$('p').onclick=()=>select(17,9);$('r').onclick=()=>select(20,9);translate();
+</script>
+</body>
+</html>

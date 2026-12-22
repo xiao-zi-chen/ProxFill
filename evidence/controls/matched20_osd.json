@@ -1,0 +1,3616 @@
+{
+  "complete": true,
+  "protocol": {
+    "dataset": "osd",
+    "archive_sha256": "d429ff44aba48bc1584d80e2c5d4a738166801a7a5de255d7b2f7b360312dc3b",
+    "script_sha256": "355fe46328e255c72aa4d92c94a39dd8e619ee37adbf417b3513d32038249c61",
+    "bank_sha256": "b2a85bca273af3f057f88a13f700c84b1528019279632bcdbb5acf32b1520487",
+    "prior_sha256": "d5c0bf73f917aff630c14e6111301628ca82b984d3c8e6b14d56cd7434ffd416",
+    "original_cap_per_shape": 12,
+    "extended_cap_per_shape": 120,
+    "shapes": 362,
+    "source_frames": [
+      "ARID10/floor/bottom/box/seq33/rgb/result_2018-08-23-15-02-26.png",
+      "ARID10/floor/bottom/box/seq33/rgb/result_2018-08-23-15-05-19.png",
+      "ARID10/floor/bottom/box/seq03/rgb/result_2018-08-27-15-55-23.png",
+      "ARID10/floor/bottom/box/seq04/rgb/result_2018-08-27-16-01-55.png",
+      "ARID10/floor/bottom/box/seq04/rgb/result_2018-08-27-16-04-53.png",
+      "ARID10/floor/bottom/box/seq34/rgb/result_2018-08-23-15-12-03.png",
+      "ARID10/floor/bottom/curved/seq36/rgb/result_2018-08-23-17-25-36.png",
+      "ARID10/floor/bottom/curved/seq36/rgb/result_2018-08-23-17-28-55.png",
+      "ARID10/floor/bottom/curved/seq06/rgb/result_2018-08-24-17-23-47.png",
+      "ARID10/floor/bottom/curved/seq05/rgb/result_2018-08-24-17-12-33.png",
+      "ARID10/floor/bottom/curved/seq05/rgb/result_2018-08-24-17-15-58.png",
+      "ARID10/floor/bottom/curved/seq35/rgb/result_2018-08-23-17-20-15.png",
+      "ARID10/floor/bottom/fruits/seq38/rgb/result_2018-08-23-17-39-38.png",
+      "ARID10/floor/bottom/fruits/seq38/rgb/result_2018-08-23-17-42-42.png",
+      "ARID10/floor/bottom/fruits/seq37/rgb/result_2018-08-23-17-34-25.png",
+      "ARID10/floor/bottom/fruits/seq07/rgb/result_2018-08-24-17-30-58.png",
+      "ARID10/floor/bottom/non-fruits/seq09/rgb/result_2018-08-27-16-09-45.png",
+      "ARID10/floor/bottom/non-fruits/seq09/rgb/result_2018-08-27-16-13-04.png",
+      "ARID10/floor/bottom/non-fruits/seq10/rgb/result_2018-08-27-16-19-19.png",
+      "ARID10/floor/bottom/non-fruits/seq39/rgb/result_2018-08-23-17-49-24.png",
+      "ARID10/floor/bottom/non-fruits/seq39/rgb/result_2018-08-23-17-54-48.png",
+      "ARID10/floor/bottom/non-fruits/seq40/rgb/result_2018-08-23-18-00-37.png",
+      "ARID10/floor/bottom/mixed/seq02/rgb/result_2018-08-24-17-03-28.png",
+      "ARID10/floor/bottom/mixed/seq02/rgb/result_2018-08-24-17-06-47.png",
+      "ARID10/floor/bottom/mixed/seq31/rgb/result_2018-08-23-14-49-55.png",
+      "ARID10/floor/bottom/mixed/seq01/rgb/result_2018-08-24-16-55-40.png",
+      "ARID10/floor/bottom/mixed/seq01/rgb/result_2018-08-24-16-58-37.png",
+      "ARID10/floor/bottom/mixed/seq32/rgb/result_2018-08-23-14-56-45.png",
+      "ARID10/floor/top/non-fruits/seq39/rgb/result_2018-08-23-17-51-38.png",
+      "ARID10/floor/top/non-fruits/seq39/rgb/result_2018-08-23-17-56-01.png",
+      "ARID10/floor/top/non-fruits/seq10/rgb/result_2018-08-27-16-20-15.png",
+      "ARID10/floor/top/non-fruits/seq40/rgb/result_2018-08-23-18-00-08.png",
+      "ARID10/floor/top/non-fruits/seq09/rgb/result_2018-08-27-16-09-40.png",
+      "ARID10/floor/top/non-fruits/seq09/rgb/result_2018-08-27-16-12-59.png",
+      "ARID10/floor/top/mixed/seq02/rgb/result_2018-08-24-17-04-42.png",
+      "ARID10/floor/top/mixed/seq01/rgb/result_2018-08-24-16-54-37.png",
+      "ARID10/floor/top/mixed/seq01/rgb/result_2018-08-24-16-57-51.png",
+      "ARID10/floor/top/mixed/seq31/rgb/result_2018-08-23-14-49-29.png",
+      "ARID10/floor/top/mixed/seq32/rgb/result_2018-08-23-14-55-11.png",
+      "ARID10/floor/top/mixed/seq32/rgb/result_2018-08-23-14-58-02.png",
+      "ARID10/floor/top/box/seq04/rgb/result_2018-08-27-16-03-45.png",
+      "ARID10/floor/top/box/seq03/rgb/result_2018-08-27-15-54-52.png",
+      "ARID10/floor/top/box/seq03/rgb/result_2018-08-27-15-58-39.png",
+      "ARID10/floor/top/box/seq34/rgb/result_2018-08-23-15-12-26.png",
+      "ARID10/floor/top/box/seq33/rgb/result_2018-08-23-15-02-59.png",
+      "ARID10/floor/top/box/seq33/rgb/result_2018-08-23-15-07-20.png",
+      "ARID10/floor/top/fruits/seq07/rgb/result_2018-08-24-17-32-11.png",
+      "ARID10/floor/top/fruits/seq37/rgb/result_2018-08-23-17-33-00.png",
+      "ARID10/floor/top/fruits/seq38/rgb/result_2018-08-23-17-38-14.png",
+      "ARID10/floor/top/fruits/seq38/rgb/result_2018-08-23-17-41-35.png",
+      "ARID10/floor/top/curved/seq36/rgb/result_2018-08-23-17-26-44.png",
+      "ARID10/floor/top/curved/seq05/rgb/result_2018-08-24-17-12-26.png",
+      "ARID10/floor/top/curved/seq05/rgb/result_2018-08-24-17-15-30.png",
+      "ARID10/floor/top/curved/seq35/rgb/result_2018-08-23-17-19-48.png",
+      "ARID10/floor/top/curved/seq06/rgb/result_2018-08-24-17-22-20.png",
+      "ARID10/floor/top/curved/seq06/rgb/result_2018-08-24-17-24-41.png",
+      "ARID10/table/top/mixed/seq03/rgb/result_2018-08-23-10-19-25.png",
+      "ARID10/table/top/mixed/seq14/rgb/result_2018-08-23-12-12-00.png",
+      "ARID10/table/top/mixed/seq14/rgb/result_2018-08-23-12-16-09.png",
+      "ARID10/table/top/mixed/seq04/rgb/result_2018-08-23-10-29-15.png",
+      "ARID10/table/top/mixed/seq04/rgb/result_2018-08-23-10-31-50.png",
+      "ARID10/table/top/mixed/seq13/rgb/result_2018-08-23-12-02-03.png",
+      "ARID10/table/top/curved/seq18/rgb/result_2018-08-23-13-31-22.png",
+      "ARID10/table/top/curved/seq18/rgb/result_2018-08-23-13-35-07.png",
+      "ARID10/table/top/curved/seq07/rgb/result_2018-08-23-10-57-30.png",
+      "ARID10/table/top/curved/seq08/rgb/result_2018-08-23-11-03-11.png",
+      "ARID10/table/top/curved/seq08/rgb/result_2018-08-23-11-06-13.png",
+      "ARID10/table/top/curved/seq17/rgb/result_2018-08-23-13-25-05.png",
+      "ARID10/table/top/non-fruits/seq22/rgb/result_2018-08-23-14-11-34.png",
+      "ARID10/table/top/non-fruits/seq22/rgb/result_2018-08-23-14-15-07.png",
+      "ARID10/table/top/non-fruits/seq21/rgb/result_2018-08-23-14-04-53.png",
+      "ARID10/table/top/non-fruits/seq21/rgb/result_2018-08-23-14-08-27.png",
+      "ARID10/table/top/non-fruits/seq11/rgb/result_2018-08-23-11-26-32.png",
+      "ARID10/table/top/non-fruits/seq12/rgb/result_2018-08-23-11-33-30.png",
+      "ARID10/table/top/non-fruits/seq12/rgb/result_2018-08-23-11-37-32.png",
+      "ARID10/table/top/fruits/seq09/rgb/result_2018-08-23-11-15-58.png",
+      "ARID10/table/top/fruits/seq19/rgb/result_2018-08-23-13-39-06.png",
+      "ARID10/table/top/fruits/seq19/rgb/result_2018-08-23-13-41-49.png",
+      "ARID10/table/top/fruits/seq20/rgb/result_2018-08-23-13-49-04.png",
+      "ARID10/table/top/fruits/seq20/rgb/result_2018-08-23-13-53-37.png",
+      "ARID10/table/top/fruits/seq10/rgb/result_2018-08-23-14-22-49.png",
+      "ARID10/table/top/box/seq15/rgb/result_2018-08-23-13-03-37.png",
+      "ARID10/table/top/box/seq15/rgb/result_2018-08-23-13-09-02.png",
+      "ARID10/table/top/box/seq06/rgb/result_2018-08-23-10-48-30.png",
+      "ARID10/table/top/box/seq16/rgb/result_2018-08-23-13-13-35.png",
+      "ARID10/table/top/box/seq16/rgb/result_2018-08-23-13-17-58.png",
+      "ARID10/table/top/box/seq05/rgb/result_2018-08-23-10-37-47.png",
+      "ARID10/table/top/box/seq05/rgb/result_2018-08-23-10-41-58.png",
+      "ARID10/table/bottom/mixed/seq14/rgb/result_2018-08-23-12-14-07.png",
+      "ARID10/table/bottom/mixed/seq03/rgb/result_2018-08-23-10-17-47.png",
+      "ARID10/table/bottom/mixed/seq03/rgb/result_2018-08-23-10-20-41.png",
+      "ARID10/table/bottom/mixed/seq13/rgb/result_2018-08-23-11-57-59.png",
+      "ARID10/table/bottom/mixed/seq04/rgb/result_2018-08-23-10-27-21.png",
+      "ARID10/table/bottom/mixed/seq04/rgb/result_2018-08-23-10-30-49.png",
+      "ARID10/table/bottom/fruits/seq19/rgb/result_2018-08-23-13-39-57.png",
+      "ARID10/table/bottom/fruits/seq19/rgb/result_2018-08-23-13-43-13.png",
+      "ARID10/table/bottom/fruits/seq10/rgb/result_2018-08-23-14-22-54.png",
+      "ARID10/table/bottom/fruits/seq09/rgb/result_2018-08-23-11-13-52.png",
+      "ARID10/table/bottom/fruits/seq09/rgb/result_2018-08-23-11-18-02.png",
+      "ARID10/table/bottom/fruits/seq20/rgb/result_2018-08-23-13-50-13.png",
+      "ARID10/table/bottom/non-fruits/seq11/rgb/result_2018-08-23-11-22-21.png",
+      "ARID10/table/bottom/non-fruits/seq11/rgb/result_2018-08-23-11-27-39.png",
+      "ARID10/table/bottom/non-fruits/seq22/rgb/result_2018-08-23-14-13-50.png",
+      "ARID10/table/bottom/non-fruits/seq22/rgb/result_2018-08-23-14-16-44.png",
+      "ARID10/table/bottom/non-fruits/seq12/rgb/result_2018-08-23-11-35-16.png",
+      "ARID10/table/bottom/non-fruits/seq21/rgb/result_2018-08-23-14-03-12.png",
+      "ARID10/table/bottom/non-fruits/seq21/rgb/result_2018-08-23-14-07-54.png",
+      "ARID10/table/bottom/curved/seq07/rgb/result_2018-08-23-10-57-18.png",
+      "ARID10/table/bottom/curved/seq18/rgb/result_2018-08-23-13-30-51.png",
+      "ARID10/table/bottom/curved/seq18/rgb/result_2018-08-23-13-34-12.png",
+      "ARID10/table/bottom/curved/seq08/rgb/result_2018-08-23-11-04-00.png",
+      "ARID10/table/bottom/curved/seq08/rgb/result_2018-08-23-11-06-53.png",
+      "ARID10/table/bottom/curved/seq17/rgb/result_2018-08-23-13-25-40.png",
+      "ARID10/table/bottom/box/seq05/rgb/result_2018-08-23-10-37-30.png",
+      "ARID10/table/bottom/box/seq05/rgb/result_2018-08-23-10-41-31.png",
+      "ARID10/table/bottom/box/seq16/rgb/result_2018-08-23-13-16-28.png",
+      "ARID10/table/bottom/box/seq15/rgb/result_2018-08-23-13-03-12.png",
+      "ARID10/table/bottom/box/seq15/rgb/result_2018-08-23-13-08-43.png",
+      "ARID10/table/bottom/box/seq06/rgb/result_2018-08-23-10-48-01.png",
+      "ARID10/table/bottom/box/seq06/rgb/result_2018-08-23-10-51-51.png"
+    ],
+    "target_frames": [
+      "learn0",
+      "learn1",
+      "learn10",
+      "learn11",
+      "learn12",
+      "learn13",
+      "learn14",
+      "learn15",
+      "learn16",
+      "learn17",
+      "learn18",
+      "learn19",
+      "learn2",
+      "learn20",
+      "learn21",
+      "learn22",
+      "learn23",
+      "learn24",
+      "learn25",
+      "learn26",
+      "learn27",
+      "learn28",
+      "learn29",
+      "learn3",
+      "learn30",
+      "learn31",
+      "learn32",
+      "learn33",
+      "learn34",
+      "learn35",
+      "learn36",
+      "learn37",
+      "learn38",
+      "learn39",
+      "learn4",
+      "learn40",
+      "learn41",
+      "learn42",
+      "learn43",
+      "learn44",
+      "learn5",
+      "learn6",
+      "learn7",
+      "learn8",
+      "learn9",
+      "test0",
+      "test1",
+      "test10",
+      "test11",
+      "test12",
+      "test13",
+      "test14",
+      "test15",
+      "test16",
+      "test17",
+      "test18",
+      "test19",
+      "test2",
+      "test20",
+      "test21",
+      "test22",
+      "test23",
+      "test24",
+      "test25",
+      "test26",
+      "test27",
+      "test28",
+      "test29",
+      "test3",
+      "test30",
+      "test31",
+      "test32",
+      "test33",
+      "test34",
+      "test35",
+      "test36",
+      "test37",
+      "test38",
+      "test39",
+      "test4",
+      "test40",
+      "test41",
+      "test42",
+      "test43",
+      "test44",
+      "test45",
+      "test46",
+      "test47",
+      "test48",
+      "test49",
+      "test5",
+      "test50",
+      "test51",
+      "test52",
+      "test53",
+      "test54",
+      "test55",
+      "test56",
+      "test57",
+      "test58",
+      "test59",
+      "test6",
+      "test60",
+      "test61",
+      "test62",
+      "test63",
+      "test64",
+      "test65",
+      "test7",
+      "test8",
+      "test9"
+    ],
+    "model": {
+      "torch": "2.7.0+cu118",
+      "numpy": "2.2.6",
+      "opencv": "4.12.0",
+      "device": "cuda:0",
+      "accelerator": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "checkpoint_sha256": "33c5467f317173745d3e380ab1c16232123d60e544a161e04de39c030f4f09ea",
+      "config_sha256": "4108425c474a1970012630dca49a1271470806dd8760dc3981609a29cd1927fc",
+      "runtime_sha256": "61858422079ec9bd24659e8016923e7e1ec9c53b1a36540891fa386ba96f2130",
+      "network_sha256": "cadede3b983769f28d64c1e1dc8f66820571276163369793b392d583eb414fac",
+      "clustering_sha256": "10cb9128f789b4cce42cd81e00c425cdf5f454bf532afb04e3c21c83da1c2369",
+      "evaluator_sha256": "664a6db2a508c6a16fd76e74ad8827d55fc12ea8ec4703357fec9150d0732cbd",
+      "clustering_seed": 20260917,
+      "numpy_seed_also_reset": true,
+      "tf32": false,
+      "weights_strictly_loaded": true,
+      "compatibility": "YAML tuple loader; NumPy scalar aliases; 100-seed connectivity on CPU; explicit integer scalar conversion for background relabeling; same cosine mean-shift equations",
+      "npu_precision": null,
+      "timing_scope": "New hardware; not comparable to archived A800 timings"
+    },
+    "tau_px": 8,
+    "seed": 20260917,
+    "generator_sha256": "b17a5c78b9f60dd7c438027977f3984ce2e56e83663e28e2feaf320f84b5d43f",
+    "evaluator_sha256": "ae12809855d529e40557d42acc1d914407f75965cb7b83824e1cf6c8df22e096",
+    "requested_fraction": 0.2,
+    "rng_seed": "20260831 + archived frame index",
+    "denominator": "original valid pixels per frame",
+    "aggregate": "unweighted frame mean",
+    "filter_threshold": 0.8,
+    "primary_filter": "on",
+    "primary_metrics": [
+      "Objects F-measure",
+      "Boundary F-measure"
+    ],
+    "additional_filter": "off"
+  },
+  "rows": [
+    {
+      "index": 0,
+      "frame": "learn0",
+      "valid": 243449,
+      "removed": 48727,
+      "old_removed": 24343,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b6e161a3aa2d17768da6c38b1a8eeb9063e241da581446879bf925d06986ab28",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6749687387588001,
+          "Boundary F-measure": 0.17306693445063887
+        },
+        "on": {
+          "Objects F-measure": 0.6749687387588001,
+          "Boundary F-measure": 0.17306693445063887
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7973012312276316,
+          "Boundary F-measure": 0.3403836630224618
+        },
+        "on": {
+          "Objects F-measure": 0.7973012312276316,
+          "Boundary F-measure": 0.3403836630224618
+        }
+      }
+    },
+    {
+      "index": 1,
+      "frame": "learn1",
+      "valid": 241248,
+      "removed": 48250,
+      "old_removed": 25140,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "ebdf345fa024f532e6d587273aad9463c221bb97aa885cfa7b29f7e0b949f915",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.948241583167652,
+          "Boundary F-measure": 0.5897009559103236
+        },
+        "on": {
+          "Objects F-measure": 0.948241583167652,
+          "Boundary F-measure": 0.5897009559103236
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9587220548179534,
+          "Boundary F-measure": 0.6745497544114971
+        },
+        "on": {
+          "Objects F-measure": 0.9587220548179534,
+          "Boundary F-measure": 0.6745497544114971
+        }
+      }
+    },
+    {
+      "index": 2,
+      "frame": "learn10",
+      "valid": 237386,
+      "removed": 47501,
+      "old_removed": 21325,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "8cc07aed153acb1d9345c3a3c3213d80da27cb4fd9f2b123b8df29c68ff33d6c",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9505734164556693,
+          "Boundary F-measure": 0.7175084625611738
+        },
+        "on": {
+          "Objects F-measure": 0.9505734164556693,
+          "Boundary F-measure": 0.7175084625611738
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9533830750589886,
+          "Boundary F-measure": 0.7036766465557417
+        },
+        "on": {
+          "Objects F-measure": 0.9533830750589886,
+          "Boundary F-measure": 0.7036766465557417
+        }
+      }
+    },
+    {
+      "index": 3,
+      "frame": "learn11",
+      "valid": 236642,
+      "removed": 47342,
+      "old_removed": 24235,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "329dc919f5184a997d97072d7290c977b3a90ef35bac00f662d600bf7114be7e",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9467182616460783,
+          "Boundary F-measure": 0.694816594289938
+        },
+        "on": {
+          "Objects F-measure": 0.9467182616460783,
+          "Boundary F-measure": 0.694816594289938
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9544729231076093,
+          "Boundary F-measure": 0.7437030738625424
+        },
+        "on": {
+          "Objects F-measure": 0.9544729231076093,
+          "Boundary F-measure": 0.7437030738625424
+        }
+      }
+    },
+    {
+      "index": 4,
+      "frame": "learn12",
+      "valid": 236975,
+      "removed": 47502,
+      "old_removed": 22793,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "68cec3b70dff95bcbd22eb3527df43ba8278caa1a49a84727d122b4221eea834",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9541750664927409,
+          "Boundary F-measure": 0.7113157894736843
+        },
+        "on": {
+          "Objects F-measure": 0.9541750664927409,
+          "Boundary F-measure": 0.7113157894736843
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9582655826558266,
+          "Boundary F-measure": 0.7770989344170763
+        },
+        "on": {
+          "Objects F-measure": 0.9582655826558266,
+          "Boundary F-measure": 0.7770989344170763
+        }
+      }
+    },
+    {
+      "index": 5,
+      "frame": "learn13",
+      "valid": 235759,
+      "removed": 47195,
+      "old_removed": 22815,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "fae27351fe7c55c8a9125dddda394517d65cfea438dac8b72e9bc3677a5dc20e",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9444642115874992,
+          "Boundary F-measure": 0.7112871438319883
+        },
+        "on": {
+          "Objects F-measure": 0.9444642115874992,
+          "Boundary F-measure": 0.7112871438319883
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.954798926031924,
+          "Boundary F-measure": 0.8096789286881417
+        },
+        "on": {
+          "Objects F-measure": 0.954798926031924,
+          "Boundary F-measure": 0.8096789286881417
+        }
+      }
+    },
+    {
+      "index": 6,
+      "frame": "learn14",
+      "valid": 237320,
+      "removed": 47562,
+      "old_removed": 20199,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "58b41c11e9c5b6c54c10a344777755e9e89e1297ca4e6dc804edaef04e817c8a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8885654722102033,
+          "Boundary F-measure": 0.5401859204491753
+        },
+        "on": {
+          "Objects F-measure": 0.8885654722102033,
+          "Boundary F-measure": 0.5401859204491753
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9301137591606577,
+          "Boundary F-measure": 0.7411662224763866
+        },
+        "on": {
+          "Objects F-measure": 0.9301137591606577,
+          "Boundary F-measure": 0.7411662224763866
+        }
+      }
+    },
+    {
+      "index": 7,
+      "frame": "learn15",
+      "valid": 236902,
+      "removed": 47443,
+      "old_removed": 21554,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "bd9347a6a63deee1e36df077f9a3a62b93d12a8fcbc601c605359891546c8453",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8547782414939521,
+          "Boundary F-measure": 0.5022735589341988
+        },
+        "on": {
+          "Objects F-measure": 0.8547782414939521,
+          "Boundary F-measure": 0.5022735589341988
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9323964654529969,
+          "Boundary F-measure": 0.708975161585848
+        },
+        "on": {
+          "Objects F-measure": 0.9323964654529969,
+          "Boundary F-measure": 0.708975161585848
+        }
+      }
+    },
+    {
+      "index": 8,
+      "frame": "learn16",
+      "valid": 235380,
+      "removed": 47097,
+      "old_removed": 24962,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "885d6db355d9c111d388595fa22d0e08b7d345f665a7878d17c37496ab858fb9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8666847188374401,
+          "Boundary F-measure": 0.5620943122202793
+        },
+        "on": {
+          "Objects F-measure": 0.8666847188374401,
+          "Boundary F-measure": 0.5620943122202793
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9208836652519317,
+          "Boundary F-measure": 0.5738671876164461
+        },
+        "on": {
+          "Objects F-measure": 0.9208836652519317,
+          "Boundary F-measure": 0.5738671876164461
+        }
+      }
+    },
+    {
+      "index": 9,
+      "frame": "learn17",
+      "valid": 234104,
+      "removed": 46829,
+      "old_removed": 21951,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "d3cf5da8264126fc5c9c21b33055c0771081da39ed693d5e979aaef54f27a896",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.5435362428305048,
+          "Boundary F-measure": 0.23973080553161805
+        },
+        "on": {
+          "Objects F-measure": 0.5435362428305048,
+          "Boundary F-measure": 0.23973080553161805
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.5460294816928197,
+          "Boundary F-measure": 0.25483674027915204
+        },
+        "on": {
+          "Objects F-measure": 0.5460294816928197,
+          "Boundary F-measure": 0.25483674027915204
+        }
+      }
+    },
+    {
+      "index": 10,
+      "frame": "learn18",
+      "valid": 233774,
+      "removed": 46962,
+      "old_removed": 22135,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7616db628e750f36fd508da535b916686574865a82e8ca8fcb1387cb64bb63c0",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8618776603376537,
+          "Boundary F-measure": 0.6718523686499591
+        },
+        "on": {
+          "Objects F-measure": 0.8618776603376537,
+          "Boundary F-measure": 0.6718523686499591
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9537857382309276,
+          "Boundary F-measure": 0.848096627985992
+        },
+        "on": {
+          "Objects F-measure": 0.9537857382309276,
+          "Boundary F-measure": 0.848096627985992
+        }
+      }
+    },
+    {
+      "index": 11,
+      "frame": "learn19",
+      "valid": 233808,
+      "removed": 46825,
+      "old_removed": 19672,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "ac7b898121698cf28cdef829d30e3e983fa5ff77d25eb3ab1dc32338b6b55bb0",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9251350024545901,
+          "Boundary F-measure": 0.7030266701763508
+        },
+        "on": {
+          "Objects F-measure": 0.9251350024545901,
+          "Boundary F-measure": 0.7030266701763508
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9598414093315076,
+          "Boundary F-measure": 0.9706162108843319
+        },
+        "on": {
+          "Objects F-measure": 0.9598414093315076,
+          "Boundary F-measure": 0.9706162108843319
+        }
+      }
+    },
+    {
+      "index": 12,
+      "frame": "learn2",
+      "valid": 236511,
+      "removed": 47303,
+      "old_removed": 24212,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "15070ae8dd5d8b44e319c842f79be582466b64c8009140fced64c35fe7e5fe96",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9471754089579298,
+          "Boundary F-measure": 0.7672809161336892
+        },
+        "on": {
+          "Objects F-measure": 0.9471754089579298,
+          "Boundary F-measure": 0.7672809161336892
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9572231431690453,
+          "Boundary F-measure": 0.795403426249447
+        },
+        "on": {
+          "Objects F-measure": 0.9572231431690453,
+          "Boundary F-measure": 0.795403426249447
+        }
+      }
+    },
+    {
+      "index": 13,
+      "frame": "learn20",
+      "valid": 232430,
+      "removed": 46509,
+      "old_removed": 22463,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "1012a34e911cdde95aaaf548e4a960674273d519cdda6a9283981577ccc57886",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9656237103159439,
+          "Boundary F-measure": 0.8660214150972292
+        },
+        "on": {
+          "Objects F-measure": 0.9656237103159439,
+          "Boundary F-measure": 0.8660214150972292
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9698465664091664,
+          "Boundary F-measure": 0.8684614597195209
+        },
+        "on": {
+          "Objects F-measure": 0.9698465664091664,
+          "Boundary F-measure": 0.8684614597195209
+        }
+      }
+    },
+    {
+      "index": 14,
+      "frame": "learn21",
+      "valid": 231667,
+      "removed": 46434,
+      "old_removed": 22225,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "bcbe36dc23e5cd0e4de13e798ebe7dee25d8b66050eee4adf7db356ab4332a3e",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.44871445797191645,
+          "Boundary F-measure": 0.21534963361196008
+        },
+        "on": {
+          "Objects F-measure": 0.44871445797191645,
+          "Boundary F-measure": 0.21534963361196008
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9616119597010075,
+          "Boundary F-measure": 0.898523440486676
+        },
+        "on": {
+          "Objects F-measure": 0.9616119597010075,
+          "Boundary F-measure": 0.898523440486676
+        }
+      }
+    },
+    {
+      "index": 15,
+      "frame": "learn22",
+      "valid": 232488,
+      "removed": 46564,
+      "old_removed": 22103,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4ee2a2875c95cfd8d757ea1b3e6f11f4cd21c3ac780048c5feb51172e90eb1c9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7547243036689854,
+          "Boundary F-measure": 0.5580788118032337
+        },
+        "on": {
+          "Objects F-measure": 0.7547243036689854,
+          "Boundary F-measure": 0.5580788118032337
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.974324181705791,
+          "Boundary F-measure": 0.9552838013292037
+        },
+        "on": {
+          "Objects F-measure": 0.974324181705791,
+          "Boundary F-measure": 0.9552838013292037
+        }
+      }
+    },
+    {
+      "index": 16,
+      "frame": "learn23",
+      "valid": 230344,
+      "removed": 46269,
+      "old_removed": 23011,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b1247c21e15321703a73d8bb5bd37337ddc880544035c03ae0f555b08d16a0af",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.646666231306733,
+          "Boundary F-measure": 0.36365196417250206
+        },
+        "on": {
+          "Objects F-measure": 0.646666231306733,
+          "Boundary F-measure": 0.36365196417250206
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.95922452023076,
+          "Boundary F-measure": 0.8410977481818714
+        },
+        "on": {
+          "Objects F-measure": 0.95922452023076,
+          "Boundary F-measure": 0.8410977481818714
+        }
+      }
+    },
+    {
+      "index": 17,
+      "frame": "learn24",
+      "valid": 230502,
+      "removed": 46164,
+      "old_removed": 21733,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "e3839eb8f35df7dfa2d397297e4b64082e0ddf7768e1d9c901e85a1489d4ed27",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8427668455575433,
+          "Boundary F-measure": 0.5391264897118376
+        },
+        "on": {
+          "Objects F-measure": 0.8427668455575433,
+          "Boundary F-measure": 0.5391264897118376
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8651285337890765,
+          "Boundary F-measure": 0.5649784883467291
+        },
+        "on": {
+          "Objects F-measure": 0.8651285337890765,
+          "Boundary F-measure": 0.5649784883467291
+        }
+      }
+    },
+    {
+      "index": 18,
+      "frame": "learn25",
+      "valid": 234924,
+      "removed": 46987,
+      "old_removed": 21593,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7667d394afa9ca7818c0e3836dd41f32233cea9955c374d6fbaf1c53dd920fb6",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9179447852760737,
+          "Boundary F-measure": 0.629370531893441
+        },
+        "on": {
+          "Objects F-measure": 0.9179447852760737,
+          "Boundary F-measure": 0.629370531893441
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9499897003959625,
+          "Boundary F-measure": 0.8837940396147823
+        },
+        "on": {
+          "Objects F-measure": 0.9499897003959625,
+          "Boundary F-measure": 0.8837940396147823
+        }
+      }
+    },
+    {
+      "index": 19,
+      "frame": "learn26",
+      "valid": 235148,
+      "removed": 47030,
+      "old_removed": 20868,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "55edd50940b4b712f4850169885f42913471cef46fa10cbdb6af6d578931b39a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9374447484740055,
+          "Boundary F-measure": 0.6832760228186399
+        },
+        "on": {
+          "Objects F-measure": 0.9374447484740055,
+          "Boundary F-measure": 0.6832760228186399
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.955033116786931,
+          "Boundary F-measure": 0.8513289036544851
+        },
+        "on": {
+          "Objects F-measure": 0.955033116786931,
+          "Boundary F-measure": 0.8513289036544851
+        }
+      }
+    },
+    {
+      "index": 20,
+      "frame": "learn27",
+      "valid": 232065,
+      "removed": 46569,
+      "old_removed": 20522,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "8119c40ef5dd37d784ace8ea7e1e835999281ec25ceeee28acecc4bbf14acbbd",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9317445349335619,
+          "Boundary F-measure": 0.6867077301628661
+        },
+        "on": {
+          "Objects F-measure": 0.9317445349335619,
+          "Boundary F-measure": 0.6867077301628661
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.927300930713547,
+          "Boundary F-measure": 0.6618248166534365
+        },
+        "on": {
+          "Objects F-measure": 0.927300930713547,
+          "Boundary F-measure": 0.6618248166534365
+        }
+      }
+    },
+    {
+      "index": 21,
+      "frame": "learn28",
+      "valid": 229713,
+      "removed": 46031,
+      "old_removed": 23453,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "6e3e27a41c23b558196363c36dd1f9e2478c42132bed3d4983422c1b275dfbae",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7603737476077901,
+          "Boundary F-measure": 0.48901354371334727
+        },
+        "on": {
+          "Objects F-measure": 0.6535928143712576,
+          "Boundary F-measure": 0.44251165840092216
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8872803383770113,
+          "Boundary F-measure": 0.5236361428976116
+        },
+        "on": {
+          "Objects F-measure": 0.8872803383770113,
+          "Boundary F-measure": 0.5236361428976116
+        }
+      }
+    },
+    {
+      "index": 22,
+      "frame": "learn29",
+      "valid": 233832,
+      "removed": 46791,
+      "old_removed": 24890,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "c751524e4de61ce61e0f469d8853e648542de37cf3f5c4ec90d0603afdfa835a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.699184999080826,
+          "Boundary F-measure": 0.545882076002743
+        },
+        "on": {
+          "Objects F-measure": 0.699184999080826,
+          "Boundary F-measure": 0.545882076002743
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.924057225132494,
+          "Boundary F-measure": 0.754219981720553
+        },
+        "on": {
+          "Objects F-measure": 0.924057225132494,
+          "Boundary F-measure": 0.754219981720553
+        }
+      }
+    },
+    {
+      "index": 23,
+      "frame": "learn3",
+      "valid": 235776,
+      "removed": 47409,
+      "old_removed": 21964,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "3184f1f8a5f6a64a7955217ef350b8e5b3734aa256a1e3d5bd2d3725891e70f7",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9606657362898641,
+          "Boundary F-measure": 0.8375896315756179
+        },
+        "on": {
+          "Objects F-measure": 0.9606657362898641,
+          "Boundary F-measure": 0.8375896315756179
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9640638864241349,
+          "Boundary F-measure": 0.8402158720817477
+        },
+        "on": {
+          "Objects F-measure": 0.9640638864241349,
+          "Boundary F-measure": 0.8402158720817477
+        }
+      }
+    },
+    {
+      "index": 24,
+      "frame": "learn30",
+      "valid": 237509,
+      "removed": 47572,
+      "old_removed": 21052,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b33623b3fafb10d601eb20ee52cfa2ed8e14c3bdbc924710eaf85b613e662a54",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7275120268675683,
+          "Boundary F-measure": 0.6392015928635403
+        },
+        "on": {
+          "Objects F-measure": 0.7275120268675683,
+          "Boundary F-measure": 0.6392015928635403
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9351970669110908,
+          "Boundary F-measure": 0.9316327532451031
+        },
+        "on": {
+          "Objects F-measure": 0.9351970669110908,
+          "Boundary F-measure": 0.9316327532451031
+        }
+      }
+    },
+    {
+      "index": 25,
+      "frame": "learn31",
+      "valid": 234747,
+      "removed": 46959,
+      "old_removed": 21925,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "0738938cfab20b0ac133b28ada6fecbe2708cd094c2adb3e1301b17e714ae5b7",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7242903793016829,
+          "Boundary F-measure": 0.5580666231221424
+        },
+        "on": {
+          "Objects F-measure": 0.7242903793016829,
+          "Boundary F-measure": 0.5580666231221424
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.745964738018376,
+          "Boundary F-measure": 0.6576690647482014
+        },
+        "on": {
+          "Objects F-measure": 0.745964738018376,
+          "Boundary F-measure": 0.6576690647482014
+        }
+      }
+    },
+    {
+      "index": 26,
+      "frame": "learn32",
+      "valid": 233341,
+      "removed": 46668,
+      "old_removed": 22841,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4f6b4f227635251c3171f10d2267aaeb6159c2ed789627217f4296af9fd61eba",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7606498799620346,
+          "Boundary F-measure": 0.3169095603923434
+        },
+        "on": {
+          "Objects F-measure": 0.7606498799620346,
+          "Boundary F-measure": 0.3169095603923434
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7712075081701627,
+          "Boundary F-measure": 0.3021284401629822
+        },
+        "on": {
+          "Objects F-measure": 0.7712075081701627,
+          "Boundary F-measure": 0.3021284401629822
+        }
+      }
+    },
+    {
+      "index": 27,
+      "frame": "learn33",
+      "valid": 234443,
+      "removed": 46907,
+      "old_removed": 19528,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "27fdff03a2fc9bdd3203598b0b551ec27994dd0e4adefe97068d91501647783f",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.92831003212961,
+          "Boundary F-measure": 0.6565692452529733
+        },
+        "on": {
+          "Objects F-measure": 0.9461267115926821,
+          "Boundary F-measure": 0.7039486616378069
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.956648994210452,
+          "Boundary F-measure": 0.805886461941784
+        },
+        "on": {
+          "Objects F-measure": 0.956648994210452,
+          "Boundary F-measure": 0.805886461941784
+        }
+      }
+    },
+    {
+      "index": 28,
+      "frame": "learn34",
+      "valid": 233647,
+      "removed": 46756,
+      "old_removed": 21399,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "c6f60d82584b711a47c9b7841e31291e9bbc40b83dbbf8fc56bb871fd2362aa7",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9532525103267623,
+          "Boundary F-measure": 0.7318324590817277
+        },
+        "on": {
+          "Objects F-measure": 0.9532525103267623,
+          "Boundary F-measure": 0.7318324590817277
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9690827365794467,
+          "Boundary F-measure": 0.8821832791972283
+        },
+        "on": {
+          "Objects F-measure": 0.9690827365794467,
+          "Boundary F-measure": 0.8821832791972283
+        }
+      }
+    },
+    {
+      "index": 29,
+      "frame": "learn35",
+      "valid": 234280,
+      "removed": 46876,
+      "old_removed": 23131,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "e1b0f8dbfcc54b3c68b4a8d80f2c89ae1c04ec4b65f473f96726734c94599505",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.94209273007424,
+          "Boundary F-measure": 0.6489425956529399
+        },
+        "on": {
+          "Objects F-measure": 0.94209273007424,
+          "Boundary F-measure": 0.6489425956529399
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9611132345238601,
+          "Boundary F-measure": 0.8330446073155314
+        },
+        "on": {
+          "Objects F-measure": 0.9611132345238601,
+          "Boundary F-measure": 0.8330446073155314
+        }
+      }
+    },
+    {
+      "index": 30,
+      "frame": "learn36",
+      "valid": 234973,
+      "removed": 47000,
+      "old_removed": 21071,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "3c183dd98602a5c6a37cde93e93be7f24a4b43676d704ae904c4d47478a7a617",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8893747267162221,
+          "Boundary F-measure": 0.5848625459138087
+        },
+        "on": {
+          "Objects F-measure": 0.9481178049297266,
+          "Boundary F-measure": 0.6956682977727074
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9740816326530612,
+          "Boundary F-measure": 0.9217105730593427
+        },
+        "on": {
+          "Objects F-measure": 0.9740816326530612,
+          "Boundary F-measure": 0.9217105730593427
+        }
+      }
+    },
+    {
+      "index": 31,
+      "frame": "learn37",
+      "valid": 233241,
+      "removed": 46742,
+      "old_removed": 22504,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4513e8e141f8fed5e569f5d52785234add3e615ba2964404646f745c5eff4bce",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9325869780646544,
+          "Boundary F-measure": 0.679246450519682
+        },
+        "on": {
+          "Objects F-measure": 0.9325869780646544,
+          "Boundary F-measure": 0.679246450519682
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9688018632414266,
+          "Boundary F-measure": 0.8538003583479593
+        },
+        "on": {
+          "Objects F-measure": 0.9688018632414266,
+          "Boundary F-measure": 0.8538003583479593
+        }
+      }
+    },
+    {
+      "index": 32,
+      "frame": "learn38",
+      "valid": 231952,
+      "removed": 46399,
+      "old_removed": 21262,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "59d3a88bb5155826e78d5c572c8c72f411a2c069e47e1de2dd51c0bf0c4ed0ca",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9003955903644676,
+          "Boundary F-measure": 0.6480078208917368
+        },
+        "on": {
+          "Objects F-measure": 0.8738892379499148,
+          "Boundary F-measure": 0.6677165883382343
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9681330868761553,
+          "Boundary F-measure": 0.8858017392841752
+        },
+        "on": {
+          "Objects F-measure": 0.8979846194643332,
+          "Boundary F-measure": 0.8146768065714953
+        }
+      }
+    },
+    {
+      "index": 33,
+      "frame": "learn39",
+      "valid": 234011,
+      "removed": 46869,
+      "old_removed": 22030,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "f23bddf5c4c63a7c41c9e67ae5146cfb6c5d4902eed9c6f36990417899fc57f4",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9646270709970692,
+          "Boundary F-measure": 0.8013830445077901
+        },
+        "on": {
+          "Objects F-measure": 0.9646270709970692,
+          "Boundary F-measure": 0.8013830445077901
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9682337992376111,
+          "Boundary F-measure": 0.8764135702746364
+        },
+        "on": {
+          "Objects F-measure": 0.9682337992376111,
+          "Boundary F-measure": 0.8764135702746364
+        }
+      }
+    },
+    {
+      "index": 34,
+      "frame": "learn4",
+      "valid": 237188,
+      "removed": 47487,
+      "old_removed": 22262,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "c9547b8b082470cee013ac2b0068acfef6d10514a54fe1a6265f634b523b7d63",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.917288804974797,
+          "Boundary F-measure": 0.7260991484039545
+        },
+        "on": {
+          "Objects F-measure": 0.917288804974797,
+          "Boundary F-measure": 0.7260991484039545
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9713919800626504,
+          "Boundary F-measure": 0.8814616247457175
+        },
+        "on": {
+          "Objects F-measure": 0.9713919800626504,
+          "Boundary F-measure": 0.8814616247457175
+        }
+      }
+    },
+    {
+      "index": 35,
+      "frame": "learn40",
+      "valid": 233850,
+      "removed": 46775,
+      "old_removed": 24180,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "5eced768a03f3373cfde46f4a71ac95436016ce86a5f92d1f09106ab7e4e83e9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9626941302144676,
+          "Boundary F-measure": 0.7682749613447547
+        },
+        "on": {
+          "Objects F-measure": 0.9626941302144676,
+          "Boundary F-measure": 0.7682749613447547
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.967655433610704,
+          "Boundary F-measure": 0.8008764051549998
+        },
+        "on": {
+          "Objects F-measure": 0.967655433610704,
+          "Boundary F-measure": 0.8008764051549998
+        }
+      }
+    },
+    {
+      "index": 36,
+      "frame": "learn41",
+      "valid": 233867,
+      "removed": 47039,
+      "old_removed": 23221,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7aea1bbeb0e2ca2f4cc9c58f25e804d68b66436bd8985a824fb2618163b3fe65",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6675133244503665,
+          "Boundary F-measure": 0.33424287441932543
+        },
+        "on": {
+          "Objects F-measure": 0.6675133244503665,
+          "Boundary F-measure": 0.33424287441932543
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.6607213060481284,
+          "Boundary F-measure": 0.3397316645083255
+        },
+        "on": {
+          "Objects F-measure": 0.6607213060481284,
+          "Boundary F-measure": 0.3397316645083255
+        }
+      }
+    },
+    {
+      "index": 37,
+      "frame": "learn42",
+      "valid": 234388,
+      "removed": 46889,
+      "old_removed": 22931,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "630ff5eca28608c3a03a9c68bd52b9af5cfa3492bcfd3a58045d003cf311e363",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9552834110443235,
+          "Boundary F-measure": 0.8271960486879035
+        },
+        "on": {
+          "Objects F-measure": 0.9552834110443235,
+          "Boundary F-measure": 0.8271960486879035
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9682356179466006,
+          "Boundary F-measure": 0.919645888196383
+        },
+        "on": {
+          "Objects F-measure": 0.9682356179466006,
+          "Boundary F-measure": 0.919645888196383
+        }
+      }
+    },
+    {
+      "index": 38,
+      "frame": "learn43",
+      "valid": 228843,
+      "removed": 45773,
+      "old_removed": 23310,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4f0712b84540535b9ca28961adf47e4fa29a30ea09b5db60027d1f55a246f141",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9503345000221523,
+          "Boundary F-measure": 0.7319795391216009
+        },
+        "on": {
+          "Objects F-measure": 0.9503345000221523,
+          "Boundary F-measure": 0.7319795391216009
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.964450434261755,
+          "Boundary F-measure": 0.8601839283724313
+        },
+        "on": {
+          "Objects F-measure": 0.964450434261755,
+          "Boundary F-measure": 0.8601839283724313
+        }
+      }
+    },
+    {
+      "index": 39,
+      "frame": "learn44",
+      "valid": 230076,
+      "removed": 46018,
+      "old_removed": 23545,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "29ef08768d3a6a5687bdb4144387e95db5e85b8efff6dbace0eb3340cfca5c30",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9376949950492274,
+          "Boundary F-measure": 0.6873856362478635
+        },
+        "on": {
+          "Objects F-measure": 0.9376949950492274,
+          "Boundary F-measure": 0.6873856362478635
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9593231246805852,
+          "Boundary F-measure": 0.8424052161313693
+        },
+        "on": {
+          "Objects F-measure": 0.9593231246805852,
+          "Boundary F-measure": 0.8424052161313693
+        }
+      }
+    },
+    {
+      "index": 40,
+      "frame": "learn5",
+      "valid": 235320,
+      "removed": 47198,
+      "old_removed": 24077,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "cff97f053f59c72a360855b2e4abb62f23728bd452379c010bc7d4dbff167998",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9623709526044111,
+          "Boundary F-measure": 0.7703265923279308
+        },
+        "on": {
+          "Objects F-measure": 0.9623709526044111,
+          "Boundary F-measure": 0.7703265923279308
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9689881166726684,
+          "Boundary F-measure": 0.8303423571598469
+        },
+        "on": {
+          "Objects F-measure": 0.9689881166726684,
+          "Boundary F-measure": 0.8303423571598469
+        }
+      }
+    },
+    {
+      "index": 41,
+      "frame": "learn6",
+      "valid": 238172,
+      "removed": 47728,
+      "old_removed": 23338,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "a20c97fd2741aa6d23a1b4643f72ca0f1aaa60edbdb57f1d5b4ac75b040f0453",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9469147894221351,
+          "Boundary F-measure": 0.7260018126010825
+        },
+        "on": {
+          "Objects F-measure": 0.9469147894221351,
+          "Boundary F-measure": 0.7260018126010825
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9532912889239259,
+          "Boundary F-measure": 0.8281730907102294
+        },
+        "on": {
+          "Objects F-measure": 0.9532912889239259,
+          "Boundary F-measure": 0.8281730907102294
+        }
+      }
+    },
+    {
+      "index": 42,
+      "frame": "learn7",
+      "valid": 238101,
+      "removed": 47682,
+      "old_removed": 25206,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "3dbd03fb54e41d996fd1b0c1561badbd80d3ec0e8c754b5e4fd5b987513d0fa5",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.963309503784693,
+          "Boundary F-measure": 0.8125408506970888
+        },
+        "on": {
+          "Objects F-measure": 0.9088575096277278,
+          "Boundary F-measure": 0.6530512822946225
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.969440177956676,
+          "Boundary F-measure": 0.9403636248533842
+        },
+        "on": {
+          "Objects F-measure": 0.969440177956676,
+          "Boundary F-measure": 0.9403636248533842
+        }
+      }
+    },
+    {
+      "index": 43,
+      "frame": "learn8",
+      "valid": 237104,
+      "removed": 47470,
+      "old_removed": 25000,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7aebd1d4a20a31be35e5d7acb10759b310bb555cb8a61535b47b706744b0e332",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8177475063752865,
+          "Boundary F-measure": 0.4061160822951164
+        },
+        "on": {
+          "Objects F-measure": 0.8177475063752865,
+          "Boundary F-measure": 0.4061160822951164
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9458131306512908,
+          "Boundary F-measure": 0.6286377359265573
+        },
+        "on": {
+          "Objects F-measure": 0.9458131306512908,
+          "Boundary F-measure": 0.6286377359265573
+        }
+      }
+    },
+    {
+      "index": 44,
+      "frame": "learn9",
+      "valid": 237345,
+      "removed": 47491,
+      "old_removed": 22527,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "e42ef7a6e34fd2a912fb25a0773e87f7f78c42187e553da0f4c30a3dcaf6a5cd",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9103792616501917,
+          "Boundary F-measure": 0.6804993167962647
+        },
+        "on": {
+          "Objects F-measure": 0.9103792616501917,
+          "Boundary F-measure": 0.6804993167962647
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9343018483046842,
+          "Boundary F-measure": 0.6597061677061677
+        },
+        "on": {
+          "Objects F-measure": 0.9343018483046842,
+          "Boundary F-measure": 0.6597061677061677
+        }
+      }
+    },
+    {
+      "index": 45,
+      "frame": "test0",
+      "valid": 233985,
+      "removed": 46808,
+      "old_removed": 19888,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "0933476c9366729562a1b894a013ef4f2e1ceb121cd88c6447367cb885982f0c",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9425274664605532,
+          "Boundary F-measure": 0.7244582043343653
+        },
+        "on": {
+          "Objects F-measure": 0.9425274664605532,
+          "Boundary F-measure": 0.7244582043343653
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9633239101324209,
+          "Boundary F-measure": 0.8295085293184071
+        },
+        "on": {
+          "Objects F-measure": 0.9633239101324209,
+          "Boundary F-measure": 0.8295085293184071
+        }
+      }
+    },
+    {
+      "index": 46,
+      "frame": "test1",
+      "valid": 232982,
+      "removed": 46757,
+      "old_removed": 22500,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "09214b1fe89a44c27b9de0c820e8600bb676fa37c10b0cb9e4c18988576ba5f9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9578043188118134,
+          "Boundary F-measure": 0.7688871398173697
+        },
+        "on": {
+          "Objects F-measure": 0.9578043188118134,
+          "Boundary F-measure": 0.7688871398173697
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9702730788231886,
+          "Boundary F-measure": 0.87651637140719
+        },
+        "on": {
+          "Objects F-measure": 0.9702730788231886,
+          "Boundary F-measure": 0.87651637140719
+        }
+      }
+    },
+    {
+      "index": 47,
+      "frame": "test10",
+      "valid": 231771,
+      "removed": 46402,
+      "old_removed": 22019,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "0dabd164e9e2e5ddb240ff077624ba85f579fae068067e5dd085e5c48459ce0a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9698362139487929,
+          "Boundary F-measure": 0.8402128481583561
+        },
+        "on": {
+          "Objects F-measure": 0.9698362139487929,
+          "Boundary F-measure": 0.8402128481583561
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9716006295764045,
+          "Boundary F-measure": 0.8537458289413634
+        },
+        "on": {
+          "Objects F-measure": 0.9716006295764045,
+          "Boundary F-measure": 0.8537458289413634
+        }
+      }
+    },
+    {
+      "index": 48,
+      "frame": "test11",
+      "valid": 232569,
+      "removed": 46619,
+      "old_removed": 22468,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "e924db015e0458be80f31ee0e098e7895104aad59cc25d534c27aed378e045f6",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9452649395320902,
+          "Boundary F-measure": 0.6787241932358009
+        },
+        "on": {
+          "Objects F-measure": 0.9452649395320902,
+          "Boundary F-measure": 0.6787241932358009
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9619230873465405,
+          "Boundary F-measure": 0.7976406819797502
+        },
+        "on": {
+          "Objects F-measure": 0.9619230873465405,
+          "Boundary F-measure": 0.7976406819797502
+        }
+      }
+    },
+    {
+      "index": 49,
+      "frame": "test12",
+      "valid": 221697,
+      "removed": 44365,
+      "old_removed": 23737,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "973cb9747711760a28610ee251bed66e776aeed657d6f86676f6ac2b0ac81271",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7792884387916484,
+          "Boundary F-measure": 0.4467715939339178
+        },
+        "on": {
+          "Objects F-measure": 0.8220268887300051,
+          "Boundary F-measure": 0.5247656758268955
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9444698205546492,
+          "Boundary F-measure": 0.7086859637086468
+        },
+        "on": {
+          "Objects F-measure": 0.9444698205546492,
+          "Boundary F-measure": 0.7086859637086468
+        }
+      }
+    },
+    {
+      "index": 50,
+      "frame": "test13",
+      "valid": 233425,
+      "removed": 46707,
+      "old_removed": 23231,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "911b2a6276acb5abbff5f4eb792171c0c298b471cfb0cd006c52dd836a27623f",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9300692182410423,
+          "Boundary F-measure": 0.6994120370300556
+        },
+        "on": {
+          "Objects F-measure": 0.9300692182410423,
+          "Boundary F-measure": 0.6994120370300556
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9454269065112744,
+          "Boundary F-measure": 0.8730968969677655
+        },
+        "on": {
+          "Objects F-measure": 0.9454269065112744,
+          "Boundary F-measure": 0.8730968969677655
+        }
+      }
+    },
+    {
+      "index": 51,
+      "frame": "test14",
+      "valid": 234217,
+      "removed": 46862,
+      "old_removed": 20095,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "d038d3e0a7dacbeb5672944fced1e21d3c874e77486d47c7439c271ac00d4ca4",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.936246645394417,
+          "Boundary F-measure": 0.6728897741169907
+        },
+        "on": {
+          "Objects F-measure": 0.936246645394417,
+          "Boundary F-measure": 0.6728897741169907
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9568674135328756,
+          "Boundary F-measure": 0.8591441068684241
+        },
+        "on": {
+          "Objects F-measure": 0.9568674135328756,
+          "Boundary F-measure": 0.8591441068684241
+        }
+      }
+    },
+    {
+      "index": 52,
+      "frame": "test15",
+      "valid": 232844,
+      "removed": 46623,
+      "old_removed": 22835,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7714b1283256fcbb840e0850dfb9058967ab077c7e8a26949e2bd78fffc81a64",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.938653603034134,
+          "Boundary F-measure": 0.6741427376637859
+        },
+        "on": {
+          "Objects F-measure": 0.938653603034134,
+          "Boundary F-measure": 0.6741427376637859
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9246113137828994,
+          "Boundary F-measure": 0.5961839382161426
+        },
+        "on": {
+          "Objects F-measure": 0.9246113137828994,
+          "Boundary F-measure": 0.5961839382161426
+        }
+      }
+    },
+    {
+      "index": 53,
+      "frame": "test16",
+      "valid": 228935,
+      "removed": 45793,
+      "old_removed": 22001,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "01003ccc643fe85869b762e16f544f10700bdf0fb101bda47bd71e0a1ff32b2b",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.810816256044209,
+          "Boundary F-measure": 0.6028359871150434
+        },
+        "on": {
+          "Objects F-measure": 0.810816256044209,
+          "Boundary F-measure": 0.6028359871150434
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9502628609176736,
+          "Boundary F-measure": 0.7282860915506586
+        },
+        "on": {
+          "Objects F-measure": 0.9502628609176736,
+          "Boundary F-measure": 0.7282860915506586
+        }
+      }
+    },
+    {
+      "index": 54,
+      "frame": "test17",
+      "valid": 230273,
+      "removed": 46152,
+      "old_removed": 21040,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "89cd6515f0f3121f696ae90db28b2fd83b6e33642cb1b3b4129a63740da1215c",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.38743704788938743,
+          "Boundary F-measure": 0.3081753354287066
+        },
+        "on": {
+          "Objects F-measure": 0.38743704788938743,
+          "Boundary F-measure": 0.3081753354287066
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.3819246740529857,
+          "Boundary F-measure": 0.21729941518210416
+        },
+        "on": {
+          "Objects F-measure": 0.3819246740529857,
+          "Boundary F-measure": 0.21729941518210416
+        }
+      }
+    },
+    {
+      "index": 55,
+      "frame": "test18",
+      "valid": 233438,
+      "removed": 46695,
+      "old_removed": 22644,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "a5bb994a72d1baa2e25d497665735ce29196174b97fff8979cb5a8872458ce26",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9767665438231052,
+          "Boundary F-measure": 0.952995415365472
+        },
+        "on": {
+          "Objects F-measure": 0.9767665438231052,
+          "Boundary F-measure": 0.952995415365472
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9683005265575856,
+          "Boundary F-measure": 0.9282152487985658
+        },
+        "on": {
+          "Objects F-measure": 0.9683005265575856,
+          "Boundary F-measure": 0.9282152487985658
+        }
+      }
+    },
+    {
+      "index": 56,
+      "frame": "test19",
+      "valid": 230760,
+      "removed": 46165,
+      "old_removed": 23510,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "09ef14350b754d4836b2d1015683b25abdcdb476cc24e016eb54e082c90ad2e3",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9503826984692061,
+          "Boundary F-measure": 0.6919147617982259
+        },
+        "on": {
+          "Objects F-measure": 0.9503826984692061,
+          "Boundary F-measure": 0.6919147617982259
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9748357505888188,
+          "Boundary F-measure": 0.82906677873814
+        },
+        "on": {
+          "Objects F-measure": 0.9748357505888188,
+          "Boundary F-measure": 0.82906677873814
+        }
+      }
+    },
+    {
+      "index": 57,
+      "frame": "test2",
+      "valid": 232726,
+      "removed": 46667,
+      "old_removed": 22474,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "5ab5d6d3853e63ce8b48814be39ca0b4c1a175993aa711a54c50f293c926ceb2",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9483718605092138,
+          "Boundary F-measure": 0.7609737756616418
+        },
+        "on": {
+          "Objects F-measure": 0.9483718605092138,
+          "Boundary F-measure": 0.7609737756616418
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9706141540130152,
+          "Boundary F-measure": 0.8851736063702355
+        },
+        "on": {
+          "Objects F-measure": 0.9706141540130152,
+          "Boundary F-measure": 0.8851736063702355
+        }
+      }
+    },
+    {
+      "index": 58,
+      "frame": "test20",
+      "valid": 233795,
+      "removed": 46771,
+      "old_removed": 20992,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "756eed7650fbce346c1189370da70b4f5a7407869bda48aa5ec06eb67a5437a4",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9632892804698973,
+          "Boundary F-measure": 0.9150901726068391
+        },
+        "on": {
+          "Objects F-measure": 0.9632892804698973,
+          "Boundary F-measure": 0.9150901726068391
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9646849649961107,
+          "Boundary F-measure": 0.9094235921705665
+        },
+        "on": {
+          "Objects F-measure": 0.9646849649961107,
+          "Boundary F-measure": 0.9094235921705665
+        }
+      }
+    },
+    {
+      "index": 59,
+      "frame": "test21",
+      "valid": 233087,
+      "removed": 46694,
+      "old_removed": 21620,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "9f39f41fd565ee08d2fb50800cbfdcb384192ed7dbc668bd820616c4249ee5f3",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9161525129982669,
+          "Boundary F-measure": 0.7247923143167876
+        },
+        "on": {
+          "Objects F-measure": 0.9161525129982669,
+          "Boundary F-measure": 0.7247923143167876
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9557245002696544,
+          "Boundary F-measure": 0.8602355508488175
+        },
+        "on": {
+          "Objects F-measure": 0.9557245002696544,
+          "Boundary F-measure": 0.8602355508488175
+        }
+      }
+    },
+    {
+      "index": 60,
+      "frame": "test22",
+      "valid": 232574,
+      "removed": 46521,
+      "old_removed": 22141,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4515ccfde520187b1c56aeb461c06998f3e57383a9460ba610375716b1338bcb",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8058299294467136,
+          "Boundary F-measure": 0.42695631861714545
+        },
+        "on": {
+          "Objects F-measure": 0.8058299294467136,
+          "Boundary F-measure": 0.42695631861714545
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.817598159281526,
+          "Boundary F-measure": 0.563449788920895
+        },
+        "on": {
+          "Objects F-measure": 0.817598159281526,
+          "Boundary F-measure": 0.563449788920895
+        }
+      }
+    },
+    {
+      "index": 61,
+      "frame": "test23",
+      "valid": 233422,
+      "removed": 46701,
+      "old_removed": 23631,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "3ece68718e2d3b647b23982cede3d51da6da284467800f2e95e3443cc8b273b7",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.4463321755868937,
+          "Boundary F-measure": 0.40544222419320247
+        },
+        "on": {
+          "Objects F-measure": 0.4463321755868937,
+          "Boundary F-measure": 0.40544222419320247
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.71976413429396,
+          "Boundary F-measure": 0.6857224091361417
+        },
+        "on": {
+          "Objects F-measure": 0.71976413429396,
+          "Boundary F-measure": 0.6857224091361417
+        }
+      }
+    },
+    {
+      "index": 62,
+      "frame": "test24",
+      "valid": 236078,
+      "removed": 47267,
+      "old_removed": 21315,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "ab197c8397ebe7c1e154a5ee7827b52b24ca9e575b79223f12130fa340456bd2",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.5770003123744925,
+          "Boundary F-measure": 0.21763831194215794
+        },
+        "on": {
+          "Objects F-measure": 0.5770003123744925,
+          "Boundary F-measure": 0.21763831194215794
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8070310599302571,
+          "Boundary F-measure": 0.4899100476907289
+        },
+        "on": {
+          "Objects F-measure": 0.8070310599302571,
+          "Boundary F-measure": 0.4899100476907289
+        }
+      }
+    },
+    {
+      "index": 63,
+      "frame": "test25",
+      "valid": 236599,
+      "removed": 47325,
+      "old_removed": 24241,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "88456ca58cfed6c63713d31084ef62f5a330e17b63f4de75672d62a9245b9e6a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.4095458619659396,
+          "Boundary F-measure": 0.07091857200160451
+        },
+        "on": {
+          "Objects F-measure": 0.4095458619659396,
+          "Boundary F-measure": 0.07091857200160451
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.23283739898799186,
+          "Boundary F-measure": 0.03652809184205949
+        },
+        "on": {
+          "Objects F-measure": 0.23283739898799186,
+          "Boundary F-measure": 0.03652809184205949
+        }
+      }
+    },
+    {
+      "index": 64,
+      "frame": "test26",
+      "valid": 237506,
+      "removed": 47518,
+      "old_removed": 24598,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "e2178888efcd90e812a7d23bdef4f636e4173c5513354aa60a2e7072409be1c8",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.3793580015124253,
+          "Boundary F-measure": 0.05100875523410735
+        },
+        "on": {
+          "Objects F-measure": 0.3793580015124253,
+          "Boundary F-measure": 0.05100875523410735
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.38715241480242524,
+          "Boundary F-measure": 0.049421650167839046
+        },
+        "on": {
+          "Objects F-measure": 0.38715241480242524,
+          "Boundary F-measure": 0.049421650167839046
+        }
+      }
+    },
+    {
+      "index": 65,
+      "frame": "test27",
+      "valid": 235195,
+      "removed": 47060,
+      "old_removed": 26171,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "6452f8e2edb8e2751a70708aa5b556bbec13825d47878aba799dae584cee49a5",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7159325770449639,
+          "Boundary F-measure": 0.5961613659469909
+        },
+        "on": {
+          "Objects F-measure": 0.7159325770449639,
+          "Boundary F-measure": 0.5961613659469909
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7096744507074657,
+          "Boundary F-measure": 0.5266519943381479
+        },
+        "on": {
+          "Objects F-measure": 0.7096744507074657,
+          "Boundary F-measure": 0.5266519943381479
+        }
+      }
+    },
+    {
+      "index": 66,
+      "frame": "test28",
+      "valid": 236080,
+      "removed": 47240,
+      "old_removed": 21358,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "92482c0912ba79ced7eb5b08da248be524628b9e14af52a5d0670544d41b45b9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9547452570205206,
+          "Boundary F-measure": 0.875076756712453
+        },
+        "on": {
+          "Objects F-measure": 0.9547452570205206,
+          "Boundary F-measure": 0.875076756712453
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9581655633658637,
+          "Boundary F-measure": 0.9034676169896789
+        },
+        "on": {
+          "Objects F-measure": 0.9581655633658637,
+          "Boundary F-measure": 0.9034676169896789
+        }
+      }
+    },
+    {
+      "index": 67,
+      "frame": "test29",
+      "valid": 236250,
+      "removed": 47264,
+      "old_removed": 23418,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "5f6507c9af5259160242a17fad6ee4ae30564ed10fcf4cbe7970008456f2d965",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7683361807990888,
+          "Boundary F-measure": 0.6361379761462144
+        },
+        "on": {
+          "Objects F-measure": 0.7683361807990888,
+          "Boundary F-measure": 0.6361379761462144
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7815085741695647,
+          "Boundary F-measure": 0.7362628659021758
+        },
+        "on": {
+          "Objects F-measure": 0.7815085741695647,
+          "Boundary F-measure": 0.7362628659021758
+        }
+      }
+    },
+    {
+      "index": 68,
+      "frame": "test3",
+      "valid": 233824,
+      "removed": 46819,
+      "old_removed": 21094,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "dd751763b8eeb36abee7d7f512d6b3aaae950d4a8d5ec965f27aa504252dfe5e",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8911839979670738,
+          "Boundary F-measure": 0.5991023438798693
+        },
+        "on": {
+          "Objects F-measure": 0.8911839979670738,
+          "Boundary F-measure": 0.5991023438798693
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9513462787843789,
+          "Boundary F-measure": 0.782826786637812
+        },
+        "on": {
+          "Objects F-measure": 0.9513462787843789,
+          "Boundary F-measure": 0.782826786637812
+        }
+      }
+    },
+    {
+      "index": 69,
+      "frame": "test30",
+      "valid": 236597,
+      "removed": 47388,
+      "old_removed": 22415,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "d98e1e34d395b8295cc9f86a97137a645ccf2cf06a0b8b0e1fcd5e2653ae4388",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.5593162158451188,
+          "Boundary F-measure": 0.18349669478003192
+        },
+        "on": {
+          "Objects F-measure": 0.5593162158451188,
+          "Boundary F-measure": 0.18349669478003192
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9546695794647735,
+          "Boundary F-measure": 0.9380094301508873
+        },
+        "on": {
+          "Objects F-measure": 0.9546695794647735,
+          "Boundary F-measure": 0.9380094301508873
+        }
+      }
+    },
+    {
+      "index": 70,
+      "frame": "test31",
+      "valid": 226424,
+      "removed": 45324,
+      "old_removed": 21908,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b23226aaa907db62894582a115247d62ca3fb750dc936d020fec5fbb84363f23",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9610658771280532,
+          "Boundary F-measure": 0.8393740440378799
+        },
+        "on": {
+          "Objects F-measure": 0.9610658771280532,
+          "Boundary F-measure": 0.8393740440378799
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9541112348356092,
+          "Boundary F-measure": 0.7781617291226456
+        },
+        "on": {
+          "Objects F-measure": 0.9541112348356092,
+          "Boundary F-measure": 0.7781617291226456
+        }
+      }
+    },
+    {
+      "index": 71,
+      "frame": "test32",
+      "valid": 227898,
+      "removed": 45680,
+      "old_removed": 23138,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "f3d46c2ad9116b09e5bc6eb4bd958937403f3b4aebef28c53e7074efbc92892b",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8437637814216414,
+          "Boundary F-measure": 0.7228178198701076
+        },
+        "on": {
+          "Objects F-measure": 0.8437637814216414,
+          "Boundary F-measure": 0.7228178198701076
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9614104500554718,
+          "Boundary F-measure": 0.8414129681673931
+        },
+        "on": {
+          "Objects F-measure": 0.9614104500554718,
+          "Boundary F-measure": 0.8414129681673931
+        }
+      }
+    },
+    {
+      "index": 72,
+      "frame": "test33",
+      "valid": 228469,
+      "removed": 45992,
+      "old_removed": 22024,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "6b02a1ea9535d6506e70ebad855d153606b02b8df75e413729e94f7e85683706",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9448929334442323,
+          "Boundary F-measure": 0.8033171508305573
+        },
+        "on": {
+          "Objects F-measure": 0.9448929334442323,
+          "Boundary F-measure": 0.8033171508305573
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9562241926727754,
+          "Boundary F-measure": 0.8527763196795001
+        },
+        "on": {
+          "Objects F-measure": 0.9562241926727754,
+          "Boundary F-measure": 0.8527763196795001
+        }
+      }
+    },
+    {
+      "index": 73,
+      "frame": "test34",
+      "valid": 229088,
+      "removed": 45883,
+      "old_removed": 22425,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "ba96776dc86d357bf6b7ca85419afa91b19cdc7ca8e0d8208c41c1ae13a0198d",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.946097402396359,
+          "Boundary F-measure": 0.8083224824073857
+        },
+        "on": {
+          "Objects F-measure": 0.946097402396359,
+          "Boundary F-measure": 0.8083224824073857
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9552559137778193,
+          "Boundary F-measure": 0.8755689622666919
+        },
+        "on": {
+          "Objects F-measure": 0.9552559137778193,
+          "Boundary F-measure": 0.8755689622666919
+        }
+      }
+    },
+    {
+      "index": 74,
+      "frame": "test35",
+      "valid": 229091,
+      "removed": 45882,
+      "old_removed": 22246,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "a802c0704705ff6b618e64751fa83156ed0cb9b1ff296b30d870d34d1c35670c",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7774077725894368,
+          "Boundary F-measure": 0.681837992361225
+        },
+        "on": {
+          "Objects F-measure": 0.7774077725894368,
+          "Boundary F-measure": 0.681837992361225
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9526531672822436,
+          "Boundary F-measure": 0.8289916505984481
+        },
+        "on": {
+          "Objects F-measure": 0.9526531672822436,
+          "Boundary F-measure": 0.8289916505984481
+        }
+      }
+    },
+    {
+      "index": 75,
+      "frame": "test36",
+      "valid": 229584,
+      "removed": 45967,
+      "old_removed": 22330,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "f4c095dc9cb4ba79b79f307fd80f68be31525584af5cae6aeeb0280f74e6067f",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.953897267433179,
+          "Boundary F-measure": 0.8133691899206179
+        },
+        "on": {
+          "Objects F-measure": 0.953897267433179,
+          "Boundary F-measure": 0.8133691899206179
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9656105321317661,
+          "Boundary F-measure": 0.9277779122703521
+        },
+        "on": {
+          "Objects F-measure": 0.9656105321317661,
+          "Boundary F-measure": 0.9277779122703521
+        }
+      }
+    },
+    {
+      "index": 76,
+      "frame": "test37",
+      "valid": 230195,
+      "removed": 46073,
+      "old_removed": 21237,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "fee5eab6bc20b045efd08854ab3966a9f8028d2b4beeb6e8a4a43090362e209a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6941053365887687,
+          "Boundary F-measure": 0.5931848570386677
+        },
+        "on": {
+          "Objects F-measure": 0.6941053365887687,
+          "Boundary F-measure": 0.5931848570386677
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.6987016240136936,
+          "Boundary F-measure": 0.6196113221147181
+        },
+        "on": {
+          "Objects F-measure": 0.6987016240136936,
+          "Boundary F-measure": 0.6196113221147181
+        }
+      }
+    },
+    {
+      "index": 77,
+      "frame": "test38",
+      "valid": 229548,
+      "removed": 45940,
+      "old_removed": 21277,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b93e6cfb0137f3ac05d2c4d9f60523e789dc379aa03ecd9f6ded9b1354ccf067",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7208566284468871,
+          "Boundary F-measure": 0.6176175724130457
+        },
+        "on": {
+          "Objects F-measure": 0.7208566284468871,
+          "Boundary F-measure": 0.6176175724130457
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7226597681326051,
+          "Boundary F-measure": 0.6340273601397727
+        },
+        "on": {
+          "Objects F-measure": 0.7226597681326051,
+          "Boundary F-measure": 0.6340273601397727
+        }
+      }
+    },
+    {
+      "index": 78,
+      "frame": "test39",
+      "valid": 230347,
+      "removed": 46103,
+      "old_removed": 22448,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "f85c238da5db086d48f81ef95780296227d2ac9d4e41d766f940f468be1f4d1d",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9516830103101442,
+          "Boundary F-measure": 0.8752795356481451
+        },
+        "on": {
+          "Objects F-measure": 0.9516830103101442,
+          "Boundary F-measure": 0.8752795356481451
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9589937534525985,
+          "Boundary F-measure": 0.8923626802514275
+        },
+        "on": {
+          "Objects F-measure": 0.9589937534525985,
+          "Boundary F-measure": 0.8923626802514275
+        }
+      }
+    },
+    {
+      "index": 79,
+      "frame": "test4",
+      "valid": 234539,
+      "removed": 47002,
+      "old_removed": 24011,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "c1ab249d051da4c9ae132076097c1743fea2b9b4e24b287dfa6b107bf540d185",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9270695716428939,
+          "Boundary F-measure": 0.6315876885345297
+        },
+        "on": {
+          "Objects F-measure": 0.9270695716428939,
+          "Boundary F-measure": 0.6315876885345297
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9546739007573188,
+          "Boundary F-measure": 0.8583029504443404
+        },
+        "on": {
+          "Objects F-measure": 0.9546739007573188,
+          "Boundary F-measure": 0.8583029504443404
+        }
+      }
+    },
+    {
+      "index": 80,
+      "frame": "test40",
+      "valid": 229475,
+      "removed": 45920,
+      "old_removed": 22701,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "6fec43c79bfc217e23537f66110e833a3201d1ed31e41501edf264d046a87022",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7557520028414697,
+          "Boundary F-measure": 0.5600133730457477
+        },
+        "on": {
+          "Objects F-measure": 0.7557520028414697,
+          "Boundary F-measure": 0.5600133730457477
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7620285565732112,
+          "Boundary F-measure": 0.6665715841609833
+        },
+        "on": {
+          "Objects F-measure": 0.7620285565732112,
+          "Boundary F-measure": 0.6665715841609833
+        }
+      }
+    },
+    {
+      "index": 81,
+      "frame": "test41",
+      "valid": 228282,
+      "removed": 45748,
+      "old_removed": 23681,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "2a24c3fbacf028a7de2c178e883a0ad8e2b84fae4f00656e4d36a4d2cbc8b40a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9630325487535445,
+          "Boundary F-measure": 0.8310064255517909
+        },
+        "on": {
+          "Objects F-measure": 0.9630325487535445,
+          "Boundary F-measure": 0.8310064255517909
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9687670269795237,
+          "Boundary F-measure": 0.8976798537832885
+        },
+        "on": {
+          "Objects F-measure": 0.9687670269795237,
+          "Boundary F-measure": 0.8976798537832885
+        }
+      }
+    },
+    {
+      "index": 82,
+      "frame": "test42",
+      "valid": 224330,
+      "removed": 44868,
+      "old_removed": 22844,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "6171e09d7cd7a9cc8db18575177378719cfc3034612b2f33178657828bfa057a",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8938020912259433,
+          "Boundary F-measure": 0.7070735530958839
+        },
+        "on": {
+          "Objects F-measure": 0.8938020912259433,
+          "Boundary F-measure": 0.7070735530958839
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8219519544197004,
+          "Boundary F-measure": 0.5333566990633022
+        },
+        "on": {
+          "Objects F-measure": 0.8219519544197004,
+          "Boundary F-measure": 0.5333566990633022
+        }
+      }
+    },
+    {
+      "index": 83,
+      "frame": "test43",
+      "valid": 229155,
+      "removed": 45868,
+      "old_removed": 24658,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "57d4c05e596dffc90edfe10ac66fd41583f7fddf10b1435e973f184ab54af8ef",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8963172573848254,
+          "Boundary F-measure": 0.6730200381158626
+        },
+        "on": {
+          "Objects F-measure": 0.8963172573848254,
+          "Boundary F-measure": 0.6730200381158626
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8287843741968645,
+          "Boundary F-measure": 0.6831049685377877
+        },
+        "on": {
+          "Objects F-measure": 0.8287843741968645,
+          "Boundary F-measure": 0.6831049685377877
+        }
+      }
+    },
+    {
+      "index": 84,
+      "frame": "test44",
+      "valid": 230812,
+      "removed": 46234,
+      "old_removed": 22108,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "58342863533b6de6e4451b0a2611b82540d141e6169e98567b5ef17296703efa",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8609895065666454,
+          "Boundary F-measure": 0.6646687130644048
+        },
+        "on": {
+          "Objects F-measure": 0.8609895065666454,
+          "Boundary F-measure": 0.6646687130644048
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9481113609163004,
+          "Boundary F-measure": 0.8109251921412385
+        },
+        "on": {
+          "Objects F-measure": 0.9481113609163004,
+          "Boundary F-measure": 0.8109251921412385
+        }
+      }
+    },
+    {
+      "index": 85,
+      "frame": "test45",
+      "valid": 231517,
+      "removed": 46459,
+      "old_removed": 19519,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "a6c786f16be8a8e19964028e201f2fac0143dca75d0ba2fad42c4f60514f89cf",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7943984581276947,
+          "Boundary F-measure": 0.5298308923530399
+        },
+        "on": {
+          "Objects F-measure": 0.7943984581276947,
+          "Boundary F-measure": 0.5298308923530399
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8980753900466917,
+          "Boundary F-measure": 0.7866541086385976
+        },
+        "on": {
+          "Objects F-measure": 0.8980753900466917,
+          "Boundary F-measure": 0.7866541086385976
+        }
+      }
+    },
+    {
+      "index": 86,
+      "frame": "test46",
+      "valid": 231377,
+      "removed": 46361,
+      "old_removed": 24656,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7830c143fe809c510022e066f66ff0c784c7b64bcdff15f2e42e3c48874367eb",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7703110247408126,
+          "Boundary F-measure": 0.5413430535315147
+        },
+        "on": {
+          "Objects F-measure": 0.72922906912496,
+          "Boundary F-measure": 0.5310450556692448
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8834719237596936,
+          "Boundary F-measure": 0.7738437203026836
+        },
+        "on": {
+          "Objects F-measure": 0.8834719237596936,
+          "Boundary F-measure": 0.7738437203026836
+        }
+      }
+    },
+    {
+      "index": 87,
+      "frame": "test47",
+      "valid": 230342,
+      "removed": 46124,
+      "old_removed": 22454,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7ab7e4b8934bcc21b9960c9d2f4e0f9174bd3653c7c7696cc70041486a8c07af",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8618057058078076,
+          "Boundary F-measure": 0.6855558034788244
+        },
+        "on": {
+          "Objects F-measure": 0.8618057058078076,
+          "Boundary F-measure": 0.6855558034788244
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9509685733288992,
+          "Boundary F-measure": 0.7896581538576171
+        },
+        "on": {
+          "Objects F-measure": 0.9509685733288992,
+          "Boundary F-measure": 0.7896581538576171
+        }
+      }
+    },
+    {
+      "index": 88,
+      "frame": "test48",
+      "valid": 231825,
+      "removed": 46369,
+      "old_removed": 23773,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "66f3a5ad0651795e3d6b698fd555d06e01db42da329971a329305165b64249ea",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.738645433116172,
+          "Boundary F-measure": 0.5234396354727752
+        },
+        "on": {
+          "Objects F-measure": 0.5479147318632427,
+          "Boundary F-measure": 0.5004663829991899
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8572123935224187,
+          "Boundary F-measure": 0.7847112984550534
+        },
+        "on": {
+          "Objects F-measure": 0.8572123935224187,
+          "Boundary F-measure": 0.7847112984550534
+        }
+      }
+    },
+    {
+      "index": 89,
+      "frame": "test49",
+      "valid": 234689,
+      "removed": 46937,
+      "old_removed": 25657,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7149b493fff20f26b281d37ae0fe3d47d0cb0059db0f5ccd86fdfd9c7d20acae",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7862019787859881,
+          "Boundary F-measure": 0.3955561068459174
+        },
+        "on": {
+          "Objects F-measure": 0.7862019787859881,
+          "Boundary F-measure": 0.3955561068459174
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8873242025921501,
+          "Boundary F-measure": 0.6423739750874865
+        },
+        "on": {
+          "Objects F-measure": 0.8873242025921501,
+          "Boundary F-measure": 0.6423739750874865
+        }
+      }
+    },
+    {
+      "index": 90,
+      "frame": "test5",
+      "valid": 237589,
+      "removed": 47534,
+      "old_removed": 21756,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "7fdc897ec2afe13bdeae2ec2f98b5be24c54aca15a2560053e759c8767f2dc39",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8249280738045985,
+          "Boundary F-measure": 0.4374255863269058
+        },
+        "on": {
+          "Objects F-measure": 0.8249280738045985,
+          "Boundary F-measure": 0.4374255863269058
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9503015279002694,
+          "Boundary F-measure": 0.9191039617123106
+        },
+        "on": {
+          "Objects F-measure": 0.9503015279002694,
+          "Boundary F-measure": 0.9191039617123106
+        }
+      }
+    },
+    {
+      "index": 91,
+      "frame": "test50",
+      "valid": 231168,
+      "removed": 46243,
+      "old_removed": 22967,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4117373ce77976e8889177ec9245a887ece9ac68c4f3ef847ed311831a9472f0",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9247556915566643,
+          "Boundary F-measure": 0.7320652776238502
+        },
+        "on": {
+          "Objects F-measure": 0.9407017928214115,
+          "Boundary F-measure": 0.7674619398080743
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9618181166947241,
+          "Boundary F-measure": 0.9076884180654697
+        },
+        "on": {
+          "Objects F-measure": 0.9618181166947241,
+          "Boundary F-measure": 0.9076884180654697
+        }
+      }
+    },
+    {
+      "index": 92,
+      "frame": "test51",
+      "valid": 231789,
+      "removed": 46507,
+      "old_removed": 24064,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "59a94b7d28e933ee6b131943ac566aa93fd1cce4da99505e9edea7c72d5e893d",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8736285999251964,
+          "Boundary F-measure": 0.6323099202890052
+        },
+        "on": {
+          "Objects F-measure": 0.8736285999251964,
+          "Boundary F-measure": 0.6323099202890052
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9570195267596071,
+          "Boundary F-measure": 0.8851452213743084
+        },
+        "on": {
+          "Objects F-measure": 0.9570195267596071,
+          "Boundary F-measure": 0.8851452213743084
+        }
+      }
+    },
+    {
+      "index": 93,
+      "frame": "test52",
+      "valid": 231886,
+      "removed": 46381,
+      "old_removed": 25472,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "67eed9d5de687c610a7614f6c5ee4a337c76b9ec7ee5bde2ceedac91761ff976",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8360527827555754,
+          "Boundary F-measure": 0.590595097421075
+        },
+        "on": {
+          "Objects F-measure": 0.8360527827555754,
+          "Boundary F-measure": 0.590595097421075
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9633318472034118,
+          "Boundary F-measure": 0.8913092638142653
+        },
+        "on": {
+          "Objects F-measure": 0.9633318472034118,
+          "Boundary F-measure": 0.8913092638142653
+        }
+      }
+    },
+    {
+      "index": 94,
+      "frame": "test53",
+      "valid": 225544,
+      "removed": 45108,
+      "old_removed": 23163,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "85f5bb1db2bdf4ddeec68648647a0fa36a8710f7580a7e12e8170ba20417bc68",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.5892535927738342,
+          "Boundary F-measure": 0.41618835410613947
+        },
+        "on": {
+          "Objects F-measure": 0.5892535927738342,
+          "Boundary F-measure": 0.41618835410613947
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7264165274191098,
+          "Boundary F-measure": 0.5428361003508166
+        },
+        "on": {
+          "Objects F-measure": 0.7264165274191098,
+          "Boundary F-measure": 0.5428361003508166
+        }
+      }
+    },
+    {
+      "index": 95,
+      "frame": "test54",
+      "valid": 232472,
+      "removed": 46541,
+      "old_removed": 24529,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "4d93d5843ac3cbc6d2a9bc5e80f115fef3692e1a57be129633a46d13e96448b2",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8452651292397607,
+          "Boundary F-measure": 0.6804429573311324
+        },
+        "on": {
+          "Objects F-measure": 0.8452651292397607,
+          "Boundary F-measure": 0.6804429573311324
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8693642257256521,
+          "Boundary F-measure": 0.7864736522672857
+        },
+        "on": {
+          "Objects F-measure": 0.8693642257256521,
+          "Boundary F-measure": 0.7864736522672857
+        }
+      }
+    },
+    {
+      "index": 96,
+      "frame": "test55",
+      "valid": 222389,
+      "removed": 44524,
+      "old_removed": 20100,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "55a588d08c2708c15bd2fd6ceea7fa28de9e30e13d39e502bf6ccf8e48080bcb",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7906868451688008,
+          "Boundary F-measure": 0.5124039211258518
+        },
+        "on": {
+          "Objects F-measure": 0.7926353659642652,
+          "Boundary F-measure": 0.5532292317266291
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.846811372344285,
+          "Boundary F-measure": 0.6768921986884731
+        },
+        "on": {
+          "Objects F-measure": 0.8148546334174586,
+          "Boundary F-measure": 0.6561356987606232
+        }
+      }
+    },
+    {
+      "index": 97,
+      "frame": "test56",
+      "valid": 223053,
+      "removed": 44621,
+      "old_removed": 19490,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "d857dabca55ee14d1a5a37b6c80aa868d13b61f6d16d750a064d289d539aa5e3",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6550177223409724,
+          "Boundary F-measure": 0.4076249447063672
+        },
+        "on": {
+          "Objects F-measure": 0.6695466991177365,
+          "Boundary F-measure": 0.4314413913215376
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.6296290493573775,
+          "Boundary F-measure": 0.44565892778810384
+        },
+        "on": {
+          "Objects F-measure": 0.6354465339854951,
+          "Boundary F-measure": 0.46290560062296005
+        }
+      }
+    },
+    {
+      "index": 98,
+      "frame": "test57",
+      "valid": 219807,
+      "removed": 44010,
+      "old_removed": 23482,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "048bbdf2bab0fd8a6f85779a4042edac0cce0def66ca1b856f82ed8035779deb",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6871197852146241,
+          "Boundary F-measure": 0.34799773811214035
+        },
+        "on": {
+          "Objects F-measure": 0.7170614724356849,
+          "Boundary F-measure": 0.39856267026296627
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7669382130272477,
+          "Boundary F-measure": 0.49374342140832383
+        },
+        "on": {
+          "Objects F-measure": 0.7719339829690106,
+          "Boundary F-measure": 0.5059811464400018
+        }
+      }
+    },
+    {
+      "index": 99,
+      "frame": "test58",
+      "valid": 228294,
+      "removed": 45686,
+      "old_removed": 20901,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "949a05049754841da81ec2214f502a93f645aa499801e6e7b8a6ce0e615b2434",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6809511784511784,
+          "Boundary F-measure": 0.4040232329574198
+        },
+        "on": {
+          "Objects F-measure": 0.49533530539934334,
+          "Boundary F-measure": 0.41448356247973367
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.824837743071953,
+          "Boundary F-measure": 0.6116524795824319
+        },
+        "on": {
+          "Objects F-measure": 0.8286192897237069,
+          "Boundary F-measure": 0.6248114173312938
+        }
+      }
+    },
+    {
+      "index": 100,
+      "frame": "test59",
+      "valid": 226675,
+      "removed": 45358,
+      "old_removed": 19525,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "f7ca706ceef266c32a192af5f3ca89cb7c6b3f8b0960b0ff82615835fd827413",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.654873849892946,
+          "Boundary F-measure": 0.42137859015354634
+        },
+        "on": {
+          "Objects F-measure": 0.6002343539897805,
+          "Boundary F-measure": 0.43329684986996164
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.695411211389348,
+          "Boundary F-measure": 0.4374251740882204
+        },
+        "on": {
+          "Objects F-measure": 0.6690746991212311,
+          "Boundary F-measure": 0.45559993845736374
+        }
+      }
+    },
+    {
+      "index": 101,
+      "frame": "test6",
+      "valid": 234654,
+      "removed": 47016,
+      "old_removed": 22180,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "509adbdc9310f06e59657ad69d42b8f4aaaa45b29a831239feaecb601b7d60bd",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9472042163930454,
+          "Boundary F-measure": 0.7389219256809363
+        },
+        "on": {
+          "Objects F-measure": 0.9472042163930454,
+          "Boundary F-measure": 0.7389219256809363
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9644839067702553,
+          "Boundary F-measure": 0.7537996625398167
+        },
+        "on": {
+          "Objects F-measure": 0.9644839067702553,
+          "Boundary F-measure": 0.7537996625398167
+        }
+      }
+    },
+    {
+      "index": 102,
+      "frame": "test60",
+      "valid": 224585,
+      "removed": 45002,
+      "old_removed": 21977,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "b24d31eef34634f563c602e556f1ede3cb4bb8a450555a2212449ac0fc9be931",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6322354316897292,
+          "Boundary F-measure": 0.3604274264669594
+        },
+        "on": {
+          "Objects F-measure": 0.6741743488088675,
+          "Boundary F-measure": 0.44137193689544424
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8084633207369964,
+          "Boundary F-measure": 0.6148519559949417
+        },
+        "on": {
+          "Objects F-measure": 0.8156832596578898,
+          "Boundary F-measure": 0.6276204972193554
+        }
+      }
+    },
+    {
+      "index": 103,
+      "frame": "test61",
+      "valid": 224803,
+      "removed": 44996,
+      "old_removed": 21127,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "993cc677a01608159a87d7e6935f22c3ba5fe9dc93c0970696bb6204c368eefd",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6709285675161778,
+          "Boundary F-measure": 0.3768586078766118
+        },
+        "on": {
+          "Objects F-measure": 0.6148547229737679,
+          "Boundary F-measure": 0.3905127901311165
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.7242724906553943,
+          "Boundary F-measure": 0.4449203874080949
+        },
+        "on": {
+          "Objects F-measure": 0.7286473119888487,
+          "Boundary F-measure": 0.4557568534801616
+        }
+      }
+    },
+    {
+      "index": 104,
+      "frame": "test62",
+      "valid": 232320,
+      "removed": 46481,
+      "old_removed": 22697,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "fa49ea662e961062e55e1acbd14fe40dc39a32b8c1a6b5da6041d8303ab691a4",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7174722673738844,
+          "Boundary F-measure": 0.45444181968304964
+        },
+        "on": {
+          "Objects F-measure": 0.720387293680167,
+          "Boundary F-measure": 0.4846845710364654
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8232255540919104,
+          "Boundary F-measure": 0.6007445781515264
+        },
+        "on": {
+          "Objects F-measure": 0.8232255540919104,
+          "Boundary F-measure": 0.6007445781515264
+        }
+      }
+    },
+    {
+      "index": 105,
+      "frame": "test63",
+      "valid": 231157,
+      "removed": 46530,
+      "old_removed": 23489,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "eccba8643ab599b47949aa2f8386ead7114bf3c6119e26afbecbd93b3dd9d139",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.740957586587481,
+          "Boundary F-measure": 0.4453161749046586
+        },
+        "on": {
+          "Objects F-measure": 0.6844590808777286,
+          "Boundary F-measure": 0.4340027584085619
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8758815084928694,
+          "Boundary F-measure": 0.6893649332939007
+        },
+        "on": {
+          "Objects F-measure": 0.8758815084928694,
+          "Boundary F-measure": 0.6893649332939007
+        }
+      }
+    },
+    {
+      "index": 106,
+      "frame": "test64",
+      "valid": 232201,
+      "removed": 46549,
+      "old_removed": 23215,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "be80a955a47e9630673ae7479f78e7ac112701973c12fcb14595ed0cb0bcae66",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8275084421564692,
+          "Boundary F-measure": 0.6028715275345947
+        },
+        "on": {
+          "Objects F-measure": 0.8316326222731799,
+          "Boundary F-measure": 0.609432180059563
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9078290068754323,
+          "Boundary F-measure": 0.7988347478519149
+        },
+        "on": {
+          "Objects F-measure": 0.9078290068754323,
+          "Boundary F-measure": 0.7988347478519149
+        }
+      }
+    },
+    {
+      "index": 107,
+      "frame": "test65",
+      "valid": 231275,
+      "removed": 46306,
+      "old_removed": 23002,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "861ec1182c78c5ca03cef8a1d0ec0686630e715d4e36384a7a4b178df16e2b59",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.6782336539008706,
+          "Boundary F-measure": 0.42802801847382754
+        },
+        "on": {
+          "Objects F-measure": 0.6782336539008706,
+          "Boundary F-measure": 0.42802801847382754
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.8533852506561455,
+          "Boundary F-measure": 0.6550346456224374
+        },
+        "on": {
+          "Objects F-measure": 0.8533852506561455,
+          "Boundary F-measure": 0.6550346456224374
+        }
+      }
+    },
+    {
+      "index": 108,
+      "frame": "test7",
+      "valid": 236303,
+      "removed": 47315,
+      "old_removed": 23817,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "ab6a6b9a13ee63c21bd94d7455190a14a5b3b086011d306720a71206f51502d9",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.9357410562180579,
+          "Boundary F-measure": 0.6497996354936993
+        },
+        "on": {
+          "Objects F-measure": 0.9357410562180579,
+          "Boundary F-measure": 0.6497996354936993
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9565444388367763,
+          "Boundary F-measure": 0.7769479810117782
+        },
+        "on": {
+          "Objects F-measure": 0.9565444388367763,
+          "Boundary F-measure": 0.7769479810117782
+        }
+      }
+    },
+    {
+      "index": 109,
+      "frame": "test8",
+      "valid": 234326,
+      "removed": 46918,
+      "old_removed": 22314,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "0d3174741539a938c5ab9ad81cee6c9d2be9e6e23187f1a22f7bb683b6889a0d",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.8611702667072305,
+          "Boundary F-measure": 0.6288377216389649
+        },
+        "on": {
+          "Objects F-measure": 0.8611702667072305,
+          "Boundary F-measure": 0.6288377216389649
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9386933136200262,
+          "Boundary F-measure": 0.7316457620676549
+        },
+        "on": {
+          "Objects F-measure": 0.9386933136200262,
+          "Boundary F-measure": 0.7316457620676549
+        }
+      }
+    },
+    {
+      "index": 110,
+      "frame": "test9",
+      "valid": 232738,
+      "removed": 46551,
+      "old_removed": 21370,
+      "original_prefix_nested": true,
+      "hit_requested_count": true,
+      "extended_mask_sha256": "d58f0a1c566d039febe718499bcfea7ed61883dda25794ce2962ea7597d739c2",
+      "zero": {
+        "off": {
+          "Objects F-measure": 0.7187319789761587,
+          "Boundary F-measure": 0.5201834862385321
+        },
+        "on": {
+          "Objects F-measure": 0.7187319789761587,
+          "Boundary F-measure": 0.5201834862385321
+        }
+      },
+      "proxfill": {
+        "off": {
+          "Objects F-measure": 0.9714146420736166,
+          "Boundary F-measure": 0.8572057981231
+        },
+        "on": {
+          "Objects F-measure": 0.9714146420736166,
+          "Boundary F-measure": 0.8572057981231
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 431.76
+}

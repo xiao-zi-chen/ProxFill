@@ -1,0 +1,124 @@
+{
+  "source_sha256": {
+    "matched_osd111_r1.json": "91ec31cdb0782a3786c6b23bb88ebd940b412017f9ae0bdff50aa0e43ccfa535",
+    "matched_osd111_r2.json": "efc0c5a46e10c48d4895e1cf0b98af22993225401e1f7d19d62e32fa09f9278e",
+    "matched_osd111_r3.json": "0df42c8e793b3d6931c5871558429eabdfc8b01601bc080a4e0dbb4e8d95b895",
+    "matched_ocid_heldout200.json": "92679c86dfc1b13b616819ed2ee6b38ab41488894cecdea1066d785fefbdbbb0"
+  },
+  "audited_summary_means": 252,
+  "frames_per_run": [
+    111,
+    111,
+    111,
+    200
+  ],
+  "osd_mean": {
+    "sev0|zeros": {
+      "Objects F-measure": 0.818234133038651,
+      "Boundary F-measure": 0.5775114623117269,
+      "obj_detected_075_percentage": 0.8000929500929499
+    },
+    "sev0|proxfill": {
+      "Objects F-measure": 0.8897513588350617,
+      "Boundary F-measure": 0.7436455907064957,
+      "obj_detected_075_percentage": 0.8537448162448161
+    },
+    "sev0|nearest_ray": {
+      "Objects F-measure": 0.8915229180942966,
+      "Boundary F-measure": 0.7451148718497764,
+      "obj_detected_075_percentage": 0.8594648219648219
+    },
+    "sev0|shuffle_xyz": {
+      "Objects F-measure": 0.8490821365129593,
+      "Boundary F-measure": 0.6752713538542613,
+      "obj_detected_075_percentage": 0.7740401115401115
+    },
+    "sev0|shuffle_ray": {
+      "Objects F-measure": 0.8514200583268359,
+      "Boundary F-measure": 0.6800619523515605,
+      "obj_detected_075_percentage": 0.7836622336622336
+    },
+    "sev0.2|zeros": {
+      "Objects F-measure": 0.7038316819418621,
+      "Boundary F-measure": 0.45294354395148145,
+      "obj_detected_075_percentage": 0.5852709852709852
+    },
+    "sev0.2|proxfill": {
+      "Objects F-measure": 0.8851449348875188,
+      "Boundary F-measure": 0.7285766678563271,
+      "obj_detected_075_percentage": 0.8486361361361361
+    },
+    "sev0.2|nearest_ray": {
+      "Objects F-measure": 0.8870580552580156,
+      "Boundary F-measure": 0.7314743468930408,
+      "obj_detected_075_percentage": 0.8549460174460174
+    },
+    "sev0.2|shuffle_xyz": {
+      "Objects F-measure": 0.5459729127045341,
+      "Boundary F-measure": 0.3456884919857299,
+      "obj_detected_075_percentage": 0.38375518375518375
+    },
+    "sev0.2|shuffle_ray": {
+      "Objects F-measure": 0.5794165642115935,
+      "Boundary F-measure": 0.3720106924664779,
+      "obj_detected_075_percentage": 0.4268000143000143
+    }
+  },
+  "ocid_summary": {
+    "sev0|zeros": {
+      "Objects Precision": 0.8717349313760476,
+      "Objects Recall": 0.9359326732117986,
+      "Objects F-measure": 0.9012215612974248,
+      "Boundary Precision": 0.8087851943946172,
+      "Boundary Recall": 0.7846887712584983,
+      "Boundary F-measure": 0.7934254131996664,
+      "obj_detected_075_percentage": 0.8193305132475024
+    },
+    "sev0|proxfill": {
+      "Objects Precision": 0.8717271584477126,
+      "Objects Recall": 0.9403505364014783,
+      "Objects F-measure": 0.9033929223153768,
+      "Boundary Precision": 0.8097035139634744,
+      "Boundary Recall": 0.7954630756011228,
+      "Boundary F-measure": 0.7995853531729571,
+      "obj_detected_075_percentage": 0.8279492302073571
+    },
+    "sev0|shuffle_xyz": {
+      "Objects Precision": 0.869461518761525,
+      "Objects Recall": 0.9380309032890107,
+      "Objects F-measure": 0.9012951865631851,
+      "Boundary Precision": 0.7936326117226008,
+      "Boundary Recall": 0.7775466592941966,
+      "Boundary F-measure": 0.7826498003003443,
+      "obj_detected_075_percentage": 0.8201701304371584
+    },
+    "sev0.2|zeros": {
+      "Objects Precision": 0.8345353250845073,
+      "Objects Recall": 0.9149563967424441,
+      "Objects F-measure": 0.8715714791283337,
+      "Boundary Precision": 0.6974576572597101,
+      "Boundary Recall": 0.7358902471696886,
+      "Boundary F-measure": 0.7113730667974133,
+      "obj_detected_075_percentage": 0.7756059538371844
+    },
+    "sev0.2|proxfill": {
+      "Objects Precision": 0.8603145542067105,
+      "Objects Recall": 0.9403943417138025,
+      "Objects F-measure": 0.8971157869283849,
+      "Boundary Precision": 0.7865481453787336,
+      "Boundary Recall": 0.7886209571856583,
+      "Boundary F-measure": 0.7839143278489895,
+      "obj_detected_075_percentage": 0.8205336925286616
+    },
+    "sev0.2|shuffle_xyz": {
+      "Objects Precision": 0.784879582874598,
+      "Objects Recall": 0.8840151326759303,
+      "Objects F-measure": 0.825560906223704,
+      "Boundary Precision": 0.6021057219711052,
+      "Boundary Recall": 0.7081286504039737,
+      "Boundary F-measure": 0.6392987467960904,
+      "obj_detected_075_percentage": 0.7189850783031898
+    }
+  },
+  "numeric_cells": 78
+}

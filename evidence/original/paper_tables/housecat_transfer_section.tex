@@ -1,0 +1,37 @@
+\clearpage
+\section{An external dataset with non-uniform transfer}
+\label{app:housecat-transfer}
+
+HouseCat6D \citep{jung2024housecat6d} supplies different objects and capture scenes.
+We use the released instance masks to score full-frame segmentation of the annotated
+objects. Before inference, we select $20$ evenly spaced frame indices from each of
+the five official test scenes. This $100$-frame diagnostic is a subset of the
+$2{,}929$ test frames, and is not reported as the full test split.
+
+\input{appendix_tables/housecat_transfer}
+
+\paragraph{Inputs and fixed choices.} The predictor receives the complete RGB image
+and measured depth; rendered ground-truth depth, pose labels and instance crops are
+not used as inputs. Depth is converted from millimetres to metres and backprojected
+with the supplied intrinsics. In the instance map, background value $255$ is mapped
+to zero and object IDs are checked against scene metadata. The VGA condition uses
+area resizing for RGB, nearest-neighbour resizing for depth and labels, and scaled
+pixel-centre intrinsics. The native condition keeps the released resolution.
+Both use the same UCN checkpoint and $\tau=8$ pixels; the filter threshold $0.8$
+is carried over from OSD and is also ablated without another model call.
+
+\paragraph{A limit to uniform transfer.} The VGA results improve the fraction of
+detected objects but reduce Boundary-F; Object-F changes also differ across scenes
+and filter settings. At native resolution, Object-F and detection improve in all
+five scenes, while Boundary-F still decreases in Scene 5. The larger native-resolution
+gain illustrates that resolution is part of the method's operating conditions:
+keeping $\tau=8$ after resizing changes the radius relative to the original image.
+This comparison does not isolate that radius change from changes in the predictor's
+image features. No synthetic corruption is added in either condition.
+
+\paragraph{Uncertainty and task scope.} The three VGA runs measure inference
+variation at fixed frame selection and seeds. Nearby frames within a scene are
+dependent, and five scenes provide limited independent coverage; these standard
+deviations are not scene-level confidence intervals. The masks originate from a
+pose dataset, so these results specifically measure the released annotated objects
+in full images. No threshold or checkpoint is selected using this diagnostic.

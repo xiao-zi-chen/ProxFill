@@ -1,0 +1,30 @@
+{
+  "frames": 20,
+  "repeats": 10,
+  "tau": 8.0,
+  "backbone_parameters": 42635008,
+  "added_parameters": 0,
+  "reference_added_parameters": {
+    "MADE (ruled out)": 108196
+  },
+  "stages_ms": {
+    "gated_fill (CPU)": {
+      "mean": 6.9435374066233635,
+      "std": 0.81228279256569
+    },
+    "backbone forward": {
+      "mean": 8.936314769089222,
+      "std": 0.05853148076470813
+    },
+    "mean-shift clustering": {
+      "mean": 47.27297084406018,
+      "std": 0.5148814442890474
+    },
+    "depth-validity filter": {
+      "mean": 28.524005189538002,
+      "std": 3.421239212890276
+    }
+  },
+  "pipeline_ms_without_fill": 84.7332908026874,
+  "fill_overhead_fraction": 0.08194580124112377
+}

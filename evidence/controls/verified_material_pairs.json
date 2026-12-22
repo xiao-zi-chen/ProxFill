@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "protocol": "Match overall newly missing counts per pair; no object labels used for placement. Numerical overshoot from pasting whole shapes retained.",
+  "initial_audit_sha256": "b70b9bd5e2f2a66cfcf58dd1e34acaeccb98354f7d4460c0cc8c1880d4f87418",
+  "commit": "0688647e49380139e440bacbe8562132bb2afbd7",
+  "all_frames": [
+    "000000080",
+    "000000123",
+    "000000130",
+    "000000153"
+  ],
+  "rows": [
+    {
+      "frame": "000000080",
+      "whole_reference_valid": 840522,
+      "object_reference_valid": 101269,
+      "observed_whole": 0.07276906493821697,
+      "generated_whole": 0.07281189546496106,
+      "observed_object": 0.4540481292399451,
+      "generated_object": 0.0012738350334258262,
+      "observed_outside": 0.020538300148934128,
+      "generated_outside": 0.08261177161269552,
+      "observed_object_target_n": 45981,
+      "eligible_fraction": 0.31110676148844085,
+      "zero_mae_m": 0.5071111445828168,
+      "prox_mae_m": 0.3682094117763995,
+      "original_pixel_prefix_preserved": true
+    },
+    {
+      "frame": "000000123",
+      "whole_reference_valid": 739859,
+      "object_reference_valid": 24846,
+      "observed_whole": 0.07965842140191577,
+      "generated_whole": 0.07966788266412925,
+      "observed_object": 0.22305401271834502,
+      "generated_object": 0.0,
+      "observed_outside": 0.07467556533937145,
+      "generated_outside": 0.08243626339660957,
+      "observed_object_target_n": 5542,
+      "eligible_fraction": 0.8812702995308553,
+      "zero_mae_m": 0.6657979160558012,
+      "prox_mae_m": 0.10291218972730963,
+      "original_pixel_prefix_preserved": true
+    },
+    {
+      "frame": "000000130",
+      "whole_reference_valid": 728943,
+      "object_reference_valid": 45152,
+      "observed_whole": 0.10958058449014532,
+      "generated_whole": 0.10960390592954455,
+      "observed_object": 0.7457919914953933,
+      "generated_object": 0.06812544294826364,
+      "observed_outside": 0.06757035409942512,
+      "generated_outside": 0.11234280650081677,
+      "observed_object_target_n": 33674,
+      "eligible_fraction": 0.3805309734513274,
+      "zero_mae_m": 0.6523281912371192,
+      "prox_mae_m": 0.4159485178661579,
+      "original_pixel_prefix_preserved": true
+    },
+    {
+      "frame": "000000153",
+      "whole_reference_valid": 487253,
+      "object_reference_valid": 52471,
+      "observed_whole": 0.30568308455771437,
+      "generated_whole": 0.305730287961285,
+      "observed_object": 0.5764517543023765,
+      "generated_object": 0.10436240971203141,
+      "observed_outside": 0.27300578220809507,
+      "generated_outside": 0.3300320620448869,
+      "observed_object_target_n": 30247,
+      "eligible_fraction": 0.46834396799682615,
+      "zero_mae_m": 0.6335435254942638,
+      "prox_mae_m": 0.36004455245561545,
+      "original_pixel_prefix_preserved": true
+    }
+  ],
+  "means": {
+    "observed_whole": 0.1419227888469981,
+    "generated_whole": 0.14195349300497995,
+    "observed_object": 0.49983647193901504,
+    "generated_object": 0.04344042192343022,
+    "observed_outside": 0.10894750044895644,
+    "generated_outside": 0.15185572588875218,
+    "zero_mae_m": 0.6146951943425003,
+    "prox_mae_m": 0.3117786679563706,
+    "eligible_fraction": 0.5103130006168625
+  }
+}

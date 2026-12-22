@@ -1,0 +1,26 @@
+{
+  "numeric_cells": 274,
+  "source_sha256": {
+    "sweep_osd111.json": "d99c8b83448efce96aba53fa25ddfa1c488cb3e71fd3281e21cfc97a8ac08edc",
+    "tau_sweep_osd111.json": "48b4577656f1dc559517da82393b69d2308ccca6cb081c18e2c40c35687ad1e2",
+    "repeat_osd_r1.json": "8f5143bf714e85fc216d1e405222fbddfd359994919695295ec37a9791d94ead",
+    "repeat_osd_r2.json": "4be7d292129ed17841c088653022c541e2ec4b8c17680eb3666f2e06e7df43f6",
+    "repeat_osd_r3.json": "cebf3f9fd612896a2d3f15261b3fcbac781d4f1a09213eeb008000ee81f1b6b3",
+    "repeat_ocid_r1.json": "afe99ee7bca50f09809c11b99f4a143d58e844f7dee12d76bf89826a0b6dc45a",
+    "repeat_ocid_r2.json": "8ea8ad4955886f229f30be18a3423cb9b1d475577e73544775509a6e23af39e7",
+    "repeat_ocid_r3.json": "8b1aab38aee01a5adb1cf1a283c5d8b34c884bfeb39234fbbf3d4625adbccce2",
+    "msm_protocol_osd111.json": "6e95bed3a755bcb0f55b35d49420b96a26be3cbe85c44720d3fd669d69cabc11",
+    "efficiency.json": "2cadb408a8e1ec5933a28dca2d2fdd073d2d924e2f28b28b2adb23f31d066c52",
+    "tau_sweep_ocid_arid10.json": "25cc11a6a71af755a78d5b18cc0033e60492f28ec407345ce9547be58b25debd",
+    "gated_ocid_ARID10.json": "1556a7d3f8b5d04f519c0933e887c1d1c7dac115abfdcf663ba2354f4dfa5cfe",
+    "made_eval_ARID10.json": "de380cb247b4a786ec4ad7560b34895b9adca4b731da5d536f9edcaa84645214",
+    "made_eval_heldout.json": "c6ab2bc44445337ab8ca6a3ae4714aee0962bebf4d351ef911b370a640086e4b",
+    "made_eval_osd111.json": "3819eb3810cee4531a3fc574db341de2d20c6799b81765d49a41b55f2a57fd17",
+    "qaf_eval_uoais_fit.json": "7a19d3be74937d2026a3f334e236ff38711e50a1edff908188a3eb85ab8c4fa4",
+    "hole_oracle_ocid_heldout.json": "afa2c3314363d9282579e92fd64204fa196977704647525655a0c96683d7cc18",
+    "hole_oracle_osd.json": "df6fd17f93576cab0643658fc42d33b60f7f667d2741d3a913153bc0f425315f",
+    "corruption_validation_osd.json": "859fe817429be590b40be7a431a14057488969acfe820bcd5f2977271351e360",
+    "corruption_validation_ocid.json": "34e539fc20bb49d2af870c0a67696a647a33c4e430214f6695f17a2d7554a692"
+  },
+  "script": "scripts/build_appendix_tables.py"
+}

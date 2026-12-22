@@ -1,0 +1,187 @@
+{
+  "tau": 8.0,
+  "resamples": 10000,
+  "seed": 20260916,
+  "datasets": {
+    "ocid/held_out": {
+      "frames": 1570,
+      "source": "..\\qaf_artifacts\\final_gated_ocid_full.json",
+      "comparisons": {
+        "sev0|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 0.2524840923697671,
+          "ci_low_pp": 0.010536636967575452,
+          "ci_high_pp": 0.5133022969129274,
+          "p_delta_positive": 0.9801,
+          "significant": true
+        },
+        "sev0|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 0.5206334728227043,
+          "ci_low_pp": 0.3089658606636501,
+          "ci_high_pp": 0.766505217328929,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 0.7230681263598788,
+          "ci_low_pp": 0.473794401436597,
+          "ci_high_pp": 0.9815692339639281,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": -0.2061268584145624,
+          "ci_low_pp": -0.4131113032079211,
+          "ci_high_pp": 0.02841696408569089,
+          "p_delta_positive": 0.041,
+          "significant": false
+        },
+        "sev0|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 0.03757204722232035,
+          "ci_low_pp": -0.34995648366656384,
+          "ci_high_pp": 0.44609076081395926,
+          "p_delta_positive": 0.5753,
+          "significant": false
+        },
+        "sev0|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": 0.3588967115938581,
+          "ci_low_pp": 0.05693738004423794,
+          "ci_high_pp": 0.669545985757027,
+          "p_delta_positive": 0.9911,
+          "significant": true
+        },
+        "sev0.2|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 3.137817404115905,
+          "ci_low_pp": 2.7071405889922078,
+          "ci_high_pp": 3.549997098298118,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 4.336432689210276,
+          "ci_low_pp": 3.824348279997743,
+          "ci_high_pp": 4.878070015590598,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 8.874118757120394,
+          "ci_low_pp": 8.328916330467152,
+          "ci_high_pp": 9.404367654047812,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": 5.243975461218069,
+          "ci_low_pp": 4.6526372094018,
+          "ci_high_pp": 5.859485858432838,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 4.921861595970762,
+          "ci_low_pp": 4.171220147671385,
+          "ci_high_pp": 5.673460574604865,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": 1.0946828038361434,
+          "ci_low_pp": 0.6553859594080774,
+          "ci_high_pp": 1.5561459645311642,
+          "p_delta_positive": 1.0,
+          "significant": true
+        }
+      }
+    },
+    "osd/all": {
+      "frames": 111,
+      "source": "..\\qaf_artifacts\\final_gated_osd111.json",
+      "comparisons": {
+        "sev0|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 2.863800471974299,
+          "ci_low_pp": 1.5226057593834967,
+          "ci_high_pp": 4.4770422355725685,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 0.2916710858816524,
+          "ci_low_pp": -0.45577902552256444,
+          "ci_high_pp": 0.9956074505243371,
+          "p_delta_positive": 0.7903,
+          "significant": false
+        },
+        "sev0|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 7.185290795405422,
+          "ci_low_pp": 4.6836477856051095,
+          "ci_high_pp": 9.913568638322985,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": 0.6552531890066631,
+          "ci_low_pp": -0.31983753152476785,
+          "ci_high_pp": 1.5943388670542342,
+          "p_delta_positive": 0.9093,
+          "significant": false
+        },
+        "sev0|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 5.097597597597598,
+          "ci_low_pp": 1.95622854997855,
+          "ci_high_pp": 8.877641033891035,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": -0.870870870870871,
+          "ci_low_pp": -2.9172833547833554,
+          "ci_high_pp": 0.9196830759330756,
+          "p_delta_positive": 0.187,
+          "significant": false
+        },
+        "sev0.2|Objects F-measure|vs zeros (published)": {
+          "delta_pp": 18.241211666699414,
+          "ci_low_pp": 14.290056476277343,
+          "ci_high_pp": 22.405563434824526,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Objects F-measure|vs unconditional fill": {
+          "delta_pp": 1.5845074205461132,
+          "ci_low_pp": 0.8258195632413198,
+          "ci_high_pp": 2.327285254479338,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs zeros (published)": {
+          "delta_pp": 25.6392054379023,
+          "ci_low_pp": 21.953499999974376,
+          "ci_high_pp": 29.41534630801942,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|Boundary F-measure|vs unconditional fill": {
+          "delta_pp": 4.227889075609098,
+          "ci_low_pp": 2.99527633549564,
+          "ci_high_pp": 5.537309989122938,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs zeros (published)": {
+          "delta_pp": 30.56038181038181,
+          "ci_low_pp": 23.86978496353496,
+          "ci_high_pp": 37.35314779064779,
+          "p_delta_positive": 1.0,
+          "significant": true
+        },
+        "sev0.2|obj_detected_075_percentage|vs unconditional fill": {
+          "delta_pp": -0.9169884169884169,
+          "ci_low_pp": -2.380952380952381,
+          "ci_high_pp": 0.15323359073358483,
+          "p_delta_positive": 0.0566,
+          "significant": false
+        }
+      }
+    }
+  }
+}

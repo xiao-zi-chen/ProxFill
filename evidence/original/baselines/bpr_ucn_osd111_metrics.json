@@ -1,0 +1,3139 @@
+{
+  "protocol": {
+    "method": "BPR generic COCO refinement metric evaluation",
+    "dataset": "osd",
+    "source_results": "<local>/results.json",
+    "evaluator": "uoais/eval/compute_PRF.py::multilabel_metrics",
+    "note": "base/refined label maps are predictions; no GT was supplied to BPR"
+  },
+  "summary": {
+    "base": {
+      "Objects Precision": 0.8400041328668866,
+      "Objects Recall": 0.8842814506080197,
+      "Objects F-measure": 0.8610750957421661,
+      "Boundary Precision": 0.6736485562553959,
+      "Boundary Recall": 0.677739285885494,
+      "Boundary F-measure": 0.6714461199716755,
+      "obj_detected_075_percentage": 0.7977638352638352
+    },
+    "refined": {
+      "Objects Precision": 0.874030249247506,
+      "Objects Recall": 0.8828453146332829,
+      "Objects F-measure": 0.8780321048418227,
+      "Boundary Precision": 0.8120428906890317,
+      "Boundary Recall": 0.773561501298433,
+      "Boundary F-measure": 0.7883718897111461,
+      "obj_detected_075_percentage": 0.80254719004719
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "sample_id": "osd_00000",
+      "base": {
+        "Objects F-measure": 0.6741138634186397,
+        "Objects Precision": 0.6634900323275862,
+        "Objects Recall": 0.6850834492350487,
+        "Boundary F-measure": 0.15732085031184054,
+        "Boundary Precision": 0.2325870646766169,
+        "Boundary Recall": 0.11885790172642763,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.6813624478345944,
+        "Objects Precision": 0.6786712201179758,
+        "Objects Recall": 0.6840751043115438,
+        "Boundary F-measure": 0.21075304568436196,
+        "Boundary Precision": 0.31362467866323906,
+        "Boundary Recall": 0.15869853917662682,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 1,
+      "sample_id": "osd_00001",
+      "base": {
+        "Objects F-measure": 0.9543405109925919,
+        "Objects Precision": 0.9431388012618297,
+        "Objects Recall": 0.9658115056397556,
+        "Boundary F-measure": 0.6591384983547712,
+        "Boundary Precision": 0.6527196652719666,
+        "Boundary Recall": 0.6656848306332842,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9703579720317478,
+        "Objects Precision": 0.9731163873622655,
+        "Objects Recall": 0.9676151506178157,
+        "Boundary F-measure": 0.8740430328932361,
+        "Boundary Precision": 0.8681948424068768,
+        "Boundary Recall": 0.8799705449189985,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 2,
+      "sample_id": "osd_00002",
+      "base": {
+        "Objects F-measure": 0.9529147030102322,
+        "Objects Precision": 0.9140669544677038,
+        "Objects Recall": 0.9952110677545228,
+        "Boundary F-measure": 0.637326985806224,
+        "Boundary Precision": 0.6326530612244898,
+        "Boundary Recall": 0.6420704845814978,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9820008737439929,
+        "Objects Precision": 0.9677113828138454,
+        "Objects Recall": 0.9967186945725435,
+        "Boundary F-measure": 1.0,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 1.0,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 3,
+      "sample_id": "osd_00003",
+      "base": {
+        "Objects F-measure": 0.9464538390884493,
+        "Objects Precision": 0.9220760375350682,
+        "Objects Recall": 0.9721556428170738,
+        "Boundary F-measure": 0.7091646174452082,
+        "Boundary Precision": 0.6955193482688391,
+        "Boundary Recall": 0.7233560090702947,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9773716496551023,
+        "Objects Precision": 0.9756580953348918,
+        "Objects Recall": 0.9790912336172166,
+        "Boundary F-measure": 0.9888149347760318,
+        "Boundary Precision": 0.9855875831485588,
+        "Boundary Recall": 0.9920634920634921,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 4,
+      "sample_id": "osd_00004",
+      "base": {
+        "Objects F-measure": 0.9285477343594506,
+        "Objects Precision": 0.8887759961898714,
+        "Objects Recall": 0.9720456992047782,
+        "Boundary F-measure": 0.4460574874559065,
+        "Boundary Precision": 0.33631332481907195,
+        "Boundary Recall": 0.6621160409556314,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9648054673813118,
+        "Objects Precision": 0.9638524987869966,
+        "Objects Recall": 0.9657603222557906,
+        "Boundary F-measure": 0.7850671363597977,
+        "Boundary Precision": 0.7611111111111111,
+        "Boundary Recall": 0.810580204778157,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 5,
+      "sample_id": "osd_00005",
+      "base": {
+        "Objects F-measure": 0.9331255189290761,
+        "Objects Precision": 0.8961195199059956,
+        "Objects Recall": 0.973319557554394,
+        "Boundary F-measure": 0.6148709136091088,
+        "Boundary Precision": 0.5741138560687433,
+        "Boundary Recall": 0.6618569636135508,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9782802557397864,
+        "Objects Precision": 0.9732054250744294,
+        "Objects Recall": 0.9834082897775617,
+        "Boundary F-measure": 0.9571588887213814,
+        "Boundary Precision": 0.9551045510455105,
+        "Boundary Recall": 0.9592220828105396,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 6,
+      "sample_id": "osd_00006",
+      "base": {
+        "Objects F-measure": 0.8862596624073197,
+        "Objects Precision": 0.8606334495040404,
+        "Objects Recall": 0.9134588024877037,
+        "Boundary F-measure": 0.5472635680324669,
+        "Boundary Precision": 0.5171811298776936,
+        "Boundary Recall": 0.5810616929698709,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9164145772002843,
+        "Objects Precision": 0.9154295449014359,
+        "Objects Recall": 0.9174017316369253,
+        "Boundary F-measure": 0.78116351502546,
+        "Boundary Precision": 0.8022922636103151,
+        "Boundary Recall": 0.7611190817790531,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 7,
+      "sample_id": "osd_00007",
+      "base": {
+        "Objects F-measure": 0.8334662766994593,
+        "Objects Precision": 0.810438139887621,
+        "Objects Recall": 0.8578413486097934,
+        "Boundary F-measure": 0.49008599246677564,
+        "Boundary Precision": 0.47058823529411764,
+        "Boundary Recall": 0.5112692763938316,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.8550029299736303,
+        "Objects Precision": 0.8582089552238806,
+        "Objects Recall": 0.8518207691746333,
+        "Boundary F-measure": 0.6066574404908542,
+        "Boundary Precision": 0.645326504481434,
+        "Boundary Recall": 0.5723606168446026,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 8,
+      "sample_id": "osd_00008",
+      "base": {
+        "Objects F-measure": 0.8869977188980522,
+        "Objects Precision": 0.8469109947643979,
+        "Objects Recall": 0.9310678270479348,
+        "Boundary F-measure": 0.609921608475828,
+        "Boundary Precision": 0.6117900790797987,
+        "Boundary Recall": 0.6080645161290322,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.916911045943304,
+        "Objects Precision": 0.9054867097701149,
+        "Objects Recall": 0.9286273426348022,
+        "Boundary F-measure": 0.7699582980070213,
+        "Boundary Precision": 0.8087986463620981,
+        "Boundary Recall": 0.7346774193548387,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 9,
+      "sample_id": "osd_00009",
+      "base": {
+        "Objects F-measure": 0.5443630347435595,
+        "Objects Precision": 0.5370266741279612,
+        "Objects Recall": 0.5519026166970191,
+        "Boundary F-measure": 0.24726812511299945,
+        "Boundary Precision": 0.3411458333333333,
+        "Boundary Recall": 0.19390787518573552,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.5490747806180848,
+        "Objects Precision": 0.5464167062173707,
+        "Objects Recall": 0.5517588421355315,
+        "Boundary F-measure": 0.26346652120550934,
+        "Boundary Precision": 0.3684210526315789,
+        "Boundary Recall": 0.2050520059435364,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "sample_id": "osd_00010",
+      "base": {
+        "Objects F-measure": 0.8992340832934419,
+        "Objects Precision": 0.8843745586365991,
+        "Objects Recall": 0.9146014898485807,
+        "Boundary F-measure": 0.6659555480364583,
+        "Boundary Precision": 0.6268140981340705,
+        "Boundary Recall": 0.7103109656301145,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.888672160725606,
+        "Objects Precision": 0.8900610500610501,
+        "Objects Recall": 0.887287599201519,
+        "Boundary F-measure": 0.781974218298701,
+        "Boundary Precision": 0.8398148148148148,
+        "Boundary Recall": 0.7315875613747954,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 11,
+      "sample_id": "osd_00011",
+      "base": {
+        "Objects F-measure": 0.5105164088714297,
+        "Objects Precision": 0.5061462939673009,
+        "Objects Recall": 0.5149626449828704,
+        "Boundary F-measure": 0.13233285985823195,
+        "Boundary Precision": 0.20027624309392264,
+        "Boundary Recall": 0.0988112927191679,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.5142281437618225,
+        "Objects Precision": 0.5123110328157646,
+        "Objects Recall": 0.5161596565815,
+        "Boundary F-measure": 0.14291667769163602,
+        "Boundary Precision": 0.21225071225071226,
+        "Boundary Recall": 0.10772659732540862,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "sample_id": "osd_00012",
+      "base": {
+        "Objects F-measure": 0.9460952848722987,
+        "Objects Precision": 0.9274937805954578,
+        "Objects Recall": 0.9654581906273494,
+        "Boundary F-measure": 0.7218590466770726,
+        "Boundary Precision": 0.6915052160953801,
+        "Boundary Recall": 0.755,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9633416094639988,
+        "Objects Precision": 0.96243798724309,
+        "Objects Recall": 0.9642469300810291,
+        "Boundary F-measure": 0.8847902333588962,
+        "Boundary Precision": 0.8677621283255086,
+        "Boundary Recall": 0.9025,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 13,
+      "sample_id": "osd_00013",
+      "base": {
+        "Objects F-measure": 0.9733396482972514,
+        "Objects Precision": 0.9541125022464506,
+        "Objects Recall": 0.9933576574048086,
+        "Boundary F-measure": 0.9210880505153275,
+        "Boundary Precision": 0.9161931818181818,
+        "Boundary Recall": 0.9260355029585798,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9853333333333332,
+        "Objects Precision": 0.9797736872938057,
+        "Objects Recall": 0.9909564349642935,
+        "Boundary F-measure": 1.0,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 1.0,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 14,
+      "sample_id": "osd_00014",
+      "base": {
+        "Objects F-measure": 0.4508343226917508,
+        "Objects Precision": 0.44655225886488165,
+        "Objects Recall": 0.4551993044761177,
+        "Boundary F-measure": 0.1978021978021978,
+        "Boundary Precision": 0.3125,
+        "Boundary Recall": 0.14469453376205788,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.45670617017638465,
+        "Objects Precision": 0.45602836879432623,
+        "Objects Recall": 0.45738598940906816,
+        "Boundary F-measure": 0.28321167883211684,
+        "Boundary Precision": 0.4439359267734554,
+        "Boundary Recall": 0.20793140407288319,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 15,
+      "sample_id": "osd_00015",
+      "base": {
+        "Objects F-measure": 0.7568747663551402,
+        "Objects Precision": 0.7469893742621015,
+        "Objects Recall": 0.7670253068646765,
+        "Boundary F-measure": 0.6172613281607322,
+        "Boundary Precision": 0.6948579161028416,
+        "Boundary Recall": 0.5552546045503792,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      },
+      "refined": {
+        "Objects F-measure": 0.7618975607543061,
+        "Objects Precision": 0.7603223469757334,
+        "Objects Recall": 0.7634793150477345,
+        "Boundary F-measure": 0.6746552602900967,
+        "Boundary Precision": 0.7839771101573677,
+        "Boundary Recall": 0.5920910075839654,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      }
+    },
+    {
+      "index": 16,
+      "sample_id": "osd_00016",
+      "base": {
+        "Objects F-measure": 0.9542019843616533,
+        "Objects Precision": 0.9487534626038782,
+        "Objects Recall": 0.9597134473552037,
+        "Boundary F-measure": 0.7978264335758545,
+        "Boundary Precision": 0.7567204301075269,
+        "Boundary Recall": 0.8436548223350254,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9632558511063184,
+        "Objects Precision": 0.9702829556121765,
+        "Objects Recall": 0.956329799888974,
+        "Boundary F-measure": 0.8740601059870714,
+        "Boundary Precision": 0.8719879518072289,
+        "Boundary Recall": 0.8761421319796955,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 17,
+      "sample_id": "osd_00017",
+      "base": {
+        "Objects F-measure": 0.8537294776567872,
+        "Objects Precision": 0.8480825254310139,
+        "Objects Recall": 0.8594521343529185,
+        "Boundary F-measure": 0.6261419880568178,
+        "Boundary Precision": 0.6837606837606838,
+        "Boundary Recall": 0.5774793388429752,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      },
+      "refined": {
+        "Objects F-measure": 0.8617612514983836,
+        "Objects Precision": 0.8623773173391494,
+        "Objects Recall": 0.8611460652405382,
+        "Boundary F-measure": 0.6564068248613235,
+        "Boundary Precision": 0.7280150753768844,
+        "Boundary Recall": 0.5976239669421488,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      }
+    },
+    {
+      "index": 18,
+      "sample_id": "osd_00018",
+      "base": {
+        "Objects F-measure": 0.9545882623176756,
+        "Objects Precision": 0.9332584774309455,
+        "Objects Recall": 0.9769158439116126,
+        "Boundary F-measure": 0.874347914784484,
+        "Boundary Precision": 0.8704918032786885,
+        "Boundary Recall": 0.8782383419689119,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9137112674342185,
+        "Objects Precision": 0.9473073234744864,
+        "Objects Recall": 0.8824165491302304,
+        "Boundary F-measure": 0.6477059780726516,
+        "Boundary Precision": 0.6548042704626335,
+        "Boundary Recall": 0.6407599309153713,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 19,
+      "sample_id": "osd_00019",
+      "base": {
+        "Objects F-measure": 0.9459965104790733,
+        "Objects Precision": 0.9329159583730668,
+        "Objects Recall": 0.959449087497868,
+        "Boundary F-measure": 0.7507994722464173,
+        "Boundary Precision": 0.7221350078492935,
+        "Boundary Recall": 0.7818336162988115,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9062823648663538,
+        "Objects Precision": 0.9377536595375986,
+        "Objects Recall": 0.8768548524646086,
+        "Boundary F-measure": 0.5276285276582265,
+        "Boundary Precision": 0.5069337442218799,
+        "Boundary Recall": 0.5500848896434635,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 20,
+      "sample_id": "osd_00020",
+      "base": {
+        "Objects F-measure": 0.9331130159385864,
+        "Objects Precision": 0.9132133953237652,
+        "Objects Recall": 0.9538992117117117,
+        "Boundary F-measure": 0.6753288195793329,
+        "Boundary Precision": 0.708,
+        "Boundary Recall": 0.6455399061032864,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9505109897802044,
+        "Objects Precision": 0.945349484823169,
+        "Objects Recall": 0.9557291666666666,
+        "Boundary F-measure": 0.8221777646769494,
+        "Boundary Precision": 0.9057301293900185,
+        "Boundary Recall": 0.7527386541471048,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 21,
+      "sample_id": "osd_00021",
+      "base": {
+        "Objects F-measure": 0.8327076548243543,
+        "Objects Precision": 0.9049008483276598,
+        "Objects Recall": 0.7711825382206667,
+        "Boundary F-measure": 0.6730202184256887,
+        "Boundary Precision": 0.7649325626204239,
+        "Boundary Recall": 0.6008264462809917,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.8538812785388128,
+        "Objects Precision": 0.9506326253953908,
+        "Objects Recall": 0.7750046048996132,
+        "Boundary F-measure": 0.8058921016821717,
+        "Boundary Precision": 0.9347368421052632,
+        "Boundary Recall": 0.7082644628099174,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 22,
+      "sample_id": "osd_00022",
+      "base": {
+        "Objects F-measure": 0.9247721064424049,
+        "Objects Precision": 0.9022038567493113,
+        "Objects Recall": 0.9484983945098533,
+        "Boundary F-measure": 0.7953029717790955,
+        "Boundary Precision": 0.785204991087344,
+        "Boundary Recall": 0.8056640625,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9600100288328947,
+        "Objects Precision": 0.9557566302652106,
+        "Objects Recall": 0.9643014543851918,
+        "Boundary F-measure": 0.9336982827275329,
+        "Boundary Precision": 0.922365988909427,
+        "Boundary Recall": 0.9453125,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 23,
+      "sample_id": "osd_00023",
+      "base": {
+        "Objects F-measure": 0.9572420890146642,
+        "Objects Precision": 0.9460302393382602,
+        "Objects Recall": 0.9687228798555907,
+        "Boundary F-measure": 0.7527661002679348,
+        "Boundary Precision": 0.7326807228915663,
+        "Boundary Recall": 0.7739837398373983,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9726836921467793,
+        "Objects Precision": 0.9769241543525456,
+        "Objects Recall": 0.9684798833616829,
+        "Boundary F-measure": 0.9050173633802735,
+        "Boundary Precision": 0.9011254019292605,
+        "Boundary Recall": 0.9089430894308943,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 24,
+      "sample_id": "osd_00024",
+      "base": {
+        "Objects F-measure": 0.7358881170354694,
+        "Objects Precision": 0.7273554019643507,
+        "Objects Recall": 0.7446234056419327,
+        "Boundary F-measure": 0.6306697438475424,
+        "Boundary Precision": 0.5819592628516004,
+        "Boundary Recall": 0.6882793017456359,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7486185258031282,
+        "Objects Precision": 0.7531329501554697,
+        "Objects Recall": 0.7441578996369053,
+        "Boundary F-measure": 0.7230171223540379,
+        "Boundary Precision": 0.7397959183673469,
+        "Boundary Recall": 0.7069825436408977,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 25,
+      "sample_id": "osd_00025",
+      "base": {
+        "Objects F-measure": 0.7398668030231224,
+        "Objects Precision": 0.7228639664668324,
+        "Objects Recall": 0.7576887708184327,
+        "Boundary F-measure": 0.6144646924829157,
+        "Boundary Precision": 0.5914489311163895,
+        "Boundary Recall": 0.639344262295082,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7570048431675838,
+        "Objects Precision": 0.7514977596536273,
+        "Objects Recall": 0.7625932359252069,
+        "Boundary F-measure": 0.7154561573868591,
+        "Boundary Precision": 0.7141592920353982,
+        "Boundary Recall": 0.7167577413479053,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 26,
+      "sample_id": "osd_00026",
+      "base": {
+        "Objects F-measure": 0.8022776131543781,
+        "Objects Precision": 0.772216318997819,
+        "Objects Recall": 0.8347741974487637,
+        "Boundary F-measure": 0.4048151084841058,
+        "Boundary Precision": 0.39926062846580407,
+        "Boundary Recall": 0.4105263157894737,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.8389477157512675,
+        "Objects Precision": 0.832579185520362,
+        "Objects Recall": 0.8454144247627109,
+        "Boundary F-measure": 0.7641203420891876,
+        "Boundary Precision": 0.8022222222222222,
+        "Boundary Recall": 0.7294736842105263,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 27,
+      "sample_id": "osd_00027",
+      "base": {
+        "Objects F-measure": 0.9187808532062774,
+        "Objects Precision": 0.8547731115477768,
+        "Objects Recall": 0.9931506849315068,
+        "Boundary F-measure": 0.6568999640856232,
+        "Boundary Precision": 0.5674952198852773,
+        "Boundary Recall": 0.7797427652733119,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9379654472054363,
+        "Objects Precision": 0.8886539649356203,
+        "Objects Recall": 0.993071041733036,
+        "Boundary F-measure": 0.8548283401096024,
+        "Boundary Precision": 0.7667918231122236,
+        "Boundary Recall": 0.9657020364415863,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 28,
+      "sample_id": "osd_00028",
+      "base": {
+        "Objects F-measure": 0.961087654112481,
+        "Objects Precision": 0.9311450731419969,
+        "Objects Recall": 0.9930199281052595,
+        "Boundary F-measure": 0.7857516151444083,
+        "Boundary Precision": 0.7810693641618497,
+        "Boundary Recall": 0.7904903417533432,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9812837453209362,
+        "Objects Precision": 0.9701548536735112,
+        "Objects Recall": 0.9926709245105224,
+        "Boundary F-measure": 0.9840801460034452,
+        "Boundary Precision": 0.9852507374631269,
+        "Boundary Recall": 0.9829123328380386,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 29,
+      "sample_id": "osd_00029",
+      "base": {
+        "Objects F-measure": 0.9551709075024571,
+        "Objects Precision": 0.9159597863650644,
+        "Objects Recall": 0.9978893325727325,
+        "Boundary F-measure": 0.7244859469509125,
+        "Boundary Precision": 0.7120211360634082,
+        "Boundary Recall": 0.7373949579831933,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9755662415499339,
+        "Objects Precision": 0.9539593839443914,
+        "Objects Recall": 0.9981745579007416,
+        "Boundary F-measure": 0.9556735575724195,
+        "Boundary Precision": 0.9499323410013532,
+        "Boundary Recall": 0.961484593837535,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 30,
+      "sample_id": "osd_00030",
+      "base": {
+        "Objects F-measure": 0.9706665123813932,
+        "Objects Precision": 0.9495161016469523,
+        "Objects Recall": 0.9927806379075685,
+        "Boundary F-measure": 0.9040703093598904,
+        "Boundary Precision": 0.9024725274725275,
+        "Boundary Recall": 0.9056737588652483,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9896949650863655,
+        "Objects Precision": 0.9834925643497824,
+        "Objects Recall": 0.9959760932599562,
+        "Boundary F-measure": 0.9975206117064738,
+        "Boundary Precision": 0.9978783592644979,
+        "Boundary Recall": 0.9971631205673759,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 31,
+      "sample_id": "osd_00031",
+      "base": {
+        "Objects F-measure": 0.9651198226901233,
+        "Objects Precision": 0.9364516129032258,
+        "Objects Recall": 0.9955987424978565,
+        "Boundary F-measure": 0.8279675843069435,
+        "Boundary Precision": 0.8238095238095238,
+        "Boundary Recall": 0.8321678321678322,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.978323314697269,
+        "Objects Precision": 0.9596723204222448,
+        "Objects Recall": 0.997713632466419,
+        "Boundary F-measure": 0.9473392826542583,
+        "Boundary Precision": 0.9464285714285714,
+        "Boundary Recall": 0.9482517482517483,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 32,
+      "sample_id": "osd_00032",
+      "base": {
+        "Objects F-measure": 0.9717642461102562,
+        "Objects Precision": 0.9506798250854261,
+        "Objects Recall": 0.9938051107836036,
+        "Boundary F-measure": 0.9227858081471748,
+        "Boundary Precision": 0.9166666666666666,
+        "Boundary Recall": 0.9289871944121071,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9878709869056165,
+        "Objects Precision": 0.9790015945050902,
+        "Objects Recall": 0.9969025553918017,
+        "Boundary F-measure": 0.9982647266927901,
+        "Boundary Precision": 0.9988584474885844,
+        "Boundary Recall": 0.9976717112922002,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 33,
+      "sample_id": "osd_00033",
+      "base": {
+        "Objects F-measure": 0.9568741433905195,
+        "Objects Precision": 0.9222447445737582,
+        "Objects Recall": 0.9942056028873776,
+        "Boundary F-measure": 0.7522629825906807,
+        "Boundary Precision": 0.6522811344019729,
+        "Boundary Recall": 0.8884439359267735,
+        "obj_detected": 5.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9848339272466342,
+        "Objects Precision": 0.975755530920133,
+        "Objects Recall": 0.9940828402366864,
+        "Boundary F-measure": 0.9659218067065075,
+        "Boundary Precision": 0.9406734366648851,
+        "Boundary Recall": 0.9925629290617849,
+        "obj_detected": 5.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 34,
+      "sample_id": "osd_00034",
+      "base": {
+        "Objects F-measure": 0.9675980358254374,
+        "Objects Precision": 0.9448571621530357,
+        "Objects Recall": 0.9914605626815959,
+        "Boundary F-measure": 0.8401173910065928,
+        "Boundary Precision": 0.8308702791461412,
+        "Boundary Recall": 0.8495726495726496,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9886251584730245,
+        "Objects Precision": 0.9826041302065103,
+        "Objects Recall": 0.9947204308695344,
+        "Boundary F-measure": 0.9991589571068125,
+        "Boundary Precision": 0.9983193277310924,
+        "Boundary Recall": 1.0,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 35,
+      "sample_id": "osd_00035",
+      "base": {
+        "Objects F-measure": 0.9703068704186855,
+        "Objects Precision": 0.945012100026889,
+        "Objects Recall": 0.9969929931065785,
+        "Boundary F-measure": 0.8785422875848928,
+        "Boundary Precision": 0.8743131868131868,
+        "Boundary Recall": 0.8828125,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9893136219640972,
+        "Objects Precision": 0.9820819589646111,
+        "Objects Recall": 0.9966525772318516,
+        "Boundary F-measure": 0.998933522929257,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 0.9978693181818182,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 36,
+      "sample_id": "osd_00036",
+      "base": {
+        "Objects F-measure": 0.6629847967731927,
+        "Objects Precision": 0.6531094628739098,
+        "Objects Recall": 0.6731633553156635,
+        "Boundary F-measure": 0.3419017557703689,
+        "Boundary Precision": 0.45416666666666666,
+        "Boundary Recall": 0.27413793103448275,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.6704809808236404,
+        "Objects Precision": 0.6690647482014388,
+        "Objects Recall": 0.6719032217415046,
+        "Boundary F-measure": 0.36837103212317046,
+        "Boundary Precision": 0.4956521739130435,
+        "Boundary Recall": 0.29310344827586204,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 37,
+      "sample_id": "osd_00037",
+      "base": {
+        "Objects F-measure": 0.9748153863110327,
+        "Objects Precision": 0.9606799543800576,
+        "Objects Recall": 0.9893730074388948,
+        "Boundary F-measure": 0.9764966148760669,
+        "Boundary Precision": 0.9754901960784313,
+        "Boundary Recall": 0.9775051124744376,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9847140864714087,
+        "Objects Precision": 0.9821935340270436,
+        "Objects Recall": 0.9872476089266737,
+        "Boundary F-measure": 1.0,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 1.0,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 38,
+      "sample_id": "osd_00038",
+      "base": {
+        "Objects F-measure": 0.9331717101750436,
+        "Objects Precision": 0.8766607016973049,
+        "Objects Recall": 0.9974703069566558,
+        "Boundary F-measure": 0.7305060999090545,
+        "Boundary Precision": 0.6391509433962265,
+        "Boundary Recall": 0.8523316062176166,
+        "obj_detected": 4.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9602490207467642,
+        "Objects Precision": 0.9282711356830223,
+        "Objects Recall": 0.9945087151010334,
+        "Boundary F-measure": 0.9216948645006736,
+        "Boundary Precision": 0.8571428571428571,
+        "Boundary Recall": 0.9967616580310881,
+        "obj_detected": 4.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 39,
+      "sample_id": "osd_00039",
+      "base": {
+        "Objects F-measure": 0.9499906279287723,
+        "Objects Precision": 0.9065250053659584,
+        "Objects Recall": 0.9978343046149,
+        "Boundary F-measure": 0.7241972146260977,
+        "Boundary Precision": 0.7132921174652241,
+        "Boundary Recall": 0.7354409317803661,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9759950561016589,
+        "Objects Precision": 0.9577032404775441,
+        "Objects Recall": 0.9949992124744054,
+        "Boundary F-measure": 0.9758934178961567,
+        "Boundary Precision": 0.9734299516908212,
+        "Boundary Recall": 0.978369384359401,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 40,
+      "sample_id": "osd_00040",
+      "base": {
+        "Objects F-measure": 0.8710257172780285,
+        "Objects Precision": 0.7766428406732765,
+        "Objects Recall": 0.9915221806835242,
+        "Boundary F-measure": 0.7193173080400596,
+        "Boundary Precision": 0.5859840954274353,
+        "Boundary Recall": 0.9312,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.8495067355670953,
+        "Objects Precision": 0.7469077919178388,
+        "Objects Recall": 0.9847811368520208,
+        "Boundary F-measure": 0.7281080689955101,
+        "Boundary Precision": 0.5832127351664255,
+        "Boundary Recall": 0.9688,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 41,
+      "sample_id": "osd_00041",
+      "base": {
+        "Objects F-measure": 0.9466780863819894,
+        "Objects Precision": 0.9182966198252943,
+        "Objects Recall": 0.9768698550578253,
+        "Boundary F-measure": 0.7031435450506969,
+        "Boundary Precision": 0.6930147058823529,
+        "Boundary Recall": 0.7135728542914171,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9782756109199587,
+        "Objects Precision": 0.9730215827338129,
+        "Objects Recall": 0.9835866875410333,
+        "Boundary F-measure": 0.9700625424908141,
+        "Boundary Precision": 0.9631782945736435,
+        "Boundary Recall": 0.9770459081836327,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 42,
+      "sample_id": "osd_00042",
+      "base": {
+        "Objects F-measure": 0.969537898671757,
+        "Objects Precision": 0.9455476264349985,
+        "Objects Recall": 0.9947772156030684,
+        "Boundary F-measure": 0.9091682285138132,
+        "Boundary Precision": 0.8835294117647059,
+        "Boundary Recall": 0.9363395225464191,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9893001891380707,
+        "Objects Precision": 0.9827151215846262,
+        "Objects Recall": 0.9959741036940318,
+        "Boundary F-measure": 1.0,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 1.0,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 43,
+      "sample_id": "osd_00043",
+      "base": {
+        "Objects F-measure": 0.8518904736275565,
+        "Objects Precision": 0.831773245311525,
+        "Objects Recall": 0.8730049295046365,
+        "Boundary F-measure": 0.5537553568941076,
+        "Boundary Precision": 0.5917225950782998,
+        "Boundary Recall": 0.5203665987780041,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.8655681428081016,
+        "Objects Precision": 0.8619876243547229,
+        "Objects Recall": 0.869178530800786,
+        "Boundary F-measure": 0.7238026544935156,
+        "Boundary Precision": 0.7720090293453724,
+        "Boundary Recall": 0.6812627291242362,
+        "obj_detected": 1.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 44,
+      "sample_id": "osd_00044",
+      "base": {
+        "Objects F-measure": 0.9108644801672223,
+        "Objects Precision": 0.8740210124164279,
+        "Objects Recall": 0.950950846929232,
+        "Boundary F-measure": 0.5972559002981139,
+        "Boundary Precision": 0.5971223021582733,
+        "Boundary Recall": 0.5973895582329317,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9330486895239074,
+        "Objects Precision": 0.9238526969897621,
+        "Objects Recall": 0.942429595760158,
+        "Boundary F-measure": 0.7844470627840432,
+        "Boundary Precision": 0.8026315789473685,
+        "Boundary Recall": 0.7670682730923695,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 45,
+      "sample_id": "osd_00045",
+      "base": {
+        "Objects F-measure": 0.9562889281398159,
+        "Objects Precision": 0.9372084548104956,
+        "Objects Recall": 0.9761624596697666,
+        "Boundary F-measure": 0.8029020556227329,
+        "Boundary Precision": 0.8058252427184466,
+        "Boundary Recall": 0.8,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9810691478274053,
+        "Objects Precision": 0.9795655793536668,
+        "Objects Recall": 0.9825773391535396,
+        "Boundary F-measure": 0.9846073867728619,
+        "Boundary Precision": 0.9884105960264901,
+        "Boundary Recall": 0.9808333333333333,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 46,
+      "sample_id": "osd_00046",
+      "base": {
+        "Objects F-measure": 0.9666734819055408,
+        "Objects Precision": 0.9541555951700246,
+        "Objects Recall": 0.9795241877007009,
+        "Boundary F-measure": 0.8260776917012864,
+        "Boundary Precision": 0.8203363914373089,
+        "Boundary Recall": 0.8318999218139171,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9745995343827096,
+        "Objects Precision": 0.9808021820470679,
+        "Objects Recall": 0.9684748454818549,
+        "Boundary F-measure": 0.9353315455685326,
+        "Boundary Precision": 0.9316770186335404,
+        "Boundary Recall": 0.9390148553557467,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 47,
+      "sample_id": "osd_00047",
+      "base": {
+        "Objects F-measure": 0.9702622514749513,
+        "Objects Precision": 0.9460960361798351,
+        "Objects Recall": 0.9956953874151326,
+        "Boundary F-measure": 0.8980841817408831,
+        "Boundary Precision": 0.8770903010033445,
+        "Boundary Recall": 0.9201077199281867,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.989009844262722,
+        "Objects Precision": 0.9813596113427282,
+        "Objects Recall": 0.9967802897739203,
+        "Boundary F-measure": 0.9995509654243376,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 0.9991023339317774,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 48,
+      "sample_id": "osd_00048",
+      "base": {
+        "Objects F-measure": 0.95796525920523,
+        "Objects Precision": 0.9291253995702982,
+        "Objects Recall": 0.9886528381844542,
+        "Boundary F-measure": 0.7698253490826653,
+        "Boundary Precision": 0.7565165876777251,
+        "Boundary Recall": 0.7836107554417413,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9813203931678132,
+        "Objects Precision": 0.9705762046303619,
+        "Objects Recall": 0.992305118768819,
+        "Boundary F-measure": 0.9721553927471406,
+        "Boundary Precision": 0.9718397997496871,
+        "Boundary Recall": 0.9724711907810499,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 49,
+      "sample_id": "osd_00049",
+      "base": {
+        "Objects F-measure": 0.9363412999776636,
+        "Objects Precision": 0.9224396810603707,
+        "Objects Recall": 0.9506683386249033,
+        "Boundary F-measure": 0.6936456950062353,
+        "Boundary Precision": 0.6913900414937759,
+        "Boundary Recall": 0.6959161147902869,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9643693948452776,
+        "Objects Precision": 0.9735461243576847,
+        "Objects Recall": 0.9553640511192337,
+        "Boundary F-measure": 0.871995494271052,
+        "Boundary Precision": 0.8714750542299349,
+        "Boundary Recall": 0.8725165562913907,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 50,
+      "sample_id": "osd_00050",
+      "base": {
+        "Objects F-measure": 0.9288277209709752,
+        "Objects Precision": 0.9132134221073901,
+        "Objects Recall": 0.9449852608487009,
+        "Boundary F-measure": 0.6819894465815434,
+        "Boundary Precision": 0.7109471094710947,
+        "Boundary Recall": 0.6552984165651644,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9649637289705201,
+        "Objects Precision": 0.965576414867694,
+        "Objects Recall": 0.9643518201137999,
+        "Boundary F-measure": 0.8955291501778267,
+        "Boundary Precision": 0.9370988446726572,
+        "Boundary Recall": 0.8574908647990256,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 51,
+      "sample_id": "osd_00051",
+      "base": {
+        "Objects F-measure": 0.9479531916691311,
+        "Objects Precision": 0.9236056801811072,
+        "Objects Recall": 0.9736191261335532,
+        "Boundary F-measure": 0.7067922633705502,
+        "Boundary Precision": 0.7021089630931459,
+        "Boundary Recall": 0.7115384615384616,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.983869922912483,
+        "Objects Precision": 0.9792812929848693,
+        "Objects Recall": 0.9885017572786046,
+        "Boundary F-measure": 0.9985726658334574,
+        "Boundary Precision": 0.9990689013035382,
+        "Boundary Recall": 0.9980769230769231,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 52,
+      "sample_id": "osd_00052",
+      "base": {
+        "Objects F-measure": 0.9200681069091023,
+        "Objects Precision": 0.8950279601264284,
+        "Objects Recall": 0.9465496737698068,
+        "Boundary F-measure": 0.551111183425093,
+        "Boundary Precision": 0.5911179173047473,
+        "Boundary Recall": 0.5161764705882353,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      },
+      "refined": {
+        "Objects F-measure": 0.9481850397471506,
+        "Objects Precision": 0.941870421463229,
+        "Objects Recall": 0.9545849002024877,
+        "Boundary F-measure": 0.7951638155227517,
+        "Boundary Precision": 0.8451816745655608,
+        "Boundary Recall": 0.7507352941176471,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      }
+    },
+    {
+      "index": 53,
+      "sample_id": "osd_00053",
+      "base": {
+        "Objects F-measure": 0.9583147196783561,
+        "Objects Precision": 0.9473902122608959,
+        "Objects Recall": 0.9694941106685874,
+        "Boundary F-measure": 0.8818534490731733,
+        "Boundary Precision": 0.8748701973001038,
+        "Boundary Recall": 0.8889490790899242,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9695511913520856,
+        "Objects Precision": 0.9713378504805376,
+        "Objects Recall": 0.9677710928452391,
+        "Boundary F-measure": 0.9081646466122187,
+        "Boundary Precision": 0.8957671957671958,
+        "Boundary Recall": 0.9209100758396533,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 54,
+      "sample_id": "osd_00054",
+      "base": {
+        "Objects F-measure": 0.38386850430924757,
+        "Objects Precision": 0.3702820260979374,
+        "Objects Recall": 0.39848999622499054,
+        "Boundary F-measure": 0.23932744772030068,
+        "Boundary Precision": 0.35180722891566263,
+        "Boundary Recall": 0.18134715025906736,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.39250287922130994,
+        "Objects Precision": 0.38637361029842016,
+        "Objects Recall": 0.3988297470743677,
+        "Boundary F-measure": 0.3197803649094218,
+        "Boundary Precision": 0.4728395061728395,
+        "Boundary Recall": 0.241580310880829,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 55,
+      "sample_id": "osd_00055",
+      "base": {
+        "Objects F-measure": 0.9718210388784915,
+        "Objects Precision": 0.9590201066313552,
+        "Objects Recall": 0.9849683261157439,
+        "Boundary F-measure": 0.9524062796408088,
+        "Boundary Precision": 0.9563994374120957,
+        "Boundary Recall": 0.9484463276836158,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9791440326286356,
+        "Objects Precision": 0.9745444231723747,
+        "Objects Recall": 0.983787266024838,
+        "Boundary F-measure": 0.9634533674002344,
+        "Boundary Precision": 0.9671897289586305,
+        "Boundary Recall": 0.9597457627118644,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 56,
+      "sample_id": "osd_00056",
+      "base": {
+        "Objects F-measure": 0.9792949331873945,
+        "Objects Precision": 0.9710577488355266,
+        "Objects Recall": 0.98767306011683,
+        "Boundary F-measure": 0.8869836645510352,
+        "Boundary Precision": 0.8783382789317508,
+        "Boundary Recall": 0.895800933125972,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9886063446121334,
+        "Objects Precision": 0.9874495227606461,
+        "Objects Recall": 0.9897658801343084,
+        "Boundary F-measure": 0.9657054000913537,
+        "Boundary Precision": 0.9602446483180428,
+        "Boundary Recall": 0.9712286158631416,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 57,
+      "sample_id": "osd_00057",
+      "base": {
+        "Objects F-measure": 0.9612755479794066,
+        "Objects Precision": 0.9710906244564272,
+        "Objects Recall": 0.9516568934951589,
+        "Boundary F-measure": 0.8310550699682537,
+        "Boundary Precision": 0.828526890101325,
+        "Boundary Recall": 0.8335987261146497,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9695598447534679,
+        "Objects Precision": 0.9903644444444445,
+        "Objects Recall": 0.9496113459702714,
+        "Boundary F-measure": 0.9039465356372373,
+        "Boundary Precision": 0.89258114374034,
+        "Boundary Recall": 0.9156050955414012,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 58,
+      "sample_id": "osd_00058",
+      "base": {
+        "Objects F-measure": 0.9660235085384786,
+        "Objects Precision": 0.9460903562119896,
+        "Objects Recall": 0.9868146805618486,
+        "Boundary F-measure": 0.9626309872403207,
+        "Boundary Precision": 0.9603448275862069,
+        "Boundary Recall": 0.9649280575539568,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9791216702663788,
+        "Objects Precision": 0.9723835910269014,
+        "Objects Recall": 0.9859537834164024,
+        "Boundary F-measure": 0.9914807828820608,
+        "Boundary Precision": 0.9910554561717353,
+        "Boundary Recall": 0.9919064748201439,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 59,
+      "sample_id": "osd_00059",
+      "base": {
+        "Objects F-measure": 0.9410268914588268,
+        "Objects Precision": 0.9343224735422286,
+        "Objects Recall": 0.9478282225808715,
+        "Boundary F-measure": 0.8506095619503152,
+        "Boundary Precision": 0.833729216152019,
+        "Boundary Recall": 0.8681875792141952,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9558059843854876,
+        "Objects Precision": 0.9624359704040979,
+        "Objects Recall": 0.9492667181250438,
+        "Boundary F-measure": 0.8711562288548369,
+        "Boundary Precision": 0.8703241895261845,
+        "Boundary Recall": 0.8719898605830165,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 60,
+      "sample_id": "osd_00060",
+      "base": {
+        "Objects F-measure": 0.8140980573543015,
+        "Objects Precision": 0.7944320069329096,
+        "Objects Recall": 0.8347624829260889,
+        "Boundary F-measure": 0.4828654266611743,
+        "Boundary Precision": 0.5515191545574637,
+        "Boundary Recall": 0.4294117647058823,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      },
+      "refined": {
+        "Objects F-measure": 0.8353631032927379,
+        "Objects Precision": 0.827647847460152,
+        "Objects Recall": 0.8432235544088632,
+        "Boundary F-measure": 0.6640310306505655,
+        "Boundary Precision": 0.7425421530479897,
+        "Boundary Recall": 0.6005347593582888,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      }
+    },
+    {
+      "index": 61,
+      "sample_id": "osd_00061",
+      "base": {
+        "Objects F-measure": 0.7342617919111353,
+        "Objects Precision": 0.7249226963512678,
+        "Objects Recall": 0.7438446569083679,
+        "Boundary F-measure": 0.6797395859824017,
+        "Boundary Precision": 0.7398879900435594,
+        "Boundary Recall": 0.6286353467561522,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      },
+      "refined": {
+        "Objects F-measure": 0.7453238016912339,
+        "Objects Precision": 0.7430517596602615,
+        "Objects Recall": 0.747609780861325,
+        "Boundary F-measure": 0.7090326527585525,
+        "Boundary Precision": 0.7832674571805006,
+        "Boundary Recall": 0.6476510067114094,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      }
+    },
+    {
+      "index": 62,
+      "sample_id": "osd_00062",
+      "base": {
+        "Objects F-measure": 0.894249550746152,
+        "Objects Precision": 0.8739357843698699,
+        "Objects Recall": 0.915530136383634,
+        "Boundary F-measure": 0.6020306229895687,
+        "Boundary Precision": 0.5012059816690786,
+        "Boundary Recall": 0.7536348949919225,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.884400427385551,
+        "Objects Precision": 0.9094020705683499,
+        "Objects Recall": 0.8607367115946086,
+        "Boundary F-measure": 0.7285524173580797,
+        "Boundary Precision": 0.7436507936507937,
+        "Boundary Recall": 0.7140549273021002,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 63,
+      "sample_id": "osd_00063",
+      "base": {
+        "Objects F-measure": 0.3283930656606486,
+        "Objects Precision": 0.2652607139402148,
+        "Objects Recall": 0.4309626719056974,
+        "Boundary F-measure": 0.052239466279707665,
+        "Boundary Precision": 0.04141414141414142,
+        "Boundary Recall": 0.07072691552062868,
+        "obj_detected": 3.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.3892483454726956,
+        "Objects Precision": 0.3675464320625611,
+        "Objects Recall": 0.4136738703339882,
+        "Boundary F-measure": 0.0903001736541801,
+        "Boundary Precision": 0.0912280701754386,
+        "Boundary Recall": 0.0893909626719057,
+        "obj_detected": 3.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 64,
+      "sample_id": "osd_00064",
+      "base": {
+        "Objects F-measure": 0.37850528237902703,
+        "Objects Precision": 0.3668773704171934,
+        "Objects Recall": 0.39089439655172414,
+        "Boundary F-measure": 0.04251254168043498,
+        "Boundary Precision": 0.04013840830449827,
+        "Boundary Recall": 0.04518518518518518,
+        "obj_detected": 2.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.36967627517933244,
+        "Objects Precision": 0.3633383630782039,
+        "Objects Recall": 0.37623922413793104,
+        "Boundary F-measure": 0.04616949312897655,
+        "Boundary Precision": 0.0471976401179941,
+        "Boundary Recall": 0.04518518518518518,
+        "obj_detected": 2.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 65,
+      "sample_id": "osd_00065",
+      "base": {
+        "Objects F-measure": 0.7225430833721472,
+        "Objects Precision": 0.712455221824194,
+        "Objects Recall": 0.7329207219125011,
+        "Boundary F-measure": 0.6396179515784942,
+        "Boundary Precision": 0.6362928348909658,
+        "Boundary Recall": 0.6429780033840947,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7336110190751172,
+        "Objects Precision": 0.7349677541729894,
+        "Objects Recall": 0.7322592837569687,
+        "Boundary F-measure": 0.7371340582828834,
+        "Boundary Precision": 0.7416666666666667,
+        "Boundary Recall": 0.7326565143824028,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 66,
+      "sample_id": "osd_00066",
+      "base": {
+        "Objects F-measure": 0.9502549262780762,
+        "Objects Precision": 0.9387421726109447,
+        "Objects Recall": 0.9620535714285714,
+        "Boundary F-measure": 0.8771466443625976,
+        "Boundary Precision": 0.8482810164424515,
+        "Boundary Recall": 0.9080459770114943,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.975462543816886,
+        "Objects Precision": 0.9739025633894219,
+        "Objects Recall": 0.9770275297619048,
+        "Boundary F-measure": 0.9934489570720876,
+        "Boundary Precision": 0.9959415584415584,
+        "Boundary Recall": 0.9909688013136289,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 67,
+      "sample_id": "osd_00067",
+      "base": {
+        "Objects F-measure": 0.7649455291667924,
+        "Objects Precision": 0.7647839729664494,
+        "Objects Recall": 0.7651071536371868,
+        "Boundary F-measure": 0.6517517818984926,
+        "Boundary Precision": 0.6441124780316344,
+        "Boundary Recall": 0.6595744680851063,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7816747572815534,
+        "Objects Precision": 0.7857273559011894,
+        "Objects Recall": 0.7776637488680954,
+        "Boundary F-measure": 0.7247265262506679,
+        "Boundary Precision": 0.7260536398467433,
+        "Boundary Recall": 0.723404255319149,
+        "obj_detected": 3.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 68,
+      "sample_id": "osd_00068",
+      "base": {
+        "Objects F-measure": 0.9180404662811019,
+        "Objects Precision": 0.9040167482790433,
+        "Objects Recall": 0.9325061308151239,
+        "Boundary F-measure": 0.6914819426516571,
+        "Boundary Precision": 0.6942336874051593,
+        "Boundary Recall": 0.6887519260400616,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9392708104546452,
+        "Objects Precision": 0.9393739703459637,
+        "Objects Recall": 0.9391676732184034,
+        "Boundary F-measure": 0.843195583793895,
+        "Boundary Precision": 0.860410094637224,
+        "Boundary Recall": 0.8266563944530047,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 69,
+      "sample_id": "osd_00069",
+      "base": {
+        "Objects F-measure": 0.5958665424559225,
+        "Objects Precision": 0.6008628487927076,
+        "Objects Recall": 0.5909526416643854,
+        "Boundary F-measure": 0.28765176432370976,
+        "Boundary Precision": 0.32558139534883723,
+        "Boundary Recall": 0.2576374745417515,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      },
+      "refined": {
+        "Objects F-measure": 0.5931519602772317,
+        "Objects Precision": 0.5977482799360623,
+        "Objects Recall": 0.5886257870243635,
+        "Boundary F-measure": 0.3333167517602847,
+        "Boundary Precision": 0.41384615384615386,
+        "Boundary Recall": 0.2790224032586558,
+        "obj_detected": 1.0,
+        "obj_detected_075": 0.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.0
+      }
+    },
+    {
+      "index": 70,
+      "sample_id": "osd_00070",
+      "base": {
+        "Objects F-measure": 0.9595510252180062,
+        "Objects Precision": 0.9292194453954126,
+        "Objects Recall": 0.9919295894749665,
+        "Boundary F-measure": 0.845516430706315,
+        "Boundary Precision": 0.8394988066825776,
+        "Boundary Recall": 0.8516209476309227,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9856092294218021,
+        "Objects Precision": 0.9774762632162218,
+        "Objects Recall": 0.9938786697527104,
+        "Boundary F-measure": 1.0,
+        "Boundary Precision": 1.0,
+        "Boundary Recall": 1.0,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 71,
+      "sample_id": "osd_00071",
+      "base": {
+        "Objects F-measure": 0.8444153729091854,
+        "Objects Precision": 0.8198242567199772,
+        "Objects Recall": 0.8705273588021579,
+        "Boundary F-measure": 0.7145524004227377,
+        "Boundary Precision": 0.7769138755980861,
+        "Boundary Recall": 0.6614583333333334,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 0.75
+      },
+      "refined": {
+        "Objects F-measure": 0.8622955288985824,
+        "Objects Precision": 0.8541914227071405,
+        "Objects Recall": 0.8705548827479908,
+        "Boundary F-measure": 0.834427514575474,
+        "Boundary Precision": 0.915327564894932,
+        "Boundary Recall": 0.7666666666666667,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 0.75
+      }
+    },
+    {
+      "index": 72,
+      "sample_id": "osd_00072",
+      "base": {
+        "Objects F-measure": 0.9598934438360218,
+        "Objects Precision": 0.9283987531013423,
+        "Objects Recall": 0.9936,
+        "Boundary F-measure": 0.9051897595068353,
+        "Boundary Precision": 0.8963210702341137,
+        "Boundary Recall": 0.9142357059509918,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9842449213934718,
+        "Objects Precision": 0.9765111915292857,
+        "Objects Recall": 0.9921021276595745,
+        "Boundary F-measure": 0.9956289457590201,
+        "Boundary Precision": 0.9941792782305006,
+        "Boundary Recall": 0.9970828471411902,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 73,
+      "sample_id": "osd_00073",
+      "base": {
+        "Objects F-measure": 0.9261450008278023,
+        "Objects Precision": 0.8758789535115439,
+        "Objects Recall": 0.9825317749249537,
+        "Boundary F-measure": 0.7970502325436977,
+        "Boundary Precision": 0.7476510067114094,
+        "Boundary Recall": 0.8534391534391534,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9682364792545488,
+        "Objects Precision": 0.9546526786268545,
+        "Objects Recall": 0.9822124289455195,
+        "Boundary F-measure": 0.9092848159838686,
+        "Boundary Precision": 0.8629751290473956,
+        "Boundary Recall": 0.9608465608465608,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 74,
+      "sample_id": "osd_00074",
+      "base": {
+        "Objects F-measure": 0.9475404963590429,
+        "Objects Precision": 0.9207552619228131,
+        "Objects Recall": 0.9759308154440746,
+        "Boundary F-measure": 0.828180442951055,
+        "Boundary Precision": 0.8073394495412844,
+        "Boundary Recall": 0.8501259445843828,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9765586225327377,
+        "Objects Precision": 0.9743267436102541,
+        "Objects Recall": 0.9788007500095665,
+        "Boundary F-measure": 0.9655310152907277,
+        "Boundary Precision": 0.9663278271918678,
+        "Boundary Recall": 0.964735516372796,
+        "obj_detected": 4.0,
+        "obj_detected_075": 4.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 75,
+      "sample_id": "osd_00075",
+      "base": {
+        "Objects F-measure": 0.9640622341531655,
+        "Objects Precision": 0.9369097923939004,
+        "Objects Recall": 0.9928354489525738,
+        "Boundary F-measure": 0.9128476041029133,
+        "Boundary Precision": 0.9136085626911316,
+        "Boundary Recall": 0.9120879120879121,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9862749261625775,
+        "Objects Precision": 0.9779870602197466,
+        "Objects Recall": 0.9947044622692937,
+        "Boundary F-measure": 0.9831348821494047,
+        "Boundary Precision": 0.9843260188087775,
+        "Boundary Recall": 0.9819466248037677,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 76,
+      "sample_id": "osd_00076",
+      "base": {
+        "Objects F-measure": 0.6934584802032955,
+        "Objects Precision": 0.6713888888888889,
+        "Objects Recall": 0.717028309883031,
+        "Boundary F-measure": 0.586977714686415,
+        "Boundary Precision": 0.6417112299465241,
+        "Boundary Recall": 0.5408472012102874,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      },
+      "refined": {
+        "Objects F-measure": 0.7084347461183381,
+        "Objects Precision": 0.7015458776595744,
+        "Objects Recall": 0.7154602474995762,
+        "Boundary F-measure": 0.6573510663413866,
+        "Boundary Precision": 0.7292817679558011,
+        "Boundary Recall": 0.5983358547655068,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      }
+    },
+    {
+      "index": 77,
+      "sample_id": "osd_00077",
+      "base": {
+        "Objects F-measure": 0.7242180654501124,
+        "Objects Precision": 0.7074278058946115,
+        "Objects Recall": 0.7418247092796378,
+        "Boundary F-measure": 0.6578773667841711,
+        "Boundary Precision": 0.730701754385965,
+        "Boundary Recall": 0.5982532751091703,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      },
+      "refined": {
+        "Objects F-measure": 0.7358527131782946,
+        "Objects Precision": 0.730923230923231,
+        "Objects Recall": 0.7408491375946304,
+        "Boundary F-measure": 0.6792301523656776,
+        "Boundary Precision": 0.75625,
+        "Boundary Recall": 0.616448326055313,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      }
+    },
+    {
+      "index": 78,
+      "sample_id": "osd_00078",
+      "base": {
+        "Objects F-measure": 0.9544792040725798,
+        "Objects Precision": 0.9307106076210093,
+        "Objects Recall": 0.9794936269834388,
+        "Boundary F-measure": 0.8957255734732734,
+        "Boundary Precision": 0.8755426917510853,
+        "Boundary Recall": 0.9168609168609169,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9806306889262759,
+        "Objects Precision": 0.9757898351648352,
+        "Objects Recall": 0.98551981271135,
+        "Boundary F-measure": 0.9980546215697812,
+        "Boundary Precision": 0.9976635514018691,
+        "Boundary Recall": 0.9984459984459985,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 79,
+      "sample_id": "osd_00079",
+      "base": {
+        "Objects F-measure": 0.9448250991705733,
+        "Objects Precision": 0.9243660418963616,
+        "Objects Recall": 0.9662102982528926,
+        "Boundary F-measure": 0.7655670278519404,
+        "Boundary Precision": 0.7609457092819615,
+        "Boundary Recall": 0.7702448210922788,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9718287223051314,
+        "Objects Precision": 0.9680724544872381,
+        "Objects Recall": 0.975614253445812,
+        "Boundary F-measure": 0.9623360295268261,
+        "Boundary Precision": 0.9613970588235294,
+        "Boundary Recall": 0.963276836158192,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 80,
+      "sample_id": "osd_00080",
+      "base": {
+        "Objects F-measure": 0.7623164730960018,
+        "Objects Precision": 0.7402120086660476,
+        "Objects Recall": 0.7857817569510042,
+        "Boundary F-measure": 0.6321105647299806,
+        "Boundary Precision": 0.7041587901701323,
+        "Boundary Recall": 0.5734375,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      },
+      "refined": {
+        "Objects F-measure": 0.7715740175117085,
+        "Objects Precision": 0.765154880659101,
+        "Objects Recall": 0.7781017700932277,
+        "Boundary F-measure": 0.7196749044216931,
+        "Boundary Precision": 0.802504816955684,
+        "Boundary Recall": 0.65234375,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 0.3333333333333333
+      }
+    },
+    {
+      "index": 81,
+      "sample_id": "osd_00081",
+      "base": {
+        "Objects F-measure": 0.9689181845274617,
+        "Objects Precision": 0.9486457725447118,
+        "Objects Recall": 0.9900759529951275,
+        "Boundary F-measure": 0.8682696178234572,
+        "Boundary Precision": 0.81829980532122,
+        "Boundary Recall": 0.9247391952309985,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9817024378967583,
+        "Objects Precision": 0.9745454545454545,
+        "Objects Recall": 0.9889653195758097,
+        "Boundary F-measure": 0.9557824690995789,
+        "Boundary Precision": 0.9410919540229885,
+        "Boundary Recall": 0.9709388971684053,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 3.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 82,
+      "sample_id": "osd_00082",
+      "base": {
+        "Objects F-measure": 0.8858441970422514,
+        "Objects Precision": 0.8777165778602646,
+        "Objects Recall": 0.8941237459213857,
+        "Boundary F-measure": 0.6834850924510294,
+        "Boundary Precision": 0.6953028430160693,
+        "Boundary Recall": 0.6720623501199041,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 0.75
+      },
+      "refined": {
+        "Objects F-measure": 0.9020614618194043,
+        "Objects Precision": 0.9040923849782515,
+        "Objects Recall": 0.9000396426066538,
+        "Boundary F-measure": 0.8085833044366518,
+        "Boundary Precision": 0.8658872077028886,
+        "Boundary Recall": 0.7583932853717026,
+        "obj_detected": 3.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 4.0,
+        "obj_detected_075_percentage": 0.75
+      }
+    },
+    {
+      "index": 83,
+      "sample_id": "osd_00083",
+      "base": {
+        "Objects F-measure": 0.9471097493265335,
+        "Objects Precision": 0.9186596190286227,
+        "Objects Recall": 0.9773783502748127,
+        "Boundary F-measure": 0.8250719000271481,
+        "Boundary Precision": 0.8017789072426937,
+        "Boundary Recall": 0.8497587870434183,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9740514747798915,
+        "Objects Precision": 0.9691406003823289,
+        "Objects Recall": 0.9790123718778516,
+        "Boundary F-measure": 0.9898191054224197,
+        "Boundary Precision": 0.986551724137931,
+        "Boundary Recall": 0.9931082012405238,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 84,
+      "sample_id": "osd_00084",
+      "base": {
+        "Objects F-measure": 0.9461301817055088,
+        "Objects Precision": 0.9134011367035597,
+        "Objects Recall": 0.9812918923882105,
+        "Boundary F-measure": 0.8116697205680256,
+        "Boundary Precision": 0.7954545454545454,
+        "Boundary Recall": 0.8285597381342062,
+        "obj_detected": 5.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9629070252358465,
+        "Objects Precision": 0.9459022564715782,
+        "Objects Recall": 0.9805343861904324,
+        "Boundary F-measure": 0.926310783281286,
+        "Boundary Precision": 0.9127676447264076,
+        "Boundary Recall": 0.9402618657937807,
+        "obj_detected": 5.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 5.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 85,
+      "sample_id": "osd_00085",
+      "base": {
+        "Objects F-measure": 0.8899089794219236,
+        "Objects Precision": 0.8573534512660423,
+        "Objects Recall": 0.9250345005028887,
+        "Boundary F-measure": 0.7083157325817121,
+        "Boundary Precision": 0.7238538681948424,
+        "Boundary Recall": 0.6934306569343066,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      },
+      "refined": {
+        "Objects F-measure": 0.9174450310378838,
+        "Objects Precision": 0.9102735310370234,
+        "Objects Recall": 0.9247304282740393,
+        "Boundary F-measure": 0.8877158602906691,
+        "Boundary Precision": 0.9410395655546936,
+        "Boundary Recall": 0.8401112269725408,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      }
+    },
+    {
+      "index": 86,
+      "sample_id": "osd_00086",
+      "base": {
+        "Objects F-measure": 0.8812412636287391,
+        "Objects Precision": 0.8561108093427485,
+        "Objects Recall": 0.9078917050691244,
+        "Boundary F-measure": 0.7262652584757345,
+        "Boundary Precision": 0.7721561969439729,
+        "Boundary Recall": 0.6855231143552312,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      },
+      "refined": {
+        "Objects F-measure": 0.8984926922746904,
+        "Objects Precision": 0.8922910867465773,
+        "Objects Recall": 0.9047811059907834,
+        "Boundary F-measure": 0.8350329114615664,
+        "Boundary Precision": 0.8970690858339149,
+        "Boundary Recall": 0.781021897810219,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      }
+    },
+    {
+      "index": 87,
+      "sample_id": "osd_00087",
+      "base": {
+        "Objects F-measure": 0.9467809118252007,
+        "Objects Precision": 0.9179476901493135,
+        "Objects Recall": 0.9774842069318764,
+        "Boundary F-measure": 0.7875532749939483,
+        "Boundary Precision": 0.7683175033921302,
+        "Boundary Recall": 0.8077769625825385,
+        "obj_detected": 6.0,
+        "obj_detected_075": 6.0,
+        "obj_gt": 6.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9743742360631344,
+        "Objects Precision": 0.9705265832433463,
+        "Objects Recall": 0.9782525183541062,
+        "Boundary F-measure": 0.960781228141333,
+        "Boundary Precision": 0.9682656826568266,
+        "Boundary Recall": 0.9534115920763023,
+        "obj_detected": 6.0,
+        "obj_detected_075": 6.0,
+        "obj_gt": 6.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 88,
+      "sample_id": "osd_00088",
+      "base": {
+        "Objects F-measure": 0.8673603124080563,
+        "Objects Precision": 0.846860963125457,
+        "Objects Recall": 0.8888767063209254,
+        "Boundary F-measure": 0.7069986397949795,
+        "Boundary Precision": 0.7629213483146068,
+        "Boundary Recall": 0.6587143803843605,
+        "obj_detected": 6.0,
+        "obj_detected_075": 6.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.8571428571428571
+      },
+      "refined": {
+        "Objects F-measure": 0.8862436975550587,
+        "Objects Precision": 0.8780807174887892,
+        "Objects Recall": 0.8945598742758987,
+        "Boundary F-measure": 0.8298988863512592,
+        "Boundary Precision": 0.9081230283911672,
+        "Boundary Recall": 0.7640821736249171,
+        "obj_detected": 6.0,
+        "obj_detected_075": 6.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.8571428571428571
+      }
+    },
+    {
+      "index": 89,
+      "sample_id": "osd_00089",
+      "base": {
+        "Objects F-measure": 0.8645149754135002,
+        "Objects Precision": 0.8190827926203262,
+        "Objects Recall": 0.9152831153096189,
+        "Boundary F-measure": 0.5352735087253028,
+        "Boundary Precision": 0.5227817745803357,
+        "Boundary Recall": 0.5483768300445576,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      },
+      "refined": {
+        "Objects F-measure": 0.8449337979094077,
+        "Objects Precision": 0.8296777489872632,
+        "Objects Recall": 0.8607614107491055,
+        "Boundary F-measure": 0.4074634928466834,
+        "Boundary Precision": 0.3969732246798603,
+        "Boundary Recall": 0.41852323360916616,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      }
+    },
+    {
+      "index": 90,
+      "sample_id": "osd_00090",
+      "base": {
+        "Objects F-measure": 0.9082116397074588,
+        "Objects Precision": 0.8957285841830741,
+        "Objects Recall": 0.9210475454194047,
+        "Boundary F-measure": 0.7485656813567041,
+        "Boundary Precision": 0.8049792531120332,
+        "Boundary Recall": 0.6995412844036697,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9328175994197995,
+        "Objects Precision": 0.9334268711597078,
+        "Objects Recall": 0.9322091225357557,
+        "Boundary F-measure": 0.8190225648323974,
+        "Boundary Precision": 0.8808695652173913,
+        "Boundary Recall": 0.7652905198776758,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 91,
+      "sample_id": "osd_00091",
+      "base": {
+        "Objects F-measure": 0.9524088472325771,
+        "Objects Precision": 0.9251474290443839,
+        "Objects Recall": 0.9813256758239748,
+        "Boundary F-measure": 0.8409836959015135,
+        "Boundary Precision": 0.8229226361031519,
+        "Boundary Recall": 0.8598553345388789,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.976516616286775,
+        "Objects Precision": 0.969345275640217,
+        "Objects Recall": 0.9837948567875041,
+        "Boundary F-measure": 0.9399251670467181,
+        "Boundary Precision": 0.9413373860182371,
+        "Boundary Recall": 0.9385171790235082,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 92,
+      "sample_id": "osd_00092",
+      "base": {
+        "Objects F-measure": 0.9532467928672758,
+        "Objects Precision": 0.9366728120269197,
+        "Objects Recall": 0.9704178766091588,
+        "Boundary F-measure": 0.8360046112180682,
+        "Boundary Precision": 0.831315577078289,
+        "Boundary Recall": 0.8407468423942889,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9693448051747082,
+        "Objects Precision": 0.9659814640615603,
+        "Objects Recall": 0.9727316489898598,
+        "Boundary F-measure": 0.9249815479981727,
+        "Boundary Precision": 0.9327379291096847,
+        "Boundary Recall": 0.9173531026908293,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 93,
+      "sample_id": "osd_00093",
+      "base": {
+        "Objects F-measure": 0.9494414063810515,
+        "Objects Precision": 0.936125169527968,
+        "Objects Recall": 0.9631419528298676,
+        "Boundary F-measure": 0.7982591149181981,
+        "Boundary Precision": 0.8104343075662387,
+        "Boundary Recall": 0.7864443249058634,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.971220456397718,
+        "Objects Precision": 0.969081421746349,
+        "Objects Recall": 0.9733689548378314,
+        "Boundary F-measure": 0.9197068016721041,
+        "Boundary Precision": 0.9421230942970074,
+        "Boundary Recall": 0.8983324367939752,
+        "obj_detected": 7.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 94,
+      "sample_id": "osd_00094",
+      "base": {
+        "Objects F-measure": 0.7370611451714146,
+        "Objects Precision": 0.7294155689438034,
+        "Objects Recall": 0.7448686977528285,
+        "Boundary F-measure": 0.6234367649053982,
+        "Boundary Precision": 0.692258064516129,
+        "Boundary Recall": 0.5670619235836627,
+        "obj_detected": 5.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.42857142857142855
+      },
+      "refined": {
+        "Objects F-measure": 0.7438723359872058,
+        "Objects Precision": 0.744040477805018,
+        "Objects Recall": 0.7437042701472045,
+        "Boundary F-measure": 0.6978398482265623,
+        "Boundary Precision": 0.7848525469168901,
+        "Boundary Recall": 0.6281949934123847,
+        "obj_detected": 5.0,
+        "obj_detected_075": 3.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.42857142857142855
+      }
+    },
+    {
+      "index": 95,
+      "sample_id": "osd_00095",
+      "base": {
+        "Objects F-measure": 0.864265569374451,
+        "Objects Precision": 0.8509441177006136,
+        "Objects Recall": 0.878010746627588,
+        "Boundary F-measure": 0.7647786440780439,
+        "Boundary Precision": 0.8093008739076155,
+        "Boundary Recall": 0.7248995983935743,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      },
+      "refined": {
+        "Objects F-measure": 0.8861411161240804,
+        "Objects Precision": 0.8829838830025369,
+        "Objects Recall": 0.889321008529666,
+        "Boundary F-measure": 0.8516780201332028,
+        "Boundary Precision": 0.9289306067717064,
+        "Boundary Recall": 0.7862880091795754,
+        "obj_detected": 6.0,
+        "obj_detected_075": 5.0,
+        "obj_gt": 7.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      }
+    },
+    {
+      "index": 96,
+      "sample_id": "osd_00096",
+      "base": {
+        "Objects F-measure": 0.8551608490357883,
+        "Objects Precision": 0.817243298864729,
+        "Objects Recall": 0.8967681030653043,
+        "Boundary F-measure": 0.637820440887129,
+        "Boundary Precision": 0.5861705861705861,
+        "Boundary Recall": 0.6994519757715604,
+        "obj_detected": 16.0,
+        "obj_detected_075": 13.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.9285714285714286
+      },
+      "refined": {
+        "Objects F-measure": 0.8736730602243123,
+        "Objects Precision": 0.8585865806474672,
+        "Objects Recall": 0.8892992003553976,
+        "Boundary F-measure": 0.769145115578986,
+        "Boundary Precision": 0.7562189054726368,
+        "Boundary Recall": 0.782520911450822,
+        "obj_detected": 16.0,
+        "obj_detected_075": 13.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.9285714285714286
+      }
+    },
+    {
+      "index": 97,
+      "sample_id": "osd_00097",
+      "base": {
+        "Objects F-measure": 0.6304623317601818,
+        "Objects Precision": 0.6275008698677801,
+        "Objects Recall": 0.6334518791710573,
+        "Boundary F-measure": 0.42411593801232017,
+        "Boundary Precision": 0.4881567230632235,
+        "Boundary Recall": 0.3749293386093838,
+        "obj_detected": 11.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.4666666666666667
+      },
+      "refined": {
+        "Objects F-measure": 0.6417731762201949,
+        "Objects Precision": 0.6481896146353479,
+        "Objects Recall": 0.6354825254654022,
+        "Boundary F-measure": 0.5028860759493671,
+        "Boundary Precision": 0.6131621187800963,
+        "Boundary Recall": 0.4262295081967213,
+        "obj_detected": 11.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.4666666666666667
+      }
+    },
+    {
+      "index": 98,
+      "sample_id": "osd_00098",
+      "base": {
+        "Objects F-measure": 0.7317485501448726,
+        "Objects Precision": 0.7274769916594765,
+        "Objects Recall": 0.7360705679079708,
+        "Boundary F-measure": 0.442288787725014,
+        "Boundary Precision": 0.4668639053254438,
+        "Boundary Recall": 0.42017149857084524,
+        "obj_detected": 12.0,
+        "obj_detected_075": 8.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.749333639178805,
+        "Objects Precision": 0.7561151745208777,
+        "Objects Recall": 0.7426726685763652,
+        "Boundary F-measure": 0.5612111500932899,
+        "Boundary Precision": 0.6475824751265491,
+        "Boundary Recall": 0.49516809582142374,
+        "obj_detected": 12.0,
+        "obj_detected_075": 10.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.625
+      }
+    },
+    {
+      "index": 99,
+      "sample_id": "osd_00099",
+      "base": {
+        "Objects F-measure": 0.8072563675829124,
+        "Objects Precision": 0.7861051610556521,
+        "Objects Recall": 0.8295772485328238,
+        "Boundary F-measure": 0.5941775017655483,
+        "Boundary Precision": 0.6103311980373449,
+        "Boundary Recall": 0.5788568404339772,
+        "obj_detected": 15.0,
+        "obj_detected_075": 13.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.8125
+      },
+      "refined": {
+        "Objects F-measure": 0.8263246021704728,
+        "Objects Precision": 0.8093493108666312,
+        "Objects Recall": 0.8440272280605978,
+        "Boundary F-measure": 0.7143503165000241,
+        "Boundary Precision": 0.7527512839325018,
+        "Boundary Recall": 0.6796771632707065,
+        "obj_detected": 15.0,
+        "obj_detected_075": 13.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.8125
+      }
+    },
+    {
+      "index": 100,
+      "sample_id": "osd_00100",
+      "base": {
+        "Objects F-measure": 0.7161930026745528,
+        "Objects Precision": 0.6814316747698356,
+        "Objects Recall": 0.754691474004995,
+        "Boundary F-measure": 0.46969139700202267,
+        "Boundary Precision": 0.49413833528722156,
+        "Boundary Recall": 0.447549394170942,
+        "obj_detected": 17.0,
+        "obj_detected_075": 9.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.5625
+      },
+      "refined": {
+        "Objects F-measure": 0.731428992122506,
+        "Objects Precision": 0.7059567543753686,
+        "Objects Recall": 0.7588082090293212,
+        "Boundary F-measure": 0.5518597738657249,
+        "Boundary Precision": 0.6217020700852388,
+        "Boundary Recall": 0.4961248771968126,
+        "obj_detected": 17.0,
+        "obj_detected_075": 11.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.6875
+      }
+    },
+    {
+      "index": 101,
+      "sample_id": "osd_00101",
+      "base": {
+        "Objects F-measure": 0.8995036872949554,
+        "Objects Precision": 0.8263311094510702,
+        "Objects Recall": 0.9868943239501615,
+        "Boundary F-measure": 0.6489191951106981,
+        "Boundary Precision": 0.5567805953693495,
+        "Boundary Recall": 0.7776,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9400621707213846,
+        "Objects Precision": 0.8942414482452243,
+        "Objects Recall": 0.990832179664667,
+        "Boundary F-measure": 0.8154633407403107,
+        "Boundary Precision": 0.6942286348501665,
+        "Boundary Recall": 0.988,
+        "obj_detected": 3.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 102,
+      "sample_id": "osd_00102",
+      "base": {
+        "Objects F-measure": 0.7881921159945627,
+        "Objects Precision": 0.7802447207420564,
+        "Objects Recall": 0.7963030780217164,
+        "Boundary F-measure": 0.5256073621021637,
+        "Boundary Precision": 0.4963043741669696,
+        "Boundary Recall": 0.5585877057251372,
+        "obj_detected": 15.0,
+        "obj_detected_075": 12.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.8
+      },
+      "refined": {
+        "Objects F-measure": 0.8194815496977379,
+        "Objects Precision": 0.816155103523429,
+        "Objects Recall": 0.8228352223829491,
+        "Boundary F-measure": 0.6494197004044328,
+        "Boundary Precision": 0.6789992418498862,
+        "Boundary Recall": 0.6223097482064988,
+        "obj_detected": 15.0,
+        "obj_detected_075": 12.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.8
+      }
+    },
+    {
+      "index": 103,
+      "sample_id": "osd_00103",
+      "base": {
+        "Objects F-measure": 0.7334245297192153,
+        "Objects Precision": 0.7096492838780757,
+        "Objects Recall": 0.758848073304426,
+        "Boundary F-measure": 0.42091013392666243,
+        "Boundary Precision": 0.44699409554482017,
+        "Boundary Recall": 0.3977025392986699,
+        "obj_detected": 15.0,
+        "obj_detected_075": 9.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.5625
+      },
+      "refined": {
+        "Objects F-measure": 0.7465647744989539,
+        "Objects Precision": 0.7372678537239135,
+        "Objects Recall": 0.7560991573263519,
+        "Boundary F-measure": 0.5076430180163228,
+        "Boundary Precision": 0.5696665143901325,
+        "Boundary Recall": 0.4577992744860943,
+        "obj_detected": 15.0,
+        "obj_detected_075": 9.0,
+        "obj_gt": 16.0,
+        "obj_detected_075_percentage": 0.5625
+      }
+    },
+    {
+      "index": 104,
+      "sample_id": "osd_00104",
+      "base": {
+        "Objects F-measure": 0.7239932157473387,
+        "Objects Precision": 0.7087115674475005,
+        "Objects Recall": 0.7399484109141681,
+        "Boundary F-measure": 0.5124176868897014,
+        "Boundary Precision": 0.547993905535805,
+        "Boundary Recall": 0.4811791383219955,
+        "obj_detected": 13.0,
+        "obj_detected_075": 7.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7404822671625694,
+        "Objects Precision": 0.7377470843169727,
+        "Objects Recall": 0.7432378067539106,
+        "Boundary F-measure": 0.6018003401634765,
+        "Boundary Precision": 0.6739373601789709,
+        "Boundary Recall": 0.543613000755858,
+        "obj_detected": 13.0,
+        "obj_detected_075": 9.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.6428571428571429
+      }
+    },
+    {
+      "index": 105,
+      "sample_id": "osd_00105",
+      "base": {
+        "Objects F-measure": 0.7857293645767363,
+        "Objects Precision": 0.7911676569094057,
+        "Objects Recall": 0.7803653248240877,
+        "Boundary F-measure": 0.4930658943875616,
+        "Boundary Precision": 0.5062292358803987,
+        "Boundary Recall": 0.48056976904992393,
+        "obj_detected": 15.0,
+        "obj_detected_075": 10.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.6666666666666666
+      },
+      "refined": {
+        "Objects F-measure": 0.7808903435588073,
+        "Objects Precision": 0.8183907272890324,
+        "Objects Recall": 0.7466760759286533,
+        "Boundary F-measure": 0.5750318325609869,
+        "Boundary Precision": 0.6410128269198734,
+        "Boundary Recall": 0.5213663393721477,
+        "obj_detected": 15.0,
+        "obj_detected_075": 11.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.7333333333333333
+      }
+    },
+    {
+      "index": 106,
+      "sample_id": "osd_00106",
+      "base": {
+        "Objects F-measure": 0.8952338393875606,
+        "Objects Precision": 0.8677236615640637,
+        "Objects Recall": 0.9245454876671403,
+        "Boundary F-measure": 0.7197922340468235,
+        "Boundary Precision": 0.7119393556538218,
+        "Boundary Recall": 0.7278202832492268,
+        "obj_detected": 15.0,
+        "obj_detected_075": 12.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.8
+      },
+      "refined": {
+        "Objects F-measure": 0.9183121335735503,
+        "Objects Precision": 0.9112891652714662,
+        "Objects Recall": 0.9254441894074641,
+        "Boundary F-measure": 0.8456421084486025,
+        "Boundary Precision": 0.8698724577731817,
+        "Boundary Recall": 0.8227250529057464,
+        "obj_detected": 15.0,
+        "obj_detected_075": 12.0,
+        "obj_gt": 15.0,
+        "obj_detected_075_percentage": 0.8
+      }
+    },
+    {
+      "index": 107,
+      "sample_id": "osd_00107",
+      "base": {
+        "Objects F-measure": 0.7858875591331556,
+        "Objects Precision": 0.7679790085362282,
+        "Objects Recall": 0.8046512725513564,
+        "Boundary F-measure": 0.584429777958579,
+        "Boundary Precision": 0.6222444889779559,
+        "Boundary Recall": 0.5509478672985783,
+        "obj_detected": 12.0,
+        "obj_detected_075": 9.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.6428571428571429
+      },
+      "refined": {
+        "Objects F-measure": 0.8088174749744156,
+        "Objects Precision": 0.8063324538258575,
+        "Objects Recall": 0.8113178605562176,
+        "Boundary F-measure": 0.6698017781008793,
+        "Boundary Precision": 0.7465303140978816,
+        "Boundary Recall": 0.6073755924170616,
+        "obj_detected": 12.0,
+        "obj_detected_075": 10.0,
+        "obj_gt": 14.0,
+        "obj_detected_075_percentage": 0.7142857142857143
+      }
+    },
+    {
+      "index": 108,
+      "sample_id": "osd_00108",
+      "base": {
+        "Objects F-measure": 0.9539195376286057,
+        "Objects Precision": 0.9374208779553153,
+        "Objects Recall": 0.9710093563935356,
+        "Boundary F-measure": 0.7997473283874319,
+        "Boundary Precision": 0.7908950617283951,
+        "Boundary Recall": 0.8088,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9835321645719959,
+        "Objects Precision": 0.9838635315813739,
+        "Objects Recall": 0.9832010206974766,
+        "Boundary F-measure": 0.9786869955275187,
+        "Boundary Precision": 0.9862903225806452,
+        "Boundary Recall": 0.9712,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    },
+    {
+      "index": 109,
+      "sample_id": "osd_00109",
+      "base": {
+        "Objects F-measure": 0.7914257942395253,
+        "Objects Precision": 0.7827362882007691,
+        "Objects Recall": 0.8003103983445422,
+        "Boundary F-measure": 0.5039827357692621,
+        "Boundary Precision": 0.49614791987673346,
+        "Boundary Recall": 0.5120689655172413,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      },
+      "refined": {
+        "Objects F-measure": 0.7840586873390392,
+        "Objects Precision": 0.7885510962273037,
+        "Objects Recall": 0.7796171753750647,
+        "Boundary F-measure": 0.5277475534832421,
+        "Boundary Precision": 0.591002044989775,
+        "Boundary Recall": 0.47672413793103446,
+        "obj_detected": 2.0,
+        "obj_detected_075": 1.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 0.5
+      }
+    },
+    {
+      "index": 110,
+      "sample_id": "osd_00110",
+      "base": {
+        "Objects F-measure": 0.9705029171148267,
+        "Objects Precision": 0.9533811475409836,
+        "Objects Recall": 0.9882509127115832,
+        "Boundary F-measure": 0.885867417416211,
+        "Boundary Precision": 0.8674884437596302,
+        "Boundary Recall": 0.9050420168067227,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      },
+      "refined": {
+        "Objects F-measure": 0.9852565166860368,
+        "Objects Precision": 0.9857475083056478,
+        "Objects Recall": 0.9847660139395951,
+        "Boundary F-measure": 0.978981284587282,
+        "Boundary Precision": 0.9849246231155779,
+        "Boundary Recall": 0.973109243697479,
+        "obj_detected": 2.0,
+        "obj_detected_075": 2.0,
+        "obj_gt": 2.0,
+        "obj_detected_075_percentage": 1.0
+      }
+    }
+  ]
+}

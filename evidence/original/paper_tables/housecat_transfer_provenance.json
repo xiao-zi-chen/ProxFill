@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "housecat_pilot100_vga_r1.json": "3f1c0582b4d64229f1bc1284d66427cd8ed71f8e11a3aac84eb9504704d7c772",
+    "housecat_pilot100_vga_r2.json": "e13bd0147fe1e1547d73c87c596320d25b4aab70de156ca2844ab1ee68666c88",
+    "housecat_pilot100_vga_r3.json": "a4e4c56b9535a3e077b5f68a2d1c58f566a3c4db0eb761209b65307fa387e3fb",
+    "housecat_pilot100_native.json": "bd9f5f3ff792bd871510752ef3ad9b77ae94326ce89d5e31aa9d854dc997dbd7"
+  },
+  "audited_summary_means": 1008,
+  "numeric_cells": 84,
+  "selected_frames": 100,
+  "test_split_frames": 2929,
+  "test_scenes": 5,
+  "selection_manifest_sha256": "5053a01ce9489069f4ec58157235dcb0a5cb1332ce2cf090826e40e5439c7408"
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.npz binary
+# Preserve the byte stream of hashed records on every platform.
+evidence/**/*.json -text whitespace=cr-at-eol
+evidence/**/*.csv -text whitespace=cr-at-eol
+evidence/**/*.tex -text whitespace=cr-at-eol,-blank-at-eof
+experiments/splits.json -text whitespace=cr-at-eol
+experiments/upstream/housecat100.json -text whitespace=cr-at-eol

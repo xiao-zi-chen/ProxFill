@@ -1,0 +1,28 @@
+{
+  "archive": "bpr_ucn_osd111_full_per_image.json",
+  "stage": "base",
+  "dataset": "osd",
+  "images": 111,
+  "gt_resized": 0,
+  "archived": {
+    "Objects Precision": 84.00041328668866,
+    "Objects Recall": 88.42814506080197,
+    "Objects F-measure": 86.1075095742166,
+    "obj_detected_075_percentage": 79.77638352638353
+  },
+  "keep_all": {
+    "Objects Precision": 84.00041328668866,
+    "Objects Recall": 88.42814506080197,
+    "Objects F-measure": 86.1075095742166,
+    "obj_detected_075_percentage": 79.77638352638353
+  },
+  "per_instance_oracle": {
+    "Objects Precision": 85.7509604091976,
+    "Objects Recall": 88.35431938347878,
+    "Objects F-measure": 86.93690343422227,
+    "obj_detected_075_percentage": 79.77638352638353
+  },
+  "mean_predicted": 4.036036036036036,
+  "mean_kept_by_oracle": 3.72972972972973,
+  "note": "GT-dependent upper bound over the backbone's own masks; NOT a method score"
+}

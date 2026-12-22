@@ -1,0 +1,11 @@
+{
+  "dafusion_30k": {
+    "checkpoint": "<local>/model_final.pth",
+    "parameters": 461898028
+  },
+  "ucn_checkpoint": {
+    "checkpoint": "<local>/seg_resnet34_8s_embedding_cosine_rgbd_add_sampling_epoch_16.checkpoint.pth",
+    "parameters": 42669128
+  },
+  "note": "tensor element counts summed over the released state dict; used only to state relative model scale in the leaderboard"
+}

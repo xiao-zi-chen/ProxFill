@@ -1,0 +1,67 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite the accompanying manuscript.",
+  "title": "ProxFill",
+  "authors": [
+    {
+      "given-names": "Yucheng",
+      "family-names": "Xiao"
+    },
+    {
+      "given-names": "Tinghe",
+      "family-names": "Zhang"
+    },
+    {
+      "given-names": "Haojia",
+      "family-names": "Xiang"
+    },
+    {
+      "given-names": "Shilei",
+      "family-names": "Chen"
+    },
+    {
+      "given-names": "Jiaxing",
+      "family-names": "Li"
+    },
+    {
+      "given-names": "Jiaheng",
+      "family-names": "Chen"
+    }
+  ],
+  "type": "software",
+  "repository-code": "https://github.com/xiao-zi-chen/ProxFill",
+  "version": "1.0.0",
+  "preferred-citation": {
+    "type": "conference-paper",
+    "authors": [
+      {
+        "given-names": "Yucheng",
+        "family-names": "Xiao"
+      },
+      {
+        "given-names": "Tinghe",
+        "family-names": "Zhang"
+      },
+      {
+        "given-names": "Haojia",
+        "family-names": "Xiang"
+      },
+      {
+        "given-names": "Shilei",
+        "family-names": "Chen"
+      },
+      {
+        "given-names": "Jiaxing",
+        "family-names": "Li"
+      },
+      {
+        "given-names": "Jiaheng",
+        "family-names": "Chen"
+      }
+    ],
+    "title": "Invalid Depth Is Not Missing Depth",
+    "year": 2027,
+    "collection-title": "International Conference on Learning Representations",
+    "url": "https://openreview.net/forum?id=VBuqRJIIHa"
+  }
+}

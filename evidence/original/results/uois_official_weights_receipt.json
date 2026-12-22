@@ -1,0 +1,25 @@
+{
+  "source": "http<local>/uc?export=download&id=1nbYuSjx7kukRPG7i-zq9G6ZBHcS2yhFs",
+  "archive_bytes": 254120329,
+  "archive_sha256": "82fc67317bf51709e70daf8e18582b42ecbe675111a5e65be2df9c30fb516f55",
+  "remote_root": "<local>/uoisnet3d_official_20260926",
+  "members": [
+    {
+      "name": "DepthSeedingNetwork_3D_TOD_checkpoint.pth",
+      "bytes": 90082303,
+      "sha256": "254432a01a4677409b3cccde894b83248bb462313785d0246b6117d051cad737"
+    },
+    {
+      "name": "RRN_OID_checkpoint.pth",
+      "bytes": 92546253,
+      "sha256": "8fcc1162b3634079ca9a9e11a22e997db0f62d6de13dbb39066bdf368fb72088"
+    },
+    {
+      "name": "RRN_TOD_checkpoint.pth",
+      "bytes": 92546253,
+      "sha256": "5e5b4c60c206d9ba836b642bbdc5d5529d16e7af62a30ed66a8ce375e869e7bb"
+    }
+  ],
+  "remote_verified": true,
+  "local_payload_deleted": true
+}
