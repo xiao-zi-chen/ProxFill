@@ -13,7 +13,7 @@
 
 <sup>*</sup> Corresponding author · Jiaheng Chen
 
-[**Paper PDF**](docs/ProxFill.pdf)　·　[**OpenReview**](https://openreview.net/forum?id=VBuqRJIIHa)　·　[**Download interactive demo**](https://github.com/xiao-zi-chen/ProxFill/raw/refs/heads/main/docs/index.html)　·　[**Download results viewer**](https://github.com/xiao-zi-chen/ProxFill/raw/refs/heads/main/docs/results.html)　·　[**中文**](docs/README.zh-CN.md)
+[**arXiv:2612.37311**](https://arxiv.org/abs/2612.37311)　·　[**PDF**](https://arxiv.org/pdf/2612.37311)　·　[**OpenReview**](https://openreview.net/forum?id=VBuqRJIIHa)　·　[**Interactive demo ↓**](https://github.com/xiao-zi-chen/ProxFill/raw/refs/heads/main/docs/index.html)　·　[**Results viewer ↓**](https://github.com/xiao-zi-chen/ProxFill/raw/refs/heads/main/docs/results.html)　·　[**中文**](docs/README.zh-CN.md)
 
 [Quick start](#quick-start)　/　[Evidence](#what-changes)　/　[Reproduction](#reproduce-the-results)　/　[Limitations](#when-to-be-careful)　/　[Citation](#citation)
 
@@ -135,12 +135,15 @@ python experiments/upstream/eval_matched_fill_controls.py --self-test
 
 ```bibtex
 @inproceedings{xiao2027invalid,
-  title     = {Invalid Depth Is Not Missing Depth},
-  author    = {Xiao, Yucheng and Zhang, Tinghe and Xiang, Haojia and
-               Chen, Shilei and Li, Jiaxing and Chen, Jiaheng},
-  booktitle = {The Fifteenth International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=VBuqRJIIHa}
+  title         = {Invalid Depth Is Not Missing Depth},
+  author        = {Xiao, Yucheng and Zhang, Tinghe and Xiang, Haojia and
+                   Chen, Shilei and Li, Jiaxing and Chen, Jiaheng},
+  booktitle     = {The Fifteenth International Conference on Learning Representations},
+  year          = {2027},
+  eprint        = {2612.37311},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.37311}
 }
 ```
 

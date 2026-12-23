@@ -11,6 +11,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy>=1.24,<3", "opencv-python-headless>=4.8,<5"]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2612.37311"
 Repository = "https://github.com/xiao-zi-chen/ProxFill"
 Documentation = "https://github.com/xiao-zi-chen/ProxFill/blob/main/docs/inference.md"
 Issues = "https://github.com/xiao-zi-chen/ProxFill/issues"

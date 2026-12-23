@@ -1,6 +1,6 @@
 # Evidence by table
 
-The table numbers follow the extended preprint. The original audit predates several additions, so some comments in archived scripts refer to earlier numbering. Use the table labels and filenames below to locate a result.
+The table numbers follow the [arXiv paper](https://arxiv.org/abs/2612.37311). The original audit predates several additions, so some comments in archived scripts refer to earlier numbering. Use the table labels and filenames below to locate a result.
 
 ## How to read the audit
 

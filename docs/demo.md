@@ -1,6 +1,6 @@
 # Reproduce the window in Figure 3
 
-The small interactive example in [index.html](index.html) uses the first row of the native OSD gallery in Appendix A. It is a selected illustration. Figure 1 uses a different condition with extra removal.
+The small interactive example in [index.html](index.html) reproduces [Figure 3](https://arxiv.org/pdf/2612.37311#page=6) using the first row of the native OSD gallery in Appendix A. It is a selected illustration. Figure 1 uses a different condition with extra removal.
 
 | Field | Value |
 |---|---|
